@@ -1783,47 +1783,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
   },
   {
-    "id": "affirm-8197317003",
-    "company": "Affirm",
-    "title": "Software Engineer II, Backend",
-    "department": "Engineering",
-    "team": "Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Remote Spain \u2022 Remote Poland \u2022 Remote UK",
-    "locations": [
-      "Remote Spain",
-      "Remote Poland",
-      "Remote UK"
-    ],
-    "salary": "\u20ac73,000 - \u20ac109,000",
-    "salaryMin": 73000,
-    "salaryMax": 109000,
-    "salaryCurrency": "EUR",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/affirm",
-    "jobUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003#app",
-    "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Engineering team\n\nThe Engineering team builds systems that power Affirm\u2019s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we\u2019re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.\n\nYou will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.\n\nWhat you\u2019ll do\n\nWith the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.\n\nYou will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.\n\nYou will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d & on-call efforts.\n\nYou will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.\n\nWhat we look for\n\nYou have a total of 1.5+ years of experience as a software engineer.\n\nYou have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.\n\nYou are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.\n\nYou have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.\n\nYou are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code revi",
-    "requirements": [
-      "Python",
-      "Kubernetes",
-      "AWS",
-      "Distributed Systems",
-      "MySQL"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #4f46e5, #312e81)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
-  },
-  {
     "id": "affirm-8197315003",
     "company": "Affirm",
     "title": "Software Engineer II, Backend",
@@ -1850,6 +1809,47 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
     "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
     "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197315003#app",
+    "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Engineering team\n\nThe Engineering team builds systems that power Affirm\u2019s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we\u2019re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.\n\nYou will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.\n\nWhat you\u2019ll do\n\nWith the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.\n\nYou will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.\n\nYou will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d & on-call efforts.\n\nYou will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.\n\nWhat we look for\n\nYou have a total of 1.5+ years of experience as a software engineer.\n\nYou have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.\n\nYou are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.\n\nYou have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.\n\nYou are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code revi",
+    "requirements": [
+      "Python",
+      "Kubernetes",
+      "AWS",
+      "Distributed Systems",
+      "MySQL"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #4f46e5, #312e81)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
+  },
+  {
+    "id": "affirm-8197317003",
+    "company": "Affirm",
+    "title": "Software Engineer II, Backend",
+    "department": "Engineering",
+    "team": "Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Remote Spain \u2022 Remote Poland \u2022 Remote UK",
+    "locations": [
+      "Remote Spain",
+      "Remote Poland",
+      "Remote UK"
+    ],
+    "salary": "\u20ac73,000 - \u20ac109,000",
+    "salaryMin": 73000,
+    "salaryMax": 109000,
+    "salaryCurrency": "EUR",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/affirm",
+    "jobUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8197317003#app",
     "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Engineering team\n\nThe Engineering team builds systems that power Affirm\u2019s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we\u2019re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.\n\nYou will be matched with a team after completing the interview evaluation process. Your recruiter will work closely with you throughout the process to understand your interests and experience to find the strongest team fit.\n\nWhat you\u2019ll do\n\nWith the support of your team\u2019s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.\n\nYou will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design & analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.\n\nYou will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d & on-call efforts.\n\nYou will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.\n\nWhat we look for\n\nYou have a total of 1.5+ years of experience as a software engineer.\n\nYou have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.\n\nYou are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.\n\nYou have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.\n\nYou are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code revi",
     "requirements": [
       "Python",
@@ -1941,48 +1941,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
   },
   {
-    "id": "affirm-7931494003",
-    "company": "Affirm",
-    "title": "Staff Software Engineer, Backend (Identity International)",
-    "department": "Checkout",
-    "team": "Checkout",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Internship",
-    "location": "Remote Spain \u2022 Remote Poland \u2022 Remote UK",
-    "locations": [
-      "Remote Spain",
-      "Remote Poland",
-      "Remote UK"
-    ],
-    "salary": "\u20ac103,000 - \u20ac139,000",
-    "salaryMin": 103000,
-    "salaryMax": 139000,
-    "salaryCurrency": "EUR",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/affirm",
-    "jobUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003#app",
-    "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nIdentity at Affirm is mission-critical; it is the very first step of the customer journey and the foundation of global expansion. The International Expansion Unit (IEU) owns Identity for every market outside North America, placing our team at the center of Affirm\u2019s global strategy. We are responsible for ensuring Affirm can enter and scale in new markets while operating compliantly across diverse regulatory environments.\n\nOur scope includes building and expanding Identity Data Management, KYC Verification, and Decisioning capabilities, while driving architectural changes that impact Identity services globally. We don\u2019t just execute; we influence the core platform\u2019s evolution to support new risk models and market dynamics. Operating at the intersection of technical depth and regulatory complexity, we directly impact approval rates, conversion, and fraud exposure. By joining this team, you will shape the foundational processes that unlock revenue and build customer trust on a global scale.\n\nWhat You'll Do\n\n\u00b7 You will be responsible for setting technical strategy for your team on a year-long time scale, and help your team tie it together with critical, business-impacting projects.\n\n\u00b7 You will collaborate across teams in the product development lifecycle by collaborating with product management, design & analytics to ensure technical sustainability, risks and trade-offs are well understood and managed.\n\n\u00b7 You will act as a force-multiplier for your team through your definition and advocacy of technical solutions and operational processes.\n\n\u00b7 You take ownership of your team\u2019s operations and availability by ensuring you have the right monitoring, triage rotations, playbooks, polcities, testing and alerting in place to support \u201ckeep the lights on\u201d & on-call efforts.\n\n\u00b7 You will foster a culture of quality and ownership on your team by setting code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.\n\n\u00b7 You will help develop talent on your team by providing feedback and guidance, and leading by example.\n\n\u00b7 On-Call Rotation - There would be an on-call rotation for this role as a requirement.\n\nWhat We Look For\n\n\u00b7 You have 8+",
-    "requirements": [
-      "Python",
-      "Kubernetes",
-      "AWS",
-      "Distributed Systems",
-      "MySQL",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #4f46e5, #312e81)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
-  },
-  {
     "id": "affirm-7979134003",
     "company": "Affirm",
     "title": "Staff Software Engineer, Backend (Identity International)",
@@ -2052,6 +2010,48 @@ const seedJobs = [
     "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931496003",
     "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931496003#app",
     "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nIdentity at Affirm is mission-critical; it is the very first step of the customer journey and the foundation of global expansion. The International Expansion Unit (IEU) owns Identity for every market outside North America, placing our team at the center of Affirm\u2019s global strategy. We are responsible for ensuring Affirm can enter and scale in new markets while operating compliantly across diverse regulatory environments.\n\nOur scope includes building and expanding Identity Data Management, KYC Verification, and Decisioning capabilities, while driving architectural changes that impact Identity services globally. We don\u2019t just execute; we influence the core platform\u2019s evolution to support new risk models and market dynamics. Operating at the intersection of technical depth and regulatory complexity, we directly impact approval rates, conversion, and fraud exposure. By joining this team, you will shape the foundational processes that unlock revenue and build customer trust on a global scale.\n\nWhat You'll Do\n\n\u00b7 You will be responsible for setting technical strategy for your team on a year-long time scale, and help your team tie it together with critical, business-impacting projects.\n\n\u00b7 You will collaborate across teams in the product development lifecycle by collaborating with product management, design & analytics to ensure technical sustainability, risks and trade-offs are well understood and managed.\n\n\u00b7 You will act as a force-multiplier for your team through your definition and advocacy of technical solutions and operational processes.\n\n\u00b7 You take ownership of your team\u2019s operations and availability by ensuring you have the right monitoring, triage rotations, playbooks, polcities, testing and alerting in place to support \u201ckeep the lights on\u201d & on-call efforts.\n\n\u00b7 You will foster a culture of quality and ownership on your team by setting code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.\n\n\u00b7 You will help develop talent on your team by providing feedback and guidance, and leading by example.\n\nWhat We Look For\n\n\u00b7 You have 8+ years of experience designing, developing and launching backend systems at scale using l",
+    "requirements": [
+      "Python",
+      "Kubernetes",
+      "AWS",
+      "Distributed Systems",
+      "MySQL",
+      "Spark"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #4f46e5, #312e81)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=affirm.com&sz=128"
+  },
+  {
+    "id": "affirm-7931494003",
+    "company": "Affirm",
+    "title": "Staff Software Engineer, Backend (Identity International)",
+    "department": "Checkout",
+    "team": "Checkout",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Internship",
+    "location": "Remote Spain \u2022 Remote Poland \u2022 Remote UK",
+    "locations": [
+      "Remote Spain",
+      "Remote Poland",
+      "Remote UK"
+    ],
+    "salary": "\u20ac103,000 - \u20ac139,000",
+    "salaryMin": 103000,
+    "salaryMax": 139000,
+    "salaryCurrency": "EUR",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/affirm",
+    "jobUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+    "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7931494003#app",
+    "description": "At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nIdentity at Affirm is mission-critical; it is the very first step of the customer journey and the foundation of global expansion. The International Expansion Unit (IEU) owns Identity for every market outside North America, placing our team at the center of Affirm\u2019s global strategy. We are responsible for ensuring Affirm can enter and scale in new markets while operating compliantly across diverse regulatory environments.\n\nOur scope includes building and expanding Identity Data Management, KYC Verification, and Decisioning capabilities, while driving architectural changes that impact Identity services globally. We don\u2019t just execute; we influence the core platform\u2019s evolution to support new risk models and market dynamics. Operating at the intersection of technical depth and regulatory complexity, we directly impact approval rates, conversion, and fraud exposure. By joining this team, you will shape the foundational processes that unlock revenue and build customer trust on a global scale.\n\nWhat You'll Do\n\n\u00b7 You will be responsible for setting technical strategy for your team on a year-long time scale, and help your team tie it together with critical, business-impacting projects.\n\n\u00b7 You will collaborate across teams in the product development lifecycle by collaborating with product management, design & analytics to ensure technical sustainability, risks and trade-offs are well understood and managed.\n\n\u00b7 You will act as a force-multiplier for your team through your definition and advocacy of technical solutions and operational processes.\n\n\u00b7 You take ownership of your team\u2019s operations and availability by ensuring you have the right monitoring, triage rotations, playbooks, polcities, testing and alerting in place to support \u201ckeep the lights on\u201d & on-call efforts.\n\n\u00b7 You will foster a culture of quality and ownership on your team by setting code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.\n\n\u00b7 You will help develop talent on your team by providing feedback and guidance, and leading by example.\n\n\u00b7 On-Call Rotation - There would be an on-call rotation for this role as a requirement.\n\nWhat We Look For\n\n\u00b7 You have 8+",
     "requirements": [
       "Python",
       "Kubernetes",
@@ -2937,47 +2937,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5271233007",
-    "company": "Anduril",
-    "title": "Classified Cloud & Platform Engineer",
-    "department": "Corporate Technology : Classified Systems : Classified IT",
-    "team": "Corporate Technology : Classified Systems : Classified IT",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Washington, District of Columbia, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$142,000 - $188,000",
-    "salaryMin": 142000,
-    "salaryMax": 188000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE ROLE\n\nAnduril is seeking a Classified Cloud & Platform Engineer to design, modernize, secure, and sustain systems and infrastructure supporting classified computing environments. This systems engineering focused role spans government cloud environments, including DoD Impact Level 5 (IL5) and higher where appropriately authorized, classified cloud platforms, and on-premises classified systems. The engineer will develop secure hybrid connectivity, strengthen infrastructure automation, and support mission-critical operations in air-gapped, disconnected, and restricted-connectivity environments.\n\nAs a foundational member of the Cloud Networks team, you will assess inherited infrastructure, remediate architectural and operational deficiencies, and establish repeatable engineering and sustainment practices. You will partner with ISSMs, ISSOs, Cybersecurity, Network Engineering, and Software Engineering to modernize systems while preserving mission availability and meeting applicable authorization requirements.\n\nWHAT YOU'LL DO\n\nAssess, design, modernize, and sustain classified cloud, hybrid, and on-premises infrastructure; identify architectural deficiencies, technical debt, security gaps, and opportunities to improve reliability, scalability, and operational efficiency.\n\nEngineer government cloud infrastructure, including DoD IL5+ environments and appropriately authorized classified cloud platforms; implement secure connectivity, network segmentation, and integration with on-premises systems while respecting classification boundaries.\n\nDevelop Infrastructure as Code (IaC), automation, and configuration management using Terraform, Ansible, Powe",
-    "requirements": [
-      "Python",
-      "Go",
-      "Kubernetes",
-      "AWS",
-      "Computer Vision",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5269017007",
     "company": "Anduril",
     "title": "Classified Cloud & Platform Engineer",
@@ -3003,6 +2962,47 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE ROLE\n\nAnduril is seeking a Classified Cloud & Platform Engineer to design, modernize, secure, and sustain systems and infrastructure supporting classified computing environments. This systems engineering focused role spans government cloud environments, including DoD Impact Level 5 (IL5) and higher where appropriately authorized, classified cloud platforms, and on-premises classified systems. The engineer will develop secure hybrid connectivity, strengthen infrastructure automation, and support mission-critical operations in air-gapped, disconnected, and restricted-connectivity environments.\n\nAs a foundational member of the Cloud Networks team, you will assess inherited infrastructure, remediate architectural and operational deficiencies, and establish repeatable engineering and sustainment practices. You will partner with ISSMs, ISSOs, Cybersecurity, Network Engineering, and Software Engineering to modernize systems while preserving mission availability and meeting applicable authorization requirements.\n\nWHAT YOU'LL DO\n\nAssess, design, modernize, and sustain classified cloud, hybrid, and on-premises infrastructure; identify architectural deficiencies, technical debt, security gaps, and opportunities to improve reliability, scalability, and operational efficiency.\n\nEngineer government cloud infrastructure, including DoD IL5+ environments and appropriately authorized classified cloud platforms; implement secure connectivity, network segmentation, and integration with on-premises systems while respecting classification boundaries.\n\nDevelop Infrastructure as Code (IaC), automation, and configuration management using Terraform, Ansible, Powe",
+    "requirements": [
+      "Python",
+      "Go",
+      "Kubernetes",
+      "AWS",
+      "Computer Vision",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5271233007",
+    "company": "Anduril",
+    "title": "Classified Cloud & Platform Engineer",
+    "department": "Corporate Technology : Classified Systems : Classified IT",
+    "team": "Corporate Technology : Classified Systems : Classified IT",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Washington, District of Columbia, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$142,000 - $188,000",
+    "salaryMin": 142000,
+    "salaryMax": 188000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE ROLE\n\nAnduril is seeking a Classified Cloud & Platform Engineer to design, modernize, secure, and sustain systems and infrastructure supporting classified computing environments. This systems engineering focused role spans government cloud environments, including DoD Impact Level 5 (IL5) and higher where appropriately authorized, classified cloud platforms, and on-premises classified systems. The engineer will develop secure hybrid connectivity, strengthen infrastructure automation, and support mission-critical operations in air-gapped, disconnected, and restricted-connectivity environments.\n\nAs a foundational member of the Cloud Networks team, you will assess inherited infrastructure, remediate architectural and operational deficiencies, and establish repeatable engineering and sustainment practices. You will partner with ISSMs, ISSOs, Cybersecurity, Network Engineering, and Software Engineering to modernize systems while preserving mission availability and meeting applicable authorization requirements.\n\nWHAT YOU'LL DO\n\nAssess, design, modernize, and sustain classified cloud, hybrid, and on-premises infrastructure; identify architectural deficiencies, technical debt, security gaps, and opportunities to improve reliability, scalability, and operational efficiency.\n\nEngineer government cloud infrastructure, including DoD IL5+ environments and appropriately authorized classified cloud platforms; implement secure connectivity, network segmentation, and integration with on-premises systems while respecting classification boundaries.\n\nDevelop Infrastructure as Code (IaC), automation, and configuration management using Terraform, Ansible, Powe",
     "requirements": [
       "Python",
@@ -3310,7 +3310,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-4767772007",
+    "id": "andurilindustries-5197127007",
     "company": "Anduril",
     "title": "Ground Software Engineer, Space",
     "department": "AFS : Space Engineering : Mission Software Engineering",
@@ -3320,9 +3320,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Chantilly, Virginia, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Washington, District of Columbia, United States",
+      "Chantilly, Virginia, United States",
       "Costa Mesa, CA (OC-00)"
     ],
     "salary": "$167,000 - $222,000",
@@ -3332,95 +3332,9 @@ const seedJobs = [
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Mission Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Kubernetes",
-      "JavaScript",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5143734007",
-    "company": "Anduril",
-    "title": "Ground Software Engineer, Space",
-    "department": "AFS : Space Engineering : Mission Software Engineering",
-    "team": "AFS : Space Engineering : Mission Software Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Colorado Springs, Colorado, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Colorado Springs, Colorado, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$144,000 - $192,000",
-    "salaryMin": 144000,
-    "salaryMax": 192000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with legacy ",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Kubernetes",
-      "JavaScript",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-4497427007",
-    "company": "Anduril",
-    "title": "Ground Software Engineer, Space",
-    "department": "AFS : Space Engineering : Mission Software Engineering",
-    "team": "AFS : Space Engineering : Mission Software Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$167,000 - $222,000",
-    "salaryMin": 167000,
-    "salaryMax": 222000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007#app",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with legacy ",
     "requirements": [
       "Python",
@@ -3482,7 +3396,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5197127007",
+    "id": "andurilindustries-4497427007",
     "company": "Anduril",
     "title": "Ground Software Engineer, Space",
     "department": "AFS : Space Engineering : Mission Software Engineering",
@@ -3492,9 +3406,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Chantilly, Virginia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Chantilly, Virginia, United States",
+      "Costa Mesa, California, United States",
       "Costa Mesa, CA (OC-00)"
     ],
     "salary": "$167,000 - $222,000",
@@ -3504,10 +3418,96 @@ const seedJobs = [
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007#app",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with legacy ",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "JavaScript",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5143734007",
+    "company": "Anduril",
+    "title": "Ground Software Engineer, Space",
+    "department": "AFS : Space Engineering : Mission Software Engineering",
+    "team": "AFS : Space Engineering : Mission Software Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Colorado Springs, Colorado, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Colorado Springs, Colorado, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$144,000 - $192,000",
+    "salaryMin": 144000,
+    "salaryMax": 192000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with legacy ",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "JavaScript",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-4767772007",
+    "company": "Anduril",
+    "title": "Ground Software Engineer, Space",
+    "department": "AFS : Space Engineering : Mission Software Engineering",
+    "team": "AFS : Space Engineering : Mission Software Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Washington, District of Columbia, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$167,000 - $222,000",
+    "salaryMin": 167000,
+    "salaryMax": 222000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Mission Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrate with",
     "requirements": [
       "Python",
       "C++",
@@ -3936,49 +3936,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5078772007",
-    "company": "Anduril",
-    "title": "Robotics Software Engineer",
-    "department": "Tactical Recon & Strike",
-    "team": "Tactical Recon & Strike",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Atlanta, Georgia, United States \u2022 Atlanta, GA (ATL-01)",
-    "locations": [
-      "Atlanta, Georgia, United States",
-      "Atlanta, GA (ATL-01)"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril\u2019s Tactical Recon & Strike (TRS) is a division with two missions: 1) build highly capable autonomous drones, and 2) build solid rocket motors at scale. We transform products like Ghost, Anvil, Bolt, and Altius from early concepts into fully operational capabilities by partnering closely with specialist engineering, operations, and production teams. Through our Anduril Rocket Motor Systems (RMS) team, we design and manufacture solid rocket motors using advanced materials, proprietary formulations, and high-volume production methods\u2014delivering safe, reliable propulsion systems that support a wide range of mission requirements. TRS hires software engineers & hardware engineers, who are excited to build across a diverse and powerful portfolio\u2014from autonomous aerial systems to high-performance solid rocket motors. Our teams contribute to highly capable autonomous robotics systems and propulsion products that operate reliably in the most demanding mission environment.\n\nABOUT THE JOB\n\nAs a Robotics Software Engineer on our TRS team, you'll be at the forefront of cutting-edge autonomous systems development. You'll tackle diverse challenges in autonomy, systems integration, robotics, and networking, making critical engineering decisions that directly impact mission success. Your role will be pivotal in ensuring Anduril's products work seamlessly together to achieve a variety of crucial outcomes. You'll develop innovative solutions for complex robotics problems, balance pragmatic engineering trade-offs with mission-critical requirements, and collaborate across teams to integrate software with hardware systems. Contributing to the enti",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Computer Vision",
-      "Machine Learning",
-      "Operating Systems"
-    ],
-    "preferred": [
-      "Linux"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-4968127007",
     "company": "Anduril",
     "title": "Robotics Software Engineer",
@@ -4004,6 +3961,49 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril\u2019s Tactical Recon & Strike (TRS) is a division with two missions: 1) build highly capable autonomous drones, and 2) build solid rocket motors at scale. We transform products like Ghost, Anvil, Bolt, and Altius from early concepts into fully operational capabilities by partnering closely with specialist engineering, operations, and production teams. Through our Anduril Rocket Motor Systems (RMS) team, we design and manufacture solid rocket motors using advanced materials, proprietary formulations, and high-volume production methods\u2014delivering safe, reliable propulsion systems that support a wide range of mission requirements. TRS hires software engineers & hardware engineers, who are excited to build across a diverse and powerful portfolio\u2014from autonomous aerial systems to high-performance solid rocket motors. Our teams contribute to highly capable autonomous robotics systems and propulsion products that operate reliably in the most demanding mission environment.\n\nABOUT THE JOB\n\nAs a Robotics Software Engineer on our TRS team, you'll be at the forefront of cutting-edge autonomous systems development. You'll tackle diverse challenges in autonomy, systems integration, robotics, and networking, making critical engineering decisions that directly impact mission success. Your role will be pivotal in ensuring Anduril's products work seamlessly together to achieve a variety of crucial outcomes. You'll develop innovative solutions for complex robotics problems, balance pragmatic engineering trade-offs with mission-critical requirements, and collaborate across teams to integrate software with hardware systems. Contributing to the enti",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Computer Vision",
+      "Machine Learning",
+      "Operating Systems"
+    ],
+    "preferred": [
+      "Linux"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5078772007",
+    "company": "Anduril",
+    "title": "Robotics Software Engineer",
+    "department": "Tactical Recon & Strike",
+    "team": "Tactical Recon & Strike",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Atlanta, Georgia, United States \u2022 Atlanta, GA (ATL-01)",
+    "locations": [
+      "Atlanta, Georgia, United States",
+      "Atlanta, GA (ATL-01)"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril\u2019s Tactical Recon & Strike (TRS) is a division with two missions: 1) build highly capable autonomous drones, and 2) build solid rocket motors at scale. We transform products like Ghost, Anvil, Bolt, and Altius from early concepts into fully operational capabilities by partnering closely with specialist engineering, operations, and production teams. Through our Anduril Rocket Motor Systems (RMS) team, we design and manufacture solid rocket motors using advanced materials, proprietary formulations, and high-volume production methods\u2014delivering safe, reliable propulsion systems that support a wide range of mission requirements. TRS hires software engineers & hardware engineers, who are excited to build across a diverse and powerful portfolio\u2014from autonomous aerial systems to high-performance solid rocket motors. Our teams contribute to highly capable autonomous robotics systems and propulsion products that operate reliably in the most demanding mission environment.\n\nABOUT THE JOB\n\nAs a Robotics Software Engineer on our TRS team, you'll be at the forefront of cutting-edge autonomous systems development. You'll tackle diverse challenges in autonomy, systems integration, robotics, and networking, making critical engineering decisions that directly impact mission success. Your role will be pivotal in ensuring Anduril's products work seamlessly together to achieve a variety of crucial outcomes. You'll develop innovative solutions for complex robotics problems, balance pragmatic engineering trade-offs with mission-critical requirements, and collaborate across teams to integrate software with hardware systems. Contributing to the enti",
     "requirements": [
       "Python",
@@ -4319,50 +4319,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5016340007",
-    "company": "Anduril",
-    "title": "Senior Computer Vision Engineer, Space",
-    "department": "AFS : Space Engineering : GNC & Simulation Engineering",
-    "team": "AFS : Space Engineering : GNC & Simulation Engineering",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00) \u2022 Reston, VA (NOVA-01) \u2022 Washington, DC (DC-01)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)",
-      "Reston, VA (NOVA-01)",
-      "Washington, DC (DC-01)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nWe are looking for a Senior Computer Vision Engineer\u00a0 to join our rapidly growing team in\u00a0 Costa Mesa, CA . In this role, you will be responsible for working on and understand the design of all\u00a0perception subsystems to include but not limited to hardware sensors and advanced processing platforms, navigation algorithms, flight software implementation, subsystem integration & test (I&T), and vehicle I&T. The computer vision engineering team will work closely with related teams, including Sensors, GNC, Avionics, Systems, Flight Software, Mission Operations, and Ground Software. The Computer Vision Engineer will work algorithm design, truth and physics modeling, scene rendering, simulation and analysis for a wide variety of spacecraft and space missions to include but not limited to LEO, MEO, GEO, Reentry, and RPOD (Rendezvous Proximity Operations and Docking). The CV Engineer will help lead successful implementation, validation and CV operations of Anduril\u2019s fleet of space vehicles.\u00a0 This role is directly tied to ongoing, funded programs within Anduril\u2019s Space Business Line. The programs require building and fielding a resilient, software-defined spacecraft syste",
-    "requirements": [
-      "Python",
-      "C++",
-      "Go",
-      "C",
-      "Computer Vision",
-      "Machine Learning",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5016343007",
     "company": "Anduril",
     "title": "Senior Computer Vision Engineer, Space",
@@ -4391,6 +4347,50 @@ const seedJobs = [
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016343007?gh_jid=5016343007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016343007?gh_jid=5016343007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nWe are looking for a Senior Computer Vision Engineer\u00a0 to join our rapidly growing team in\u00a0 Washington DC. \u00a0In this role, you will be responsible for working on and understand the design of all\u00a0perception subsystems to include but not limited to hardware sensors and advanced processing platforms, navigation algorithms, flight software implementation, subsystem integration & test (I&T), and vehicle I&T. The computer vision engineering team will work closely with related teams, including Sensors, GNC, Avionics, Systems, Flight Software, Mission Operations, and Ground Software. The Computer Vision Engineer will work algorithm design, truth and physics modeling, scene rendering, simulation and analysis for a wide variety of spacecraft and space missions to include but not limited to LEO, MEO, GEO, Reentry, and RPOD (Rendezvous Proximity Operations and Docking). The CV Engineer will help lead successful implementation, validation and CV operations of Anduril\u2019s fleet of space vehicles.\u00a0 This role is directly tied to ongoing, funded programs within Anduril\u2019s Space Business Line. The programs require building and fielding a resilient, software-defined spacecraft system",
+    "requirements": [
+      "Python",
+      "C++",
+      "Go",
+      "C",
+      "Computer Vision",
+      "Machine Learning",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5016340007",
+    "company": "Anduril",
+    "title": "Senior Computer Vision Engineer, Space",
+    "department": "AFS : Space Engineering : GNC & Simulation Engineering",
+    "team": "AFS : Space Engineering : GNC & Simulation Engineering",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00) \u2022 Reston, VA (NOVA-01) \u2022 Washington, DC (DC-01)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)",
+      "Reston, VA (NOVA-01)",
+      "Washington, DC (DC-01)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5016340007?gh_jid=5016340007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nWe are looking for a Senior Computer Vision Engineer\u00a0 to join our rapidly growing team in\u00a0 Costa Mesa, CA . In this role, you will be responsible for working on and understand the design of all\u00a0perception subsystems to include but not limited to hardware sensors and advanced processing platforms, navigation algorithms, flight software implementation, subsystem integration & test (I&T), and vehicle I&T. The computer vision engineering team will work closely with related teams, including Sensors, GNC, Avionics, Systems, Flight Software, Mission Operations, and Ground Software. The Computer Vision Engineer will work algorithm design, truth and physics modeling, scene rendering, simulation and analysis for a wide variety of spacecraft and space missions to include but not limited to LEO, MEO, GEO, Reentry, and RPOD (Rendezvous Proximity Operations and Docking). The CV Engineer will help lead successful implementation, validation and CV operations of Anduril\u2019s fleet of space vehicles.\u00a0 This role is directly tied to ongoing, funded programs within Anduril\u2019s Space Business Line. The programs require building and fielding a resilient, software-defined spacecraft syste",
     "requirements": [
       "Python",
       "C++",
@@ -4701,49 +4701,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-4767773007",
-    "company": "Anduril",
-    "title": "Senior Ground Software Engineer, Space",
-    "department": "AFS : Space Engineering : Mission Software Engineering",
-    "team": "AFS : Space Engineering : Mission Software Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Washington, District of Columbia, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Senior Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Senior Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrat",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Kubernetes",
-      "JavaScript",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-4480975007",
     "company": "Anduril",
     "title": "Senior Ground Software Engineer, Space",
@@ -4769,6 +4726,49 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4480975007?gh_jid=4480975007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4480975007?gh_jid=4480975007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4480975007?gh_jid=4480975007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Senior Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Senior Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrat",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "JavaScript",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-4767773007",
+    "company": "Anduril",
+    "title": "Senior Ground Software Engineer, Space",
+    "department": "AFS : Space Engineering : Mission Software Engineering",
+    "team": "AFS : Space Engineering : Mission Software Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Washington, District of Columbia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Washington, District of Columbia, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nABOUT THE JOB\n\nAs a Senior Software Engineer on Space Ground Software, you will own the architecture and deployment of software solutions that support customer missions for space operations and mission management. As a Senior Software Engineer, you will develop modular capabilities to support the DoD and IC customers across the space domain. This will involve the architecture of the Space C2 system based on top of the Anduril Lattice software platform, to include infrastructure, algorithms, and integrations to support both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation\u2019s critical defense for decades as well as new space systems being added to the cache of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationally-relevant fielding timelines to meet\u00a0 complex challenges across the DOD and IC.\n\nWHAT YOU'LL DO\n\nOwn the software solutions that are deployed to customers\n\nOwn the development of Space C2 and Mission Management capabilities to enable delivery of end-to-end mission systems\n\nIntegrat",
     "requirements": [
       "Python",
@@ -5498,46 +5498,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5240142007",
-    "company": "Anduril",
-    "title": "Senior Scientific Software Engineer",
-    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Air & Missile Defense",
-    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Air & Missile Defense",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Broomfield, CO (CO-02)",
-    "locations": [
-      "Broomfield, Colorado, United States",
-      "Broomfield, CO (CO-02)"
-    ],
-    "salary": "$190,000 - $252,000",
-    "salaryMin": 190000,
-    "salaryMax": 252000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Software Engineers excel at developing state-of-the-art algorithms and software that solve scientific problems with real-world applications. Working in small innovative teams, our software engineers build solutions that make a difference. Our research endeavors don't end once we've written a journal or conference paper describing our technology; rather, our work is complete when our technology has been deployed in mission-critical systems and our customers within government and industry are successful. As science fiction writer Arthur Clarke wrote, \"Any sufficiently advanced technology is indistinguishable from magic.\" Anduril is seeking talented \"magicians\" \u2014 experienced engineers who lead by example, mentor others, and stay deeply hands-on in the code \u2014 to join in our mission to expand the boundary of what's possible.\n\nWHAT YOU WILL DO:\n\nHelp shape the technical direction of a small, high-impact team while remaining deeply hands-on in design, implementation, and code review\n\nMentor and uplevel junior and mid-level engineers through pair programming, code reviews, technical guidance, and architectural discussions\n\nLead by example by writing production-quality C++ and Python that powers mission-critical systems, while setting the bar for engineering excellence (CI/CD, unit testing, large-codebase collaboration, git workflows)\n\nPrototype state-of-the-art software solutions in an agile development environment and guide the team through the path from prototype to deployed, tactical implementation\n\nImplement high-performance software spanning the spectrum from tactical systems to web applications\n\nUse high-fidelity modeling a",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Git",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5244795007",
     "company": "Anduril",
     "title": "Senior Scientific Software Engineer",
@@ -5578,6 +5538,46 @@ const seedJobs = [
     ],
     "preferred": [
       "Machine Learning"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5240142007",
+    "company": "Anduril",
+    "title": "Senior Scientific Software Engineer",
+    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Air & Missile Defense",
+    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Air & Missile Defense",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Broomfield, Colorado, United States \u2022 Broomfield, CO (CO-02)",
+    "locations": [
+      "Broomfield, Colorado, United States",
+      "Broomfield, CO (CO-02)"
+    ],
+    "salary": "$190,000 - $252,000",
+    "salaryMin": 190000,
+    "salaryMax": 252000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5240142007?gh_jid=5240142007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Software Engineers excel at developing state-of-the-art algorithms and software that solve scientific problems with real-world applications. Working in small innovative teams, our software engineers build solutions that make a difference. Our research endeavors don't end once we've written a journal or conference paper describing our technology; rather, our work is complete when our technology has been deployed in mission-critical systems and our customers within government and industry are successful. As science fiction writer Arthur Clarke wrote, \"Any sufficiently advanced technology is indistinguishable from magic.\" Anduril is seeking talented \"magicians\" \u2014 experienced engineers who lead by example, mentor others, and stay deeply hands-on in the code \u2014 to join in our mission to expand the boundary of what's possible.\n\nWHAT YOU WILL DO:\n\nHelp shape the technical direction of a small, high-impact team while remaining deeply hands-on in design, implementation, and code review\n\nMentor and uplevel junior and mid-level engineers through pair programming, code reviews, technical guidance, and architectural discussions\n\nLead by example by writing production-quality C++ and Python that powers mission-critical systems, while setting the bar for engineering excellence (CI/CD, unit testing, large-codebase collaboration, git workflows)\n\nPrototype state-of-the-art software solutions in an agile development environment and guide the team through the path from prototype to deployed, tactical implementation\n\nImplement high-performance software spanning the spectrum from tactical systems to web applications\n\nUse high-fidelity modeling a",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Git",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -5626,45 +5626,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5267677007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer",
-    "department": "Corporate Technology : ArsenalOS",
-    "team": "Corporate Technology : ArsenalOS",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$191,000 - $253,000",
-    "salaryMin": 191000,
-    "salaryMax": 253000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
-    "requirements": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5209995007",
     "company": "Anduril",
     "title": "Senior Software Engineer",
@@ -5704,49 +5665,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-4948336007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer",
-    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
-    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Melbourne, Victoria, Australia \u2022 Melbourne, AUS (MEL-01)",
-    "locations": [
-      "Melbourne, Victoria, Australia",
-      "Melbourne, AUS (MEL-01)"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defence capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
-    "requirements": [
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "System Design",
-      "TypeScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-4950086007",
     "company": "Anduril",
     "title": "Senior Software Engineer",
@@ -5772,6 +5690,88 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950086007?gh_jid=4950086007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950086007?gh_jid=4950086007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950086007?gh_jid=4950086007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defence capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "System Design",
+      "TypeScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5267677007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer",
+    "department": "Corporate Technology : ArsenalOS",
+    "team": "Corporate Technology : ArsenalOS",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$191,000 - $253,000",
+    "salaryMin": 191000,
+    "salaryMax": 253000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
+    "requirements": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-4948336007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer",
+    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
+    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Melbourne, Victoria, Australia \u2022 Melbourne, AUS (MEL-01)",
+    "locations": [
+      "Melbourne, Victoria, Australia",
+      "Melbourne, AUS (MEL-01)"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4948336007?gh_jid=4948336007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defence capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
     "requirements": [
       "C++",
@@ -6032,49 +6032,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5171110007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer - Undersea Recon & Strike",
-    "department": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
-    "team": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Quincy, Massachusetts, United States \u2022 Quincy, MA (QCY-01)",
-    "locations": [
-      "Quincy, Massachusetts, United States",
-      "Quincy, MA (QCY-01)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defense capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
-    "requirements": [
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "System Design",
-      "TypeScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5219858007",
     "company": "Anduril",
     "title": "Senior Software Engineer - Undersea Recon & Strike",
@@ -6100,6 +6057,49 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5219858007?gh_jid=5219858007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5219858007?gh_jid=5219858007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5219858007?gh_jid=5219858007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defense capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "System Design",
+      "TypeScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5171110007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer - Undersea Recon & Strike",
+    "department": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
+    "team": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Quincy, Massachusetts, United States \u2022 Quincy, MA (QCY-01)",
+    "locations": [
+      "Quincy, Massachusetts, United States",
+      "Quincy, MA (QCY-01)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5171110007?gh_jid=5171110007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defense capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of software integrated in to our products. This includes autonomy, simulation, data processing, payload integration, and off-board command and control and decision support. We expect Senior Software Engineers to demon",
     "requirements": [
       "C++",
@@ -6646,39 +6646,46 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5042838007",
+    "id": "andurilindustries-5244796007",
     "company": "Anduril",
     "title": "Senior Software Engineer, C++",
-    "department": "Templates: ENG",
-    "team": "Templates: ENG",
+    "department": "Mission Systems : Battlespace Awareness Engineering",
+    "team": "Mission Systems : Battlespace Awareness Engineering",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "Systems & Low-Level",
+    "domain": "AI / LLM Infra",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Broomfield, CO (CO-02) \u2022 Fort Collins, CO (CO-13)",
     "locations": [
-      "Boston, Massachusetts, United States",
-      "Costa Mesa, CA (OC-00)"
+      "Broomfield, Colorado, United States",
+      "Fort Collins, Colorado, United States",
+      "Broomfield, CO (CO-02)",
+      "Fort Collins, CO (CO-13)"
     ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
+    "salary": "$190,000 - $252,000",
+    "salaryMin": 190000,
+    "salaryMax": 252000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 5 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Air & Missile Defense Radar team develops cutting-edge tracking algorithms and software systems that detect, track, and characterize airborne threats in real-time. Working in small, focused teams, our software engineers design and implement sophisticated tracking solutions that protect lives and critical assets. Our work spans the full spectrum\u2014from developing novel multi-target tracking algorithms to building high-performance distributed systems that process massive amounts of sensor data in milliseconds\n\nWe don't just publish papers; we deploy production-grade systems that our government and industry customers depend on for mission-critical operations. If you're passionate about applying mathematics, software engineering, and signal processing to solve complex real-world problems, we want to hear from you.\n\nWHAT YOU WILL DO\n\nDesign and implement advanced tracking algorithms for novel air and missile threats, including multi-target tracking, track fusion, and discrimination techniques\n\nDevelop high-performance, real-time software systems that process radar sensor data and maintain tracks on dozens to hundreds of simultaneous targets\n\nBuild and leverage modeling & simulation environments to validate tracking performance, quantify system capabilities, and identify areas for improvement\n\nCollaborate directly with radar engineers and system architects to integrate tracking solutions into end-to-end defense systems\n\nOptimize tracking software for performance-critical environments where milliseconds matter\n\nCommunicate technical concepts and trade-offs to cross-functional teams, program leadership, and customers to drive infor",
     "requirements": [
+      "Python",
       "C++",
       "C",
+      "Distributed Systems",
+      "JavaScript",
+      "React",
+      "Node.js",
       "Computer Vision"
     ],
     "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
+      "Machine Learning"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -6722,46 +6729,39 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5244796007",
+    "id": "andurilindustries-5042838007",
     "company": "Anduril",
     "title": "Senior Software Engineer, C++",
-    "department": "Mission Systems : Battlespace Awareness Engineering",
-    "team": "Mission Systems : Battlespace Awareness Engineering",
+    "department": "Templates: ENG",
+    "team": "Templates: ENG",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "AI / LLM Infra",
+    "domain": "Systems & Low-Level",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Broomfield, CO (CO-02) \u2022 Fort Collins, CO (CO-13)",
+    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Broomfield, Colorado, United States",
-      "Fort Collins, Colorado, United States",
-      "Broomfield, CO (CO-02)",
-      "Fort Collins, CO (CO-13)"
+      "Boston, Massachusetts, United States",
+      "Costa Mesa, CA (OC-00)"
     ],
-    "salary": "$190,000 - $252,000",
-    "salaryMin": 190000,
-    "salaryMax": 252000,
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5244796007?gh_jid=5244796007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Air & Missile Defense Radar team develops cutting-edge tracking algorithms and software systems that detect, track, and characterize airborne threats in real-time. Working in small, focused teams, our software engineers design and implement sophisticated tracking solutions that protect lives and critical assets. Our work spans the full spectrum\u2014from developing novel multi-target tracking algorithms to building high-performance distributed systems that process massive amounts of sensor data in milliseconds\n\nWe don't just publish papers; we deploy production-grade systems that our government and industry customers depend on for mission-critical operations. If you're passionate about applying mathematics, software engineering, and signal processing to solve complex real-world problems, we want to hear from you.\n\nWHAT YOU WILL DO\n\nDesign and implement advanced tracking algorithms for novel air and missile threats, including multi-target tracking, track fusion, and discrimination techniques\n\nDevelop high-performance, real-time software systems that process radar sensor data and maintain tracks on dozens to hundreds of simultaneous targets\n\nBuild and leverage modeling & simulation environments to validate tracking performance, quantify system capabilities, and identify areas for improvement\n\nCollaborate directly with radar engineers and system architects to integrate tracking solutions into end-to-end defense systems\n\nOptimize tracking software for performance-critical environments where milliseconds matter\n\nCommunicate technical concepts and trade-offs to cross-functional teams, program leadership, and customers to drive infor",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042838007?gh_jid=5042838007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 5 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
     "requirements": [
-      "Python",
       "C++",
       "C",
-      "Distributed Systems",
-      "JavaScript",
-      "React",
-      "Node.js",
       "Computer Vision"
     ],
     "preferred": [
-      "Machine Learning"
+      "Large-scale distributed systems & AI infrastructure"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -6853,49 +6853,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5202000007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Distributed Systems (Rust)",
-    "department": "Software : Software Platform : Data Distribution",
-    "team": "Software : Software Platform : Data Distribution",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Seattle, WA (SEA-01)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Seattle, WA (SEA-01)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nLattice is the software platform behind Anduril's autonomous systems. The Data Distribution team owns how data moves through it: the Distributed Service Bus (DSB), a messaging layer that carries every track, sensor reading, command, and video stream between nodes.\n\nDSB runs on robots deployed at the edge, over networks that are slow, lossy, and sometimes gone entirely: tactical radios, satellite links, and wired networks, often all at once. Nodes join, leave, and get partitioned all the time. That makes this a distributed systems problem in the textbook sense, with consistency, delivery guarantees, and failure handling all in play, but with real bandwidth limits and real consequences when it doesn't work.\n\nThe team is small and the system is in active development. It's a good time to join if you want a large surface area and real ownership.\n\nWHAT YOU'LL DO\n\nMessaging semantics. DSB provides pub/sub, reliable request/response, and ordered bidirectional streams with flow control. You'll design the delivery guarantees, retry and acknowledgement behavior, and backpressure that sit behind each one, and decide what each guarantee costs on a link that drops packets.\n\nRouting across a changing mesh. Topology changes constantly, and a node may have several paths to the same destination. You'll work on OSPF-style link-state routing, multi-path link selection, and prefix-based routing, and on keeping routing state convergent when the network splits and rejoins.\n\nGossip and state dissemination. Subscription tables, topology, and node metadata have to propagate across the mesh without flooding it. You'll design and tune gossip protocols and rea",
-    "requirements": [
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Kubernetes",
-      "Distributed Systems",
-      "Computer Vision",
-      "gRPC"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5201924007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Distributed Systems (Rust)",
@@ -6922,6 +6879,49 @@ const seedJobs = [
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5201924007?gh_jid=5201924007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5201924007?gh_jid=5201924007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nLattice is the software platform behind Anduril's autonomous systems. The Data Distribution team owns how data moves through it: the Distributed Service Bus (DSB), a messaging layer that carries every track, sensor reading, command, and video stream between nodes.\n\nDSB runs on robots deployed at the edge, over networks that are slow, lossy, and sometimes gone entirely: tactical radios, satellite links, and wired networks, often all at once. Nodes join, leave, and get partitioned all the time. That makes this a distributed systems problem in the textbook sense, with consistency, delivery guarantees, and failure handling all in play, but with real bandwidth limits and real consequences when it doesn't work.\n\nThe team is small and the system is in active development. It's a good time to join if you want a large surface area and real ownership.\n\nWHAT YOU'LL DO\n\nMessaging semantics. DSB provides pub/sub, reliable request/response, and ordered bidirectional streams with flow control. You'll design the delivery guarantees, retry and acknowledgement behavior, and backpressure that sit behind each one, and decide what each guarantee costs on a link that drops packets.\n\nRouting across a changing mesh. Topology changes constantly, and a node may have several paths to the same destination. You'll work on OSPF-style link-state routing, multi-path link selection, and prefix-based routing, and on keeping routing state convergent when the network splits and rejoins.\n\nGossip and state dissemination. Subscription tables, topology, and node metadata have to propagate across the mesh without flooding it. You'll design and tune gossip protocols and rea",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "Distributed Systems",
+      "Computer Vision",
+      "gRPC"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5202000007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Distributed Systems (Rust)",
+    "department": "Software : Software Platform : Data Distribution",
+    "team": "Software : Software Platform : Data Distribution",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Seattle, WA (SEA-01)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Seattle, WA (SEA-01)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5202000007?gh_jid=5202000007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nLattice is the software platform behind Anduril's autonomous systems. The Data Distribution team owns how data moves through it: the Distributed Service Bus (DSB), a messaging layer that carries every track, sensor reading, command, and video stream between nodes.\n\nDSB runs on robots deployed at the edge, over networks that are slow, lossy, and sometimes gone entirely: tactical radios, satellite links, and wired networks, often all at once. Nodes join, leave, and get partitioned all the time. That makes this a distributed systems problem in the textbook sense, with consistency, delivery guarantees, and failure handling all in play, but with real bandwidth limits and real consequences when it doesn't work.\n\nThe team is small and the system is in active development. It's a good time to join if you want a large surface area and real ownership.\n\nWHAT YOU'LL DO\n\nMessaging semantics. DSB provides pub/sub, reliable request/response, and ordered bidirectional streams with flow control. You'll design the delivery guarantees, retry and acknowledgement behavior, and backpressure that sit behind each one, and decide what each guarantee costs on a link that drops packets.\n\nRouting across a changing mesh. Topology changes constantly, and a node may have several paths to the same destination. You'll work on OSPF-style link-state routing, multi-path link selection, and prefix-based routing, and on keeping routing state convergent when the network splits and rejoins.\n\nGossip and state dissemination. Subscription tables, topology, and node metadata have to propagate across the mesh without flooding it. You'll design and tune gossip protocols and rea",
     "requirements": [
       "C++",
       "Rust",
@@ -7017,6 +7017,47 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
+    "id": "andurilindustries-5226950007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Estimation & Filtering",
+    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
+    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Waltham, MA (WMA-01)",
+    "locations": [
+      "Broomfield, Colorado, United States",
+      "Fort Collins, Colorado, United States",
+      "Waltham, MA (WMA-01)"
+    ],
+    "salary": "$190,000 - $252,000",
+    "salaryMin": 190000,
+    "salaryMax": 252000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
     "id": "andurilindustries-5226948007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Estimation & Filtering",
@@ -7082,47 +7123,6 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226949007?gh_jid=5226949007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226949007?gh_jid=5226949007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226949007?gh_jid=5226949007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5226950007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Estimation & Filtering",
-    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
-    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Waltham, MA (WMA-01)",
-    "locations": [
-      "Broomfield, Colorado, United States",
-      "Fort Collins, Colorado, United States",
-      "Waltham, MA (WMA-01)"
-    ],
-    "salary": "$190,000 - $252,000",
-    "salaryMin": 190000,
-    "salaryMax": 252000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5226950007?gh_jid=5226950007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
     "requirements": [
       "Python",
@@ -7261,48 +7261,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5009118007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Generalist",
-    "department": "Templates: ENG",
-    "team": "Templates: ENG",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Irvine, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Irvine, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented backend generalist software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and maintain scalable, reliable, and secure back-end services that power our mission-critical applications and systems.\n\nArchitect and implement robust data models, databases, and data pipelines to support extensive data processing, analysis, and storage requirements.\n\nCollaborate with front-end engineers, robotics engineers, and other stakeholders to define service requirements and ensure seamless integration of back-end components.\n\nOptimize system performance, identify bottlenecks, and implement solutions for efficient data flow and application responsiveness.\n\nContribute to the entire software development lifecycle, from conceptualization and design to implementation, testing, deployment, and ongoing maintenance of distributed systems.\n\nREQUIRED QUALIFICATIONS\n\nStrong Technical Foundation: A solid academic background in Computer Science, Software Engineering, Mathematics, or Physics, providing a deep understanding of computer systems and algorithms.\n\nProficient in Backend Languages: Minimum of 5 years of hands-on experience developing production-ready back-end software using languages such as Go, Python, Java, Rust, or C++.\n\nData S",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Distributed Systems",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5009098007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Generalist",
@@ -7328,6 +7286,48 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009098007?gh_jid=5009098007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009098007?gh_jid=5009098007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009098007?gh_jid=5009098007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented backend generalist software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and maintain scalable, reliable, and secure back-end services that power our mission-critical applications and systems.\n\nArchitect and implement robust data models, databases, and data pipelines to support extensive data processing, analysis, and storage requirements.\n\nCollaborate with front-end engineers, robotics engineers, and other stakeholders to define service requirements and ensure seamless integration of back-end components.\n\nOptimize system performance, identify bottlenecks, and implement solutions for efficient data flow and application responsiveness.\n\nContribute to the entire software development lifecycle, from conceptualization and design to implementation, testing, deployment, and ongoing maintenance of distributed systems.\n\nREQUIRED QUALIFICATIONS\n\nStrong Technical Foundation: A solid academic background in Computer Science, Software Engineering, Mathematics, or Physics, providing a deep understanding of computer systems and algorithms.\n\nProficient in Backend Languages: Minimum of 5 years of hands-on experience developing production-ready back-end software using languages such as Go, Python, Java, Rust, or C++.\n\nData S",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Distributed Systems",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5009118007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Generalist",
+    "department": "Templates: ENG",
+    "team": "Templates: ENG",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Irvine, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Irvine, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009118007?gh_jid=5009118007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented backend generalist software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and maintain scalable, reliable, and secure back-end services that power our mission-critical applications and systems.\n\nArchitect and implement robust data models, databases, and data pipelines to support extensive data processing, analysis, and storage requirements.\n\nCollaborate with front-end engineers, robotics engineers, and other stakeholders to define service requirements and ensure seamless integration of back-end components.\n\nOptimize system performance, identify bottlenecks, and implement solutions for efficient data flow and application responsiveness.\n\nContribute to the entire software development lifecycle, from conceptualization and design to implementation, testing, deployment, and ongoing maintenance of distributed systems.\n\nREQUIRED QUALIFICATIONS\n\nStrong Technical Foundation: A solid academic background in Computer Science, Software Engineering, Mathematics, or Physics, providing a deep understanding of computer systems and algorithms.\n\nProficient in Backend Languages: Minimum of 5 years of hands-on experience developing production-ready back-end software using languages such as Go, Python, Java, Rust, or C++.\n\nData S",
     "requirements": [
       "Python",
@@ -7554,45 +7554,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5009095007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Robotics",
-    "department": "Templates: ENG",
-    "team": "Templates: ENG",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Irvine, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Irvine, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$220,000 - $292,000",
-    "salaryMin": 220000,
-    "salaryMax": 292000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented robotics software engineers on several teams to contribute to projects that are shaping the future of defense. Potential areas of focus include: Artificial Intelligence, Machine Learning, Computer Vision, Sensor Fusion, Perception, and Motion and Behavioral Planning.\n\nWHAT YOU\u2019LL DO\n\nEngineer robust software for autonomous robotics, focusing on perception, planning, and control to drive mission-critical operations.\n\nTackle challenging real-world problems by building scalable and reliable software solutions for our next-generation robotic platforms, directly impacting mission success and technological advancement.\n\nContribute to the full software development lifecycle, from algorithm research and prototyping to implementation, testing, and deployment, in a fast-paced, multidisciplinary environment.\n\nInnovate to enhance processes and systems, driving ongoing excellence while executing rigorous testing and seamless deployment of code.\n\nREQUIRED QUALIFICATIONS\n\nSolid Engineering Fundamentals: A strong academic background in Computer Science, Software Engineering, Mathematics, or Physics, enabling you to tackle complex technical challenges.\n\nProficient C++ Developer: Minimum of 5 years of hands-on experience developing production-ready software solutions in C++.\n\nBuilding Data-Driven Innovati",
-    "requirements": [
-      "C++",
-      "C",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5009085007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Robotics",
@@ -7618,6 +7579,45 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009085007?gh_jid=5009085007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009085007?gh_jid=5009085007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009085007?gh_jid=5009085007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented robotics software engineers on several teams to contribute to projects that are shaping the future of defense. Potential areas of focus include: Artificial Intelligence, Machine Learning, Computer Vision, Sensor Fusion, Perception, and Motion and Behavioral Planning.\n\nWHAT YOU\u2019LL DO\n\nEngineer robust software for autonomous robotics, focusing on perception, planning, and control to drive mission-critical operations.\n\nTackle challenging real-world problems by building scalable and reliable software solutions for our next-generation robotic platforms, directly impacting mission success and technological advancement.\n\nContribute to the full software development lifecycle, from algorithm research and prototyping to implementation, testing, and deployment, in a fast-paced, multidisciplinary environment.\n\nInnovate to enhance processes and systems, driving ongoing excellence while executing rigorous testing and seamless deployment of code.\n\nREQUIRED QUALIFICATIONS\n\nSolid Engineering Fundamentals: A strong academic background in Computer Science, Software Engineering, Mathematics, or Physics, enabling you to tackle complex technical challenges.\n\nProficient C++ Developer: Minimum of 5 years of hands-on experience developing production-ready software solutions in C++.\n\nBuilding Data-Driven Innovati",
+    "requirements": [
+      "C++",
+      "C",
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5009095007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Robotics",
+    "department": "Templates: ENG",
+    "team": "Templates: ENG",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Irvine, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Irvine, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$220,000 - $292,000",
+    "salaryMin": 220000,
+    "salaryMax": 292000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009095007?gh_jid=5009095007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented robotics software engineers on several teams to contribute to projects that are shaping the future of defense. Potential areas of focus include: Artificial Intelligence, Machine Learning, Computer Vision, Sensor Fusion, Perception, and Motion and Behavioral Planning.\n\nWHAT YOU\u2019LL DO\n\nEngineer robust software for autonomous robotics, focusing on perception, planning, and control to drive mission-critical operations.\n\nTackle challenging real-world problems by building scalable and reliable software solutions for our next-generation robotic platforms, directly impacting mission success and technological advancement.\n\nContribute to the full software development lifecycle, from algorithm research and prototyping to implementation, testing, and deployment, in a fast-paced, multidisciplinary environment.\n\nInnovate to enhance processes and systems, driving ongoing excellence while executing rigorous testing and seamless deployment of code.\n\nREQUIRED QUALIFICATIONS\n\nSolid Engineering Fundamentals: A strong academic background in Computer Science, Software Engineering, Mathematics, or Physics, enabling you to tackle complex technical challenges.\n\nProficient C++ Developer: Minimum of 5 years of hands-on experience developing production-ready software solutions in C++.\n\nBuilding Data-Driven Innovati",
     "requirements": [
       "C++",
@@ -7754,6 +7754,46 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
+    "id": "andurilindustries-5236498007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Robotics Tracking and Fusion",
+    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
+    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Waltham, Massachusetts, United States \u2022 Waltham, MA (WMA-01)",
+    "locations": [
+      "Waltham, Massachusetts, United States",
+      "Waltham, MA (WMA-01)"
+    ],
+    "salary": "$220,000 - $292,000",
+    "salaryMin": 220000,
+    "salaryMax": 292000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
     "id": "andurilindustries-5236502007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Robotics Tracking and Fusion",
@@ -7819,46 +7859,6 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5236498007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Robotics Tracking and Fusion",
-    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
-    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness Robotics Fusion",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Waltham, Massachusetts, United States \u2022 Waltham, MA (WMA-01)",
-    "locations": [
-      "Waltham, Massachusetts, United States",
-      "Waltham, MA (WMA-01)"
-    ],
-    "salary": "$220,000 - $292,000",
-    "salaryMin": 220000,
-    "salaryMax": 292000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke\u2019s vision \u2014 \u201cAny sufficiently advanced technology is indistinguishable from magic\u201d \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nAnalyze system performance using high-fidelity simulations, innovative modeling tools, and rigorous statistical techniques to validate the benefits of our technology.\n\nDrive customer success by customizing algorithms and so",
     "requirements": [
       "Python",
@@ -8170,47 +8170,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5118980007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Tactical Networking",
-    "department": "Software : Software Platform : Tactical Networking",
-    "team": "Software : Software Platform : Tactical Networking",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Software Platform organization is seeking a Software Engineer to join Anduril\u2019s Tactical Networking Team. We build and operate the Layer 3 networking infrastructure that connects Anduril's autonomous systems and operators across denied, degraded, intermittent, and limited (DDIL) network environments. We own the full network lifecycle \u2014 secure VPN tunnels over tactical radios and satellite links, PKI and cryptographic identity for every node in the mesh, intelligent QoS traffic orchestration, and real-time network observability and management.\n\nSecurity is foundational to everything we build. Every link in the Lattice mesh is authenticated and encrypted, backed by a purpose-built PKI that handles certificate issuance, rotation, and revocation across thousands of intermittently connected nodes. We design to meet rigorous government compliance standards while remaining operationally practical for warfighters in the field.\n\nWHAT YOU'LL DO\n\nDesign and implement Layer 3 networking for DDIL environments \u2014 VPN tunnel management, dynamic routing, and multi-path failover across tactical radios, satellite, and wired transports\n\nBuild radio integration layers that abstract diverse tactical waveforms behind a unified networking interface\n\nDesign QoS scheduling and traffic shaping to ensure mission-critical data flows under severe bandwidth constraints\n\nBuild network management and orchestration systems for real-time topology configuration and adaptation\n\nArchitect PKI infrastructure for the Lattice mesh \u2014 certificate authorities, automated issuance/renewal, revocation (CRL/OCSP), and secure node bootstrapping\n\nDesign certificate lifecycle m",
-    "requirements": [
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "Kubernetes",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5237960007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Tactical Networking",
@@ -8236,6 +8195,47 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5237960007?gh_jid=5237960007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5237960007?gh_jid=5237960007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5237960007?gh_jid=5237960007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Software Platform organization is seeking a Software Engineer to join Anduril\u2019s Tactical Networking Team. We build and operate the Layer 3 networking infrastructure that connects Anduril's autonomous systems and operators across denied, degraded, intermittent, and limited (DDIL) network environments. We own the full network lifecycle \u2014 secure VPN tunnels over tactical radios and satellite links, PKI and cryptographic identity for every node in the mesh, intelligent QoS traffic orchestration, and real-time network observability and management.\n\nSecurity is foundational to everything we build. Every link in the Lattice mesh is authenticated and encrypted, backed by a purpose-built PKI that handles certificate issuance, rotation, and revocation across thousands of intermittently connected nodes. We design to meet rigorous government compliance standards while remaining operationally practical for warfighters in the field.\n\nWHAT YOU'LL DO\n\nDesign and implement Layer 3 networking for DDIL environments \u2014 VPN tunnel management, dynamic routing, and multi-path failover across tactical radios, satellite, and wired transports\n\nBuild radio integration layers that abstract diverse tactical waveforms behind a unified networking interface\n\nDesign QoS scheduling and traffic shaping to ensure mission-critical data flows under severe bandwidth constraints\n\nBuild network management and orchestration systems for real-time topology configuration and adaptation\n\nArchitect PKI infrastructure for the Lattice mesh \u2014 certificate authorities, automated issuance/renewal, revocation (CRL/OCSP), and secure node bootstrapping\n\nDesign certificate lifecycle m",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5118980007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Tactical Networking",
+    "department": "Software : Software Platform : Tactical Networking",
+    "team": "Software : Software Platform : Tactical Networking",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5118980007?gh_jid=5118980007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Software Platform organization is seeking a Software Engineer to join Anduril\u2019s Tactical Networking Team. We build and operate the Layer 3 networking infrastructure that connects Anduril's autonomous systems and operators across denied, degraded, intermittent, and limited (DDIL) network environments. We own the full network lifecycle \u2014 secure VPN tunnels over tactical radios and satellite links, PKI and cryptographic identity for every node in the mesh, intelligent QoS traffic orchestration, and real-time network observability and management.\n\nSecurity is foundational to everything we build. Every link in the Lattice mesh is authenticated and encrypted, backed by a purpose-built PKI that handles certificate issuance, rotation, and revocation across thousands of intermittently connected nodes. We design to meet rigorous government compliance standards while remaining operationally practical for warfighters in the field.\n\nWHAT YOU'LL DO\n\nDesign and implement Layer 3 networking for DDIL environments \u2014 VPN tunnel management, dynamic routing, and multi-path failover across tactical radios, satellite, and wired transports\n\nBuild radio integration layers that abstract diverse tactical waveforms behind a unified networking interface\n\nDesign QoS scheduling and traffic shaping to ensure mission-critical data flows under severe bandwidth constraints\n\nBuild network management and orchestration systems for real-time topology configuration and adaptation\n\nArchitect PKI infrastructure for the Lattice mesh \u2014 certificate authorities, automated issuance/renewal, revocation (CRL/OCSP), and secure node bootstrapping\n\nDesign certificate lifecycle m",
     "requirements": [
       "C++",
@@ -8343,36 +8343,37 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5252895007",
+    "id": "andurilindustries-5267904007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Vehicle Management Systems",
-    "department": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
-    "team": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
+    "department": "Maritime & Maneuver Dominance : Heavy Metal - Engineering & Operations : Systems Engineering",
+    "team": "Maritime & Maneuver Dominance : Heavy Metal - Engineering & Operations : Systems Engineering",
     "deptTrack": "Engineering",
     "category": "Platform",
-    "domain": "ML Engineering",
+    "domain": "Systems & Low-Level",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Quincy, Massachusetts, United States \u2022 Quincy, MA (QCY-01)",
+    "location": "Costa Mesa, California, United States \u2022 Santa Ana, CA (OC-42)",
     "locations": [
-      "Quincy, Massachusetts, United States",
-      "Quincy, MA (QCY-01)"
+      "Costa Mesa, California, United States",
+      "Santa Ana, CA (OC-42)"
     ],
-    "salary": "$191,000 - $253,000",
+    "salary": "$191,000 - $254,000",
     "salaryMin": 191000,
-    "salaryMax": 253000,
+    "salaryMax": 254000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defense capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of embedded and/or safety critical software integrated in to our products. This includes device management, drivers, firmware, power management, networking, and contingency management and recovery. We expect Senior So",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Maritime Division is transforming American sea power to meet the defining national security challenges of our era and secure our future of maritime dominance.\n\nWe are scaling at an historic pace, anchored by Arsenal-2, our new software-defined shipyard being built in Baltimore County, Maryland. It's part of a new $6.6 billion investment in America's submarine industrial base.\n\nArsenal-2 is purpose-built to break long-standing industrial bottlenecks and scale production of critical components for the Navy's Virginia-class attack submarines to support fleet requirements. At the same time, it will build the industrial muscle to field our next-generation AUVs at scale.\n\nWe aren't waiting for the new shipyard to be completed. The work on this transformation starts right now, with development inside our new 160,000 square foot Proto-Factory in Orange County, California, where the team is already laying the foundation. As the prototyping hub for Arsenal-2, this facility gives us a multi-year head start, proving out the advanced manufacturing methods, digital workflows, and quality systems that will scale across our broader shipyard network.\n\nIn Anduril's Maritime Division, we are actively building America's next decisive advantage at sea\u2014and this is the moment to join us.\n\nABOUT THE JOB\n\nYou will own the Vehicle Management System for a maritime autonomous vehicle. Reporting to the Cognitive Systems Lead, you will design the supervisory software that monitors vehicle health, manages operational modes, responds to faults, and coordinates across all subsystems.\n\nThe vehicle runs multi-day missions with no operator link, so the VMS ",
     "requirements": [
+      "C++",
+      "Rust",
       "C",
-      "Computer Vision",
-      "Operating Systems"
+      "Computer Vision"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -8419,37 +8420,36 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5267904007",
+    "id": "andurilindustries-5252895007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Vehicle Management Systems",
-    "department": "Maritime & Maneuver Dominance : Heavy Metal - Engineering & Operations : Systems Engineering",
-    "team": "Maritime & Maneuver Dominance : Heavy Metal - Engineering & Operations : Systems Engineering",
+    "department": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
+    "team": "Maritime & Maneuver Dominance : Undersea Reconnaissance & Strike - Engineering & Operations",
     "deptTrack": "Engineering",
     "category": "Platform",
-    "domain": "Systems & Low-Level",
+    "domain": "ML Engineering",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Santa Ana, CA (OC-42)",
+    "location": "Quincy, Massachusetts, United States \u2022 Quincy, MA (QCY-01)",
     "locations": [
-      "Costa Mesa, California, United States",
-      "Santa Ana, CA (OC-42)"
+      "Quincy, Massachusetts, United States",
+      "Quincy, MA (QCY-01)"
     ],
-    "salary": "$191,000 - $254,000",
+    "salary": "$191,000 - $253,000",
     "salaryMin": 191000,
-    "salaryMax": 254000,
+    "salaryMax": 253000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Maritime Division is transforming American sea power to meet the defining national security challenges of our era and secure our future of maritime dominance.\n\nWe are scaling at an historic pace, anchored by Arsenal-2, our new software-defined shipyard being built in Baltimore County, Maryland. It's part of a new $6.6 billion investment in America's submarine industrial base.\n\nArsenal-2 is purpose-built to break long-standing industrial bottlenecks and scale production of critical components for the Navy's Virginia-class attack submarines to support fleet requirements. At the same time, it will build the industrial muscle to field our next-generation AUVs at scale.\n\nWe aren't waiting for the new shipyard to be completed. The work on this transformation starts right now, with development inside our new 160,000 square foot Proto-Factory in Orange County, California, where the team is already laying the foundation. As the prototyping hub for Arsenal-2, this facility gives us a multi-year head start, proving out the advanced manufacturing methods, digital workflows, and quality systems that will scale across our broader shipyard network.\n\nIn Anduril's Maritime Division, we are actively building America's next decisive advantage at sea\u2014and this is the moment to join us.\n\nABOUT THE JOB\n\nYou will own the Vehicle Management System for a maritime autonomous vehicle. Reporting to the Cognitive Systems Lead, you will design the supervisory software that monitors vehicle health, manages operational modes, responds to faults, and coordinates across all subsystems.\n\nThe vehicle runs multi-day missions with no operator link, so the VMS ",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defense capability.\n\nAbout the Job\n\nSenior Software Engineers independently drive the delivery of a variety of embedded and/or safety critical software integrated in to our products. This includes device management, drivers, firmware, power management, networking, and contingency management and recovery. We expect Senior So",
     "requirements": [
-      "C++",
-      "Rust",
       "C",
-      "Computer Vision"
+      "Computer Vision",
+      "Operating Systems"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -8497,47 +8497,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5312905007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer, Video",
-    "department": "Software : Software Platform : Video",
-    "team": "Software : Software Platform : Video",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Seattle, Washington, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Seattle, Washington, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$191,000 - $254,000",
-    "salaryMin": 191000,
-    "salaryMax": 254000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe TRS team at Anduril develops aerial small drones (Group 1-3) and all equipment to test, deploy and operate. The team is responsible for taking products like Ghost, Anvil, Bolt and Altius from paper sketches to operational systems. We work in close coordination with specialist teams to solve some of the hardest problems facing our customers. We are looking for software engineers, hardware engineers, roboticists, and front-end mobile developers who are excited about creating a powerful robotics platform that can be tasked and viewed in real-time through a variety of interfaces.\n\nWHAT YOU'LL DO\n\nThe role of our video pipeline engineers is to develop real-time and asynchronous video feeds from remote deployments to web, virtual reality clients, computer vision front-end and back-end pipelines. Video pipeline engineers help design the ISR payloads for drones and the camera systems used in our other existing and future products. They also have some computer vision overlap with e.g. object detection. Prior experience with relevant video technologies is required for this role.\n\nREQUIRED QUALIFICATIONS\n\nEmbedded software experience with C++/Rust\n\nBS degree in an engineering discipline\n\nGeneral understanding of camera hardware and video formats\n\nSolid understanding of writing reliable, multi-threaded software\n\nMust be able to obtain and hold a U.S. Secret Security Clearance.\n\nPREFERRED QUALIFICATIONS\n\nThe following (below) is preferred, but elements can be learned on the job as needed:\n\nEmbedded Linux software development experience. NixOS experience a plus.\n\nTools: vl42, ffmpeg, WebRTC, OpenCV, Python\n\nFormats: MP4, MPEG-TS, MISB KLV st",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "C",
-      "Computer Vision",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5316192007",
     "company": "Anduril",
     "title": "Senior Software Engineer, Video",
@@ -8563,6 +8522,47 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe TRS team at Anduril develops aerial small drones (Group 1-3) and all equipment to test, deploy and operate. The team is responsible for taking products like Ghost, Anvil, Bolt and Altius from paper sketches to operational systems. We work in close coordination with specialist teams to solve some of the hardest problems facing our customers. We are looking for software engineers, hardware engineers, roboticists, and front-end mobile developers who are excited about creating a powerful robotics platform that can be tasked and viewed in real-time through a variety of interfaces.\n\nWHAT YOU'LL DO\n\nThe role of our video pipeline engineers is to develop real-time and asynchronous video feeds from remote deployments to web, virtual reality clients, computer vision front-end and back-end pipelines. Video pipeline engineers help design the ISR payloads for drones and the camera systems used in our other existing and future products. They also have some computer vision overlap with e.g. object detection. Prior experience with relevant video technologies is required for this role.\n\nREQUIRED QUALIFICATIONS\n\nEmbedded software experience with C++/Rust\n\nBS degree in an engineering discipline\n\nGeneral understanding of camera hardware and video formats\n\nSolid understanding of writing reliable, multi-threaded software\n\nMust be able to obtain and hold a U.S. Secret Security Clearance.\n\nPREFERRED QUALIFICATIONS\n\nThe following (below) is preferred, but elements can be learned on the job as needed:\n\nEmbedded Linux software development experience. NixOS experience a plus.\n\nTools: vl42, ffmpeg, WebRTC, OpenCV, Python\n\nFormats: MP4, MPEG-TS, MISB KLV st",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "C",
+      "Computer Vision",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5312905007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer, Video",
+    "department": "Software : Software Platform : Video",
+    "team": "Software : Software Platform : Video",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Seattle, Washington, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Seattle, Washington, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$191,000 - $254,000",
+    "salaryMin": 191000,
+    "salaryMax": 254000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe TRS team at Anduril develops aerial small drones (Group 1-3) and all equipment to test, deploy and operate. The team is responsible for taking products like Ghost, Anvil, Bolt and Altius from paper sketches to operational systems. We work in close coordination with specialist teams to solve some of the hardest problems facing our customers. We are looking for software engineers, hardware engineers, roboticists, and front-end mobile developers who are excited about creating a powerful robotics platform that can be tasked and viewed in real-time through a variety of interfaces.\n\nWHAT YOU'LL DO\n\nThe role of our video pipeline engineers is to develop real-time and asynchronous video feeds from remote deployments to web, virtual reality clients, computer vision front-end and back-end pipelines. Video pipeline engineers help design the ISR payloads for drones and the camera systems used in our other existing and future products. They also have some computer vision overlap with e.g. object detection. Prior experience with relevant video technologies is required for this role.\n\nREQUIRED QUALIFICATIONS\n\nEmbedded software experience with C++/Rust\n\nBS degree in an engineering discipline\n\nGeneral understanding of camera hardware and video formats\n\nSolid understanding of writing reliable, multi-threaded software\n\nMust be able to obtain and hold a U.S. Secret Security Clearance.\n\nPREFERRED QUALIFICATIONS\n\nThe following (below) is preferred, but elements can be learned on the job as needed:\n\nEmbedded Linux software development experience. NixOS experience a plus.\n\nTools: vl42, ffmpeg, WebRTC, OpenCV, Python\n\nFormats: MP4, MPEG-TS, MISB KLV st",
     "requirements": [
       "Python",
@@ -8616,49 +8616,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5281223007",
-    "company": "Anduril",
-    "title": "Senior Software Engineer- Infrastructure",
-    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Waltham, Massachusetts, United States \u2022 Broomfield, CO (CO-02)",
-    "locations": [
-      "Waltham, Massachusetts, United States",
-      "Broomfield, CO (CO-02)"
-    ],
-    "salary": "$142,000 - $188,000",
-    "salaryMin": 142000,
-    "salaryMax": 188000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAnduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAt Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology.\n\nAbout the Job\n\nWe are looking to hire an Infrastructure / DevOps Engineer to join our growing Battlespace Awareness team. This role own",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "C",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-      "GitHub"
-    ],
-    "preferred": [
-      "Computer Vision"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5274646007",
     "company": "Anduril",
     "title": "Senior Software Engineer- Infrastructure",
@@ -8685,6 +8642,49 @@ const seedJobs = [
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5274646007?gh_jid=5274646007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5274646007?gh_jid=5274646007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAnduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAt Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology.\n\nAbout the Job\n\nWe are looking to hire a Senior Infrastructure / DevOps Engineer to join our growing Battlespace Awareness team. This ro",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "C",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GitHub"
+    ],
+    "preferred": [
+      "Computer Vision"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5281223007",
+    "company": "Anduril",
+    "title": "Senior Software Engineer- Infrastructure",
+    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
+    "team": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Waltham, Massachusetts, United States \u2022 Broomfield, CO (CO-02)",
+    "locations": [
+      "Waltham, Massachusetts, United States",
+      "Broomfield, CO (CO-02)"
+    ],
+    "salary": "$142,000 - $188,000",
+    "salaryMin": 142000,
+    "salaryMax": 188000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAnduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAt Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology.\n\nAbout the Job\n\nWe are looking to hire an Infrastructure / DevOps Engineer to join our growing Battlespace Awareness team. This role own",
     "requirements": [
       "Python",
       "C++",
@@ -9480,48 +9480,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5134169007",
-    "company": "Anduril",
-    "title": "Software Engineer, Air Defense",
-    "department": "AFS : Air Defense Engineering",
-    "team": "AFS : Air Defense Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Irvine, CA (OC-62)",
-    "locations": [
-      "Broomfield, Colorado, United States",
-      "Irvine, CA (OC-62)"
-    ],
-    "salary": "$144,000 - $191,000",
-    "salaryMin": 144000,
-    "salaryMax": 191000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Air Defense team builds robots that find other robots and knock them out of the sky. At a time when air superiority can no longer be taken for granted, the Air Defense Team provides mission critical capabilities to warfighters. From detection to tracking, identification, deterrence, and defeat, our family of networked sensors and effectors enables our customers to rapidly close the kill chain against a broad range of Unmanned Aerial System (UAS) threats. Working across product, engineering, sales, logistics, operations, and mission success, the Air Defense team develops, tests, deploys, and sustains the Anduril Air Defense Family of Systems (FoS) in challenging operational environments worldwide.\n\nABOUT THE JOB\n\nWe're seeking a Software Engineer to join our rapidly growing team in Broomfield, CO. As a Software Engineer on the Air Defense team, you will solve a wide variety of problems involving networking, autonomy, systems integration, robotics, and more, while making pragmatic engineering tradeoffs along the way. Your efforts will ensure that Anduril products seamlessly work together to achieve a variety of critical outcomes. Above all, Mission Software Engineers are driven by a \u201cWhatever It Takes\u201d mindset\u2014executing in an\u00a0 expedient ,\u00a0 scalable , and\u00a0 pragmatic way while keeping the mission top-of-mind and making sound engineering decisions to deliver successful outcomes correctly, on-time, and with high quality.\n\nWHAT YOU\u2019LL DO\n\nOwn the software solutions that are deployed to customers\n\nWrite code to improve products and scale the mission capability to more customers\n\nCollaborate across multiple teams to plan, build, and tes",
-    "requirements": [
-      "Python",
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "JavaScript",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5151652007",
     "company": "Anduril",
     "title": "Software Engineer, Air Defense",
@@ -9548,6 +9506,48 @@ const seedJobs = [
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5151652007?gh_jid=5151652007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5151652007?gh_jid=5151652007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Air Defense team builds robots that find other robots and knock them out of the sky. At a time when air superiority can no longer be taken for granted, the Air Defense Team provides mission critical capabilities to warfighters. From detection to tracking, identification, deterrence, and defeat, our family of networked sensors and effectors enables our customers to rapidly close the kill chain against a broad range of Unmanned Aerial System (UAS) threats. Working across product, engineering, sales, logistics, operations, and mission success, the Air Defense team develops, tests, deploys, and sustains the Anduril Air Defense Family of Systems (FoS) in challenging operational environments worldwide.\n\nABOUT THE JOB\n\nWe're seeking a Software Engineer to join our rapidly growing team in Irvine, CA. As a Software Engineer on the Air Defense team, you will solve a wide variety of problems involving networking, autonomy, systems integration, robotics, and more, while making pragmatic engineering tradeoffs along the way. Your efforts will ensure that Anduril products seamlessly work together to achieve a variety of critical outcomes. Above all, Mission Software Engineers are driven by a \u201cWhatever It Takes\u201d mindset\u2014executing in an\u00a0 expedient ,\u00a0 scalable , and\u00a0 pragmatic way while keeping the mission top-of-mind and making sound engineering decisions to deliver successful outcomes correctly, on-time, and with high quality.\n\nWHAT YOU\u2019LL DO\n\nOwn the software solutions that are deployed to customers\n\nWrite code to improve products and scale the mission capability to more customers\n\nCollaborate across multiple teams to plan, build, and test co",
+    "requirements": [
+      "Python",
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "JavaScript",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5134169007",
+    "company": "Anduril",
+    "title": "Software Engineer, Air Defense",
+    "department": "AFS : Air Defense Engineering",
+    "team": "AFS : Air Defense Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Broomfield, Colorado, United States \u2022 Irvine, CA (OC-62)",
+    "locations": [
+      "Broomfield, Colorado, United States",
+      "Irvine, CA (OC-62)"
+    ],
+    "salary": "$144,000 - $191,000",
+    "salaryMin": 144000,
+    "salaryMax": 191000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Air Defense team builds robots that find other robots and knock them out of the sky. At a time when air superiority can no longer be taken for granted, the Air Defense Team provides mission critical capabilities to warfighters. From detection to tracking, identification, deterrence, and defeat, our family of networked sensors and effectors enables our customers to rapidly close the kill chain against a broad range of Unmanned Aerial System (UAS) threats. Working across product, engineering, sales, logistics, operations, and mission success, the Air Defense team develops, tests, deploys, and sustains the Anduril Air Defense Family of Systems (FoS) in challenging operational environments worldwide.\n\nABOUT THE JOB\n\nWe're seeking a Software Engineer to join our rapidly growing team in Broomfield, CO. As a Software Engineer on the Air Defense team, you will solve a wide variety of problems involving networking, autonomy, systems integration, robotics, and more, while making pragmatic engineering tradeoffs along the way. Your efforts will ensure that Anduril products seamlessly work together to achieve a variety of critical outcomes. Above all, Mission Software Engineers are driven by a \u201cWhatever It Takes\u201d mindset\u2014executing in an\u00a0 expedient ,\u00a0 scalable , and\u00a0 pragmatic way while keeping the mission top-of-mind and making sound engineering decisions to deliver successful outcomes correctly, on-time, and with high quality.\n\nWHAT YOU\u2019LL DO\n\nOwn the software solutions that are deployed to customers\n\nWrite code to improve products and scale the mission capability to more customers\n\nCollaborate across multiple teams to plan, build, and tes",
     "requirements": [
       "Python",
       "C++",
@@ -9650,46 +9650,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5281215007",
-    "company": "Anduril",
-    "title": "Software Engineer, Battlespace Awareness",
-    "department": "Mission Systems : Battlespace Awareness Engineering",
-    "team": "Mission Systems : Battlespace Awareness Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Waltham, Massachusetts, United States \u2022 Broomfield, CO (CO-02)",
-    "locations": [
-      "Waltham, Massachusetts, United States",
-      "Broomfield, CO (CO-02)"
-    ],
-    "salary": "$167,000 - $222,000",
-    "salaryMin": 167000,
-    "salaryMax": 222000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Software Engineers excel at developing state-of-the art algorithms and software that solve scientific problems with real-world applications. Working in small innovative teams, our software engineers build solutions that make a difference. Our research endeavors don\u2019t end once we\u2019ve written a journal or conference paper describing our technology; rather, our work is complete when our technology has been deployed in mission-critical systems and our customers within government and industry are successful. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d Anduril is seeking talented \u201cmagicians\u201d to join in our mission to expand the boundary of what\u2019s possible.\n\nWHAT YOU WILL DO:\n\nContribute to the direction of a small team with your expertise and ideas\n\nPrototype state-of-the-art software solutions in an agile development environment\n\nImplement high-performance software spanning the spectrum from tactical systems to web applications\n\nUse high-fidelity modeling and simulation environments, innovative analysis tools, and sound analysis techniques to quantify the benefit of our technology\n\nEngage with our customers, to ensure successful outcomes for their mission-critical needs\n\nWork with all aspects of the software development lifecycle\n\nHelp your colleagues and customers understand what you\u2019re doing and why\n\nREQUIRED QUALIFICATIONS\n\n5+ years of professional software engineering experience\n\nBachelor's degree in mathematics, physics, engineering, or other technical field (advanced degree strongly preferred)\n\nC/C++, Python, and Matlab;\n\nBig data/NoSQL/database te",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5281214007",
     "company": "Anduril",
     "title": "Software Engineer, Battlespace Awareness",
@@ -9730,7 +9690,47 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5008367007",
+    "id": "andurilindustries-5281215007",
+    "company": "Anduril",
+    "title": "Software Engineer, Battlespace Awareness",
+    "department": "Mission Systems : Battlespace Awareness Engineering",
+    "team": "Mission Systems : Battlespace Awareness Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Waltham, Massachusetts, United States \u2022 Broomfield, CO (CO-02)",
+    "locations": [
+      "Waltham, Massachusetts, United States",
+      "Broomfield, CO (CO-02)"
+    ],
+    "salary": "$167,000 - $222,000",
+    "salaryMin": 167000,
+    "salaryMax": 222000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Software Engineers excel at developing state-of-the art algorithms and software that solve scientific problems with real-world applications. Working in small innovative teams, our software engineers build solutions that make a difference. Our research endeavors don\u2019t end once we\u2019ve written a journal or conference paper describing our technology; rather, our work is complete when our technology has been deployed in mission-critical systems and our customers within government and industry are successful. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d Anduril is seeking talented \u201cmagicians\u201d to join in our mission to expand the boundary of what\u2019s possible.\n\nWHAT YOU WILL DO:\n\nContribute to the direction of a small team with your expertise and ideas\n\nPrototype state-of-the-art software solutions in an agile development environment\n\nImplement high-performance software spanning the spectrum from tactical systems to web applications\n\nUse high-fidelity modeling and simulation environments, innovative analysis tools, and sound analysis techniques to quantify the benefit of our technology\n\nEngage with our customers, to ensure successful outcomes for their mission-critical needs\n\nWork with all aspects of the software development lifecycle\n\nHelp your colleagues and customers understand what you\u2019re doing and why\n\nREQUIRED QUALIFICATIONS\n\n5+ years of professional software engineering experience\n\nBachelor's degree in mathematics, physics, engineering, or other technical field (advanced degree strongly preferred)\n\nC/C++, Python, and Matlab;\n\nBig data/NoSQL/database te",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Computer Vision",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5009240007",
     "company": "Anduril",
     "title": "Software Engineer, C++",
     "department": "Templates: ENG",
@@ -9740,9 +9740,9 @@ const seedJobs = [
     "domain": "Systems & Low-Level",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Bellevue, Washington, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Costa Mesa, California, United States",
+      "Bellevue, Washington, United States",
       "Costa Mesa, CA (OC-00)"
     ],
     "salary": "$167,000 - $222,000",
@@ -9752,9 +9752,9 @@ const seedJobs = [
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007#app",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 3 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
     "requirements": [
       "C++",
@@ -9806,46 +9806,77 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5275463007",
+    "id": "andurilindustries-5008367007",
     "company": "Anduril",
     "title": "Software Engineer, C++",
-    "department": "Mission Systems : Battlespace Awareness Engineering",
-    "team": "Mission Systems : Battlespace Awareness Engineering",
+    "department": "Templates: ENG",
+    "team": "Templates: ENG",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "AI / LLM Infra",
+    "domain": "Systems & Low-Level",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Broomfield, CO (CO-02) \u2022 Fort Collins, CO (CO-11)",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Broomfield, Colorado, United States",
-      "Fort Collins, Colorado, United States",
-      "Broomfield, CO (CO-02)",
-      "Fort Collins, CO (CO-11)"
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)"
     ],
-    "salary": "$111,000 - $147,000",
-    "salaryMin": 111000,
-    "salaryMax": 147000,
+    "salary": "$167,000 - $222,000",
+    "salaryMin": 167000,
+    "salaryMax": 222000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Air & Missile Defense Radar team develops cutting-edge tracking algorithms and software systems that detect, track, and characterize airborne threats in real-time. Working in small, focused teams, our software engineers design and implement sophisticated tracking solutions that protect lives and critical assets. Our work spans the full spectrum\u2014from developing novel multi-target tracking algorithms to building high-performance distributed systems that process massive amounts of sensor data in milliseconds\n\nWe don't just publish papers; we deploy production-grade systems that our government and industry customers depend on for mission-critical operations. If you're passionate about applying mathematics, software engineering, and signal processing to solve complex real-world problems, we want to hear from you.\n\nWHAT YOU WILL DO\n\nDesign and implement advanced tracking algorithms for novel air and missile threats, including multi-target tracking, track fusion, and discrimination techniques\n\nDevelop high-performance, real-time software systems that process radar sensor data and maintain tracks on dozens to hundreds of simultaneous targets\n\nBuild and leverage modeling & simulation environments to validate tracking performance, quantify system capabilities, and identify areas for improvement\n\nCollaborate directly with radar engineers and system architects to integrate tracking solutions into end-to-end defense systems\n\nOptimize tracking software for performance-critical environments where milliseconds matter\n\nCommunicate technical concepts and trade-offs to cross-functional teams, program leadership, and customers to drive infor",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5008367007?gh_jid=5008367007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 3 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
     "requirements": [
-      "Python",
       "C++",
       "C",
-      "Distributed Systems",
-      "JavaScript",
-      "React",
-      "Node.js",
       "Computer Vision"
     ],
     "preferred": [
-      "Machine Learning"
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5042843007",
+    "company": "Anduril",
+    "title": "Software Engineer, C++",
+    "department": "Templates: ENG",
+    "team": "Templates: ENG",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Boston, Massachusetts, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$167,000 - $222,000",
+    "salaryMin": 167000,
+    "salaryMax": 222000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 3 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
+    "requirements": [
+      "C++",
+      "C",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -9896,77 +9927,46 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5009240007",
+    "id": "andurilindustries-5275463007",
     "company": "Anduril",
     "title": "Software Engineer, C++",
-    "department": "Templates: ENG",
-    "team": "Templates: ENG",
+    "department": "Mission Systems : Battlespace Awareness Engineering",
+    "team": "Mission Systems : Battlespace Awareness Engineering",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "Systems & Low-Level",
+    "domain": "AI / LLM Infra",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Bellevue, Washington, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Broomfield, Colorado, United States \u2022 Fort Collins, Colorado, United States \u2022 Broomfield, CO (CO-02) \u2022 Fort Collins, CO (CO-11)",
     "locations": [
-      "Bellevue, Washington, United States",
-      "Costa Mesa, CA (OC-00)"
+      "Broomfield, Colorado, United States",
+      "Fort Collins, Colorado, United States",
+      "Broomfield, CO (CO-02)",
+      "Fort Collins, CO (CO-11)"
     ],
-    "salary": "$167,000 - $222,000",
-    "salaryMin": 167000,
-    "salaryMax": 222000,
+    "salary": "$111,000 - $147,000",
+    "salaryMin": 111000,
+    "salaryMax": 147000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5009240007?gh_jid=5009240007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 3 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Air & Missile Defense Radar team develops cutting-edge tracking algorithms and software systems that detect, track, and characterize airborne threats in real-time. Working in small, focused teams, our software engineers design and implement sophisticated tracking solutions that protect lives and critical assets. Our work spans the full spectrum\u2014from developing novel multi-target tracking algorithms to building high-performance distributed systems that process massive amounts of sensor data in milliseconds\n\nWe don't just publish papers; we deploy production-grade systems that our government and industry customers depend on for mission-critical operations. If you're passionate about applying mathematics, software engineering, and signal processing to solve complex real-world problems, we want to hear from you.\n\nWHAT YOU WILL DO\n\nDesign and implement advanced tracking algorithms for novel air and missile threats, including multi-target tracking, track fusion, and discrimination techniques\n\nDevelop high-performance, real-time software systems that process radar sensor data and maintain tracks on dozens to hundreds of simultaneous targets\n\nBuild and leverage modeling & simulation environments to validate tracking performance, quantify system capabilities, and identify areas for improvement\n\nCollaborate directly with radar engineers and system architects to integrate tracking solutions into end-to-end defense systems\n\nOptimize tracking software for performance-critical environments where milliseconds matter\n\nCommunicate technical concepts and trade-offs to cross-functional teams, program leadership, and customers to drive infor",
     "requirements": [
+      "Python",
       "C++",
       "C",
+      "Distributed Systems",
+      "JavaScript",
+      "React",
+      "Node.js",
       "Computer Vision"
     ],
     "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5042843007",
-    "company": "Anduril",
-    "title": "Software Engineer, C++",
-    "department": "Templates: ENG",
-    "team": "Templates: ENG",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Boston, Massachusetts, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$167,000 - $222,000",
-    "salaryMin": 167000,
-    "salaryMax": 222000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5042843007?gh_jid=5042843007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE JOB\n\nAt Anduril, our Software Engineers are at the forefront of defense technology, crafting high-impact, cutting-edge solutions that redefine innovation. You'll dive into a diverse range of projects, partnering with brilliant minds across disciplines to engineer robust software systems that empower our mission-critical operations. We're seeking talented C++ software engineers on several teams to contribute to projects that are shaping the future of defense.\n\nWHAT YOU\u2019LL DO\n\nDesign, develop, and optimize high-performance, low-latency C++ software for critical defense applications, systems, and infrastructure.\n\nEngineer robust, efficient, and scalable solutions, tackling complex algorithmic challenges and memory management critical for real-time operations.\n\nCollaborate closely with hardware engineers, systems engineers, and other software disciplines to integrate C++ components and ensure seamless system functionality.\n\nDebug, test, and profile C++ code to identify and resolve performance bottlenecks and ensure system reliability and stability.\n\nContribute to the full software development lifecycle, from architectural design and implementation to rigorous testing and deployment of advanced C++ systems.\n\nREQUIRED QUALIFICATIONS\n\nDeep Technical Acumen: A robust foundation in Computer Science, Software Engineering, Mathematics, or Physics, enabling a strong understanding of low-level systems and algorithmic complexity.\n\nMastery of C++: Minimum of 3 years of demonstrated professional experience in developing high-performance, complex software solutions using modern C++.\n\nBuilding Performant Systems: Proven ability to design and implement sof",
-    "requirements": [
-      "C++",
-      "C",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
+      "Machine Learning"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -10353,46 +10353,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5281216007",
-    "company": "Anduril",
-    "title": "Software Engineer, Rust",
-    "department": "Mission Systems : Battlespace Awareness Engineering",
-    "team": "Mission Systems : Battlespace Awareness Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Broomfield, Colorado, United States \u2022 Broomfield, CO (CO-02)",
-    "locations": [
-      "Broomfield, Colorado, United States",
-      "Broomfield, CO (CO-02)"
-    ],
-    "salary": "$144,000 - $192,000",
-    "salaryMin": 144000,
-    "salaryMax": 192000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke's vision \u2014 \"Any sufficiently advanced technology is indistinguishable from magic\" \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nArchitect, maintain, and evolve complex software systems, refactoring existing codebases to improve performance, maintainability, and scalability.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance Rust software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nApply software design patterns and architectural best practices to man",
-    "requirements": [
-      "Python",
-      "Rust",
-      "C",
-      "Computer Vision",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-5281217007",
     "company": "Anduril",
     "title": "Software Engineer, Rust",
@@ -10433,44 +10393,41 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5225303007",
+    "id": "andurilindustries-5281216007",
     "company": "Anduril",
-    "title": "Software Engineer, Satellite Command and Control",
-    "department": "AFS : Space Engineering",
-    "team": "AFS : Space Engineering",
+    "title": "Software Engineer, Rust",
+    "department": "Mission Systems : Battlespace Awareness Engineering",
+    "team": "Mission Systems : Battlespace Awareness Engineering",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "Systems & Low-Level",
+    "domain": "AI / LLM Infra",
     "seniority": "Mid / General",
     "employmentType": "Full-time",
-    "location": "Colorado Springs, Colorado, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Broomfield, Colorado, United States \u2022 Broomfield, CO (CO-02)",
     "locations": [
-      "Colorado Springs, Colorado, United States",
-      "Costa Mesa, CA (OC-00)"
+      "Broomfield, Colorado, United States",
+      "Broomfield, CO (CO-02)"
     ],
-    "salary": "$143,000 - $191,000",
-    "salaryMin": 143000,
-    "salaryMax": 191000,
+    "salary": "$144,000 - $192,000",
+    "salaryMin": 144000,
+    "salaryMax": 192000,
     "salaryCurrency": "USD",
     "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nThe Lattice for Space C2 (LSC2) team owns the ground command-and-control platform \u2014 the services that interface directly with radios, ground-station networks, and flight computers to execute satellite missions in production.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will build, deploy, and operate the command-and-control software that flies real space missions \u2014 the ground-side services that plan missions, command spacecraft, ingest and serve telemetry, drive antennas and ground stations, and keep deployed satellite systems running in production. You will develop modular capabilities on top of the Anduril Lattice software platform to support DoD and IC customers across the space domain, architecting Space C2 services, infrastructure, algorithms, and integrations that span both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation's critical defense for decades, as well as new space systems being added to the set of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationa",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5281216007?gh_jid=5281216007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAt Anduril, our Software Engineers specialize in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Inspired by Arthur C. Clarke's vision \u2014 \"Any sufficiently advanced technology is indistinguishable from magic\" \u2014 we aim to achieve groundbreaking results in target tracking, state estimation, and situational awareness. We are currently seeking highly talented technologists to join our mission and redefine the future of defense technology.\n\nWHAT YOU WILL DO:\n\nDefine and influence the direction of a small team, leveraging your subject-matter expertise in target tracking and state estimation.\n\nArchitect, maintain, and evolve complex software systems, refactoring existing codebases to improve performance, maintainability, and scalability.\n\nPrototype and deploy state-of-the-art algorithms for tracking, multi-sensor data fusion, and state estimation in agile, iterative development environments.\n\nDevelop high-performance Rust software for real-time systems, ranging from tactical implementations to simulation environments and decision support tools.\n\nDesign and implement robust filters, estimators, and probabilistic reasoning systems that enable actionable insights from noisy, ambiguous, or incomplete sensor data.\n\nApply software design patterns and architectural best practices to man",
     "requirements": [
-      "C++",
+      "Python",
       "Rust",
-      "Go",
       "C",
-      "Kubernetes",
-      "Azure",
-      "Distributed Systems",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "preferred": [
-      "gRPC"
+      "Large-scale distributed systems & AI infrastructure"
     ],
     "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
@@ -10501,6 +10458,49 @@ const seedJobs = [
     "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007",
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nThe Lattice for Space C2 (LSC2) team owns the ground command-and-control platform \u2014 the services that interface directly with radios, ground-station networks, and flight computers to execute satellite missions in production.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will build, deploy, and operate the command-and-control software that flies real space missions \u2014 the ground-side services that plan missions, command spacecraft, ingest and serve telemetry, drive antennas and ground stations, and keep deployed satellite systems running in production. You will develop modular capabilities on top of the Anduril Lattice software platform to support DoD and IC customers across the space domain, architecting Space C2 services, infrastructure, algorithms, and integrations that span both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation's critical defense for decades, as well as new space systems being added to the set of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationa",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "Kubernetes",
+      "Azure",
+      "Distributed Systems",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "gRPC"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5225303007",
+    "company": "Anduril",
+    "title": "Software Engineer, Satellite Command and Control",
+    "department": "AFS : Space Engineering",
+    "team": "AFS : Space Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Colorado Springs, Colorado, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Colorado Springs, Colorado, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$143,000 - $191,000",
+    "salaryMin": 143000,
+    "salaryMax": 191000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nAnduril's Space team is dedicated to expanding our AI-powered capabilities into the final frontier, enhancing Space Domain Awareness, Space Control, and Command and Control for U.S. military and allied partners. We're developing fully integrated hardware and software systems, including Lattice for Space Missions and modular payloads, to address growing threats in space and ensure our Guardians maintain a decisive advantage in this contested warfighting domain.\n\nThe Lattice for Space C2 (LSC2) team owns the ground command-and-control platform \u2014 the services that interface directly with radios, ground-station networks, and flight computers to execute satellite missions in production.\n\nABOUT THE JOB\n\nAs a Software Engineer on Space Ground Software, you will build, deploy, and operate the command-and-control software that flies real space missions \u2014 the ground-side services that plan missions, command spacecraft, ingest and serve telemetry, drive antennas and ground stations, and keep deployed satellite systems running in production. You will develop modular capabilities on top of the Anduril Lattice software platform to support DoD and IC customers across the space domain, architecting Space C2 services, infrastructure, algorithms, and integrations that span both orbital and ground systems. The Anduril Space C2 capability development will involve integration with legacy systems that have been part of our nation's critical defense for decades, as well as new space systems being added to the set of orbital and ground-based capabilities.\n\nWe work with mission partners and operators to deploy reliable and robust capabilities on operationa",
     "requirements": [
       "C++",
@@ -11200,102 +11200,20 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5176538007",
+    "id": "andurilindustries-5310639007",
     "company": "Anduril",
     "title": "Staff Software Engineer",
-    "department": "Corporate Technology : ArsenalOS",
-    "team": "Corporate Technology : ArsenalOS",
+    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations : Software Engineering",
+    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations : Software Engineering",
     "deptTrack": "Engineering",
     "category": "SWE",
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "location": "Sydney, New South Wales, Australia \u2022 Alexandria, AUS (SYD-11)",
     "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$220,000 - $292,000",
-    "salaryMin": 220000,
-    "salaryMax": 292000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAnduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM:\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It connects the full lifecycle, from concept to build to field feedback, into one operating environment built for speed, traceability, autonomy, and continuous improvement. That environment includes not just the software used to design, plan, and execute work, but also the factory-facing infrastructure that connects operators, machines, test systems, and OT networks into the same adaptive Build Chain. It is not a support function, but rather a strategic investment by Anduril that the operating system of the hardware lifecycle is how we win. It will be one of the mechanisms by which Anduril out-builds, out-adapts, and out-scales the traditional defense industrial base.\n\nTo move at the speed of software, our warehouse and material operations must be equally agile. The Senior Software Product Manager, Warehouse Management Systems owns the digital system th",
-    "requirements": [
-      "AWS",
-      "Distributed Systems",
-      "System Design",
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5176536007",
-    "company": "Anduril",
-    "title": "Staff Software Engineer",
-    "department": "Corporate Technology : ArsenalOS",
-    "team": "Corporate Technology : ArsenalOS",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Atlanta, Georgia, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Atlanta, Georgia, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "$190,000 - $252,000",
-    "salaryMin": 190000,
-    "salaryMax": 252000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
-    "requirements": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5209998007",
-    "company": "Anduril",
-    "title": "Staff Software Engineer",
-    "department": "Corporate Technology : ArsenalOS",
-    "team": "Corporate Technology : ArsenalOS",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Boston, Massachusetts, United States",
-      "Costa Mesa, CA (OC-00)"
+      "Sydney, New South Wales, Australia",
+      "Alexandria, AUS (SYD-11)"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -11304,54 +11222,13 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Role\n\nThis role builds testing into Dive-XL designs and gives Production the test capability to find faults early. The aim is that faults are found at the lowest level of assembly where they can be found, problems reach design teams with the data needed to fix them, and recurring problems are fixed at their source in the design. The role sits within the Platform Engineering organisation and works closely with Manufacturing Engineering and Manufacturing Operations.\n\nThe role starts with the Dive-XL vehicle, built in Australia. Once the approach is proven there, it extends in agreed stages to other Maritime Engineering products and our US sites. At each stage, the responsibilities below apply to the products and sites then in scope, and the role hands the capability it builds to the teams that will run it before moving on.\n\nThis is a senior technical leadership role at Staff level, and its output is engineering: test strategies, test modes and interfaces, test tooling and design changes. It needs deep technical judgement across electronics, firmware and software, and the credibility to influence design engineers and production teams. The role builds software and tooling for test stations and factory acceptance testing (FAT). Running them day to day, station hardware, fixtures and calibration, first-line triage and field support are outside its scope.\n\nKey Responsibilities\n\nTest-Ready Design\n\nFrom the start of each new Dive-XL design, set its test strategy with the design engineers: what is checked at board, subsystem and vehicle level (electrical performance as well as functional behaviour), with what limits, test points and firmware test ",
     "requirements": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-5209999007",
-    "company": "Anduril",
-    "title": "Staff Software Engineer",
-    "department": "Corporate Technology : ArsenalOS",
-    "team": "Corporate Technology : ArsenalOS",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Costa Mesa, CA (OC-00)"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
-    "requirements": [
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Computer Vision"
+      "Computer Vision",
+      "Linux"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -11444,49 +11321,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-4950075007",
-    "company": "Anduril",
-    "title": "Staff Software Engineer",
-    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
-    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Melbourne, Victoria, Australia \u2022 Melbourne, AUS (MEL-01)",
-    "locations": [
-      "Melbourne, Victoria, Australia",
-      "Melbourne, AUS (MEL-01)"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defence capability.\n\nAbout the Job\n\nStaff Software Engineers lead the delivery of a variety of software integrated in to our products, acting as technical leads, extremely senior individual contributors, and/or as team leads that are also hands-on contributors. This includes autonomy, simulation, data processing, payload in",
-    "requirements": [
-      "C++",
-      "Rust",
-      "Go",
-      "C",
-      "System Design",
-      "TypeScript",
-      "React",
-      "Computer Vision"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
     "id": "andurilindustries-4950085007",
     "company": "Anduril",
     "title": "Staff Software Engineer",
@@ -11530,20 +11364,20 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
-    "id": "andurilindustries-5310639007",
+    "id": "andurilindustries-5209998007",
     "company": "Anduril",
     "title": "Staff Software Engineer",
-    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations : Software Engineering",
-    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations : Software Engineering",
+    "department": "Corporate Technology : ArsenalOS",
+    "team": "Corporate Technology : ArsenalOS",
     "deptTrack": "Engineering",
     "category": "SWE",
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Sydney, New South Wales, Australia \u2022 Alexandria, AUS (SYD-11)",
+    "location": "Boston, Massachusetts, United States \u2022 Costa Mesa, CA (OC-00)",
     "locations": [
-      "Sydney, New South Wales, Australia",
-      "Alexandria, AUS (SYD-11)"
+      "Boston, Massachusetts, United States",
+      "Costa Mesa, CA (OC-00)"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -11552,13 +11386,179 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Role\n\nThis role builds testing into Dive-XL designs and gives Production the test capability to find faults early. The aim is that faults are found at the lowest level of assembly where they can be found, problems reach design teams with the data needed to fix them, and recurring problems are fixed at their source in the design. The role sits within the Platform Engineering organisation and works closely with Manufacturing Engineering and Manufacturing Operations.\n\nThe role starts with the Dive-XL vehicle, built in Australia. Once the approach is proven there, it extends in agreed stages to other Maritime Engineering products and our US sites. At each stage, the responsibilities below apply to the products and sites then in scope, and the role hands the capability it builds to the teams that will run it before moving on.\n\nThis is a senior technical leadership role at Staff level, and its output is engineering: test strategies, test modes and interfaces, test tooling and design changes. It needs deep technical judgement across electronics, firmware and software, and the credibility to influence design engineers and production teams. The role builds software and tooling for test stations and factory acceptance testing (FAT). Running them day to day, station hardware, fixtures and calibration, first-line triage and field support are outside its scope.\n\nKey Responsibilities\n\nTest-Ready Design\n\nFrom the start of each new Dive-XL design, set its test strategy with the design engineers: what is checked at board, subsystem and vehicle level (electrical performance as well as functional behaviour), with what limits, test points and firmware test ",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
     "requirements": [
-      "Computer Vision",
-      "Linux"
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5209999007",
+    "company": "Anduril",
+    "title": "Staff Software Engineer",
+    "department": "Corporate Technology : ArsenalOS",
+    "team": "Corporate Technology : ArsenalOS",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
+    "requirements": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-4950075007",
+    "company": "Anduril",
+    "title": "Staff Software Engineer",
+    "department": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
+    "team": "Maritime & Maneuver Dominance : Undersea Dominance - Engineering & Operations",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Melbourne, Victoria, Australia \u2022 Melbourne, AUS (MEL-01)",
+    "locations": [
+      "Melbourne, Victoria, Australia",
+      "Melbourne, AUS (MEL-01)"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4950075007?gh_jid=4950075007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAbout the Team\n\nAnduril\u2019s Maritime Division has assembled a diverse team of experts in software, robotics, artificial intelligence, sensor fusion, and data analysis to create software and hardware solutions that radically evolve the capabilities of our customers. We are fielding the next generation of autonomous systems to tackle the extremely challenging industry demands of maritime operations. Anduril has brought to market a unique, ultra-long-range, full-ocean-depth underwater vessel platform and a completely refreshed maritime vehicle and flexible manufacturing architecture that scales from \"small\" to \"extra-large\" vehicle sizes. Today, Anduril is executing on billion-dollar contracts while simultaneously performing Robot-as-a-Service (RaaS) AUV operations.\n\nWe are seeking to sustain our early successes with deep investment in an expanded product portfolio. These products, including Dive-XL, Dive-LD, Copperhead, Seabed Sentry, and other unannounced systems, will deliver a coherent system-of-systems, enabling the end-to-end conduct of a variety of autonomous missions in the maritime domain. If you are passionate about solving problems that have real impact and working on systems that directly contribute to achieving national strategic priorities, we want you to join Anduril\u2019s Maritime Division and help us build the future of defence capability.\n\nAbout the Job\n\nStaff Software Engineers lead the delivery of a variety of software integrated in to our products, acting as technical leads, extremely senior individual contributors, and/or as team leads that are also hands-on contributors. This includes autonomy, simulation, data processing, payload in",
+    "requirements": [
+      "C++",
+      "Rust",
+      "Go",
+      "C",
+      "System Design",
+      "TypeScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5176536007",
+    "company": "Anduril",
+    "title": "Staff Software Engineer",
+    "department": "Corporate Technology : ArsenalOS",
+    "team": "Corporate Technology : ArsenalOS",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Atlanta, Georgia, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Atlanta, Georgia, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$190,000 - $252,000",
+    "salaryMin": 190000,
+    "salaryMax": 252000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nThis role is a shared software engineering pipeline for the teams building the systems that run Anduril: CorpTech Platform, ArsenalOS, and CorporateOS. You are hired into the pipeline, then placed where your strengths fit best. Both teams do full-stack product work on high-availability systems, both partner directly with the business and the factory, and both contribute directly to Anduril\u2019s ability to be the next generation defense prime.\n\nCorpTech Platform is the internal engineering force multiplier behind Anduril\u2019s corporate systems. It invests in data platforms, software platforms, QA and release excellence, ERP engineering, and AI infrastructure. Platform builds the foundation for both ArsenalOS , our manufacturing and build arm, and CorpOS , the system that lets Finance and Growth operate with speed and precision.\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It is the operational OS for the factory floor, the software that turns designs into high-rate production of Roadrunner, Fury, and other Anduril products, and keeps the line running.\n\nCorporateOS is the arm that supports Anduril\u2019s finance and accounting teams with first class internal tools and enterprise systems. Those products are the invisible backbone that ensures Anduril runs a healthy balance sheet. All work you do here has immediate visible impact on our balance sheet.\n\nWe are also driving Anduril toward becoming an autonomous enterprise. Through initiatives like the Autonomous Software Factory , we are rethinking how software is built, tested, deployed, and evolved by integrating AI directly into the engineering lifecycle.\n\nEnterprise systems are strategi",
+    "requirements": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Computer Vision"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
+    "id": "andurilindustries-5176538007",
+    "company": "Anduril",
+    "title": "Staff Software Engineer",
+    "department": "Corporate Technology : ArsenalOS",
+    "team": "Corporate Technology : ArsenalOS",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Costa Mesa, CA (OC-00)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Costa Mesa, CA (OC-00)"
+    ],
+    "salary": "$220,000 - $292,000",
+    "salaryMin": 220000,
+    "salaryMax": 292000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nAnduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM:\n\nArsenalOS is the digital backbone of Anduril\u2019s hardware enterprise. It connects the full lifecycle, from concept to build to field feedback, into one operating environment built for speed, traceability, autonomy, and continuous improvement. That environment includes not just the software used to design, plan, and execute work, but also the factory-facing infrastructure that connects operators, machines, test systems, and OT networks into the same adaptive Build Chain. It is not a support function, but rather a strategic investment by Anduril that the operating system of the hardware lifecycle is how we win. It will be one of the mechanisms by which Anduril out-builds, out-adapts, and out-scales the traditional defense industrial base.\n\nTo move at the speed of software, our warehouse and material operations must be equally agile. The Senior Software Product Manager, Warehouse Management Systems owns the digital system th",
+    "requirements": [
+      "AWS",
+      "Distributed Systems",
+      "System Design",
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Computer Vision"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -11646,6 +11646,47 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
   },
   {
+    "id": "andurilindustries-4954897007",
+    "company": "Anduril",
+    "title": "Staff Software Engineer, AI Platform",
+    "department": "Software : Software Platform",
+    "team": "Software : Software Platform",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "ML Engineering",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Costa Mesa, California, United States \u2022 Boston, MA (BOS-01)",
+    "locations": [
+      "Costa Mesa, California, United States",
+      "Boston, MA (BOS-01)"
+    ],
+    "salary": "$220,000 - $292,000",
+    "salaryMin": 220000,
+    "salaryMax": 292000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
+    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007",
+    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007",
+    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007#app",
+    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Developer Platform team serves as the backbone of Anduril's engineering ecosystem, building critical infrastructure that enables teams to deliver mission-critical defense systems. On this team you would optimize release pipelines and CI/CD workflows powering Anduril's Software Factories across the US, Australia, and UK. You'll develop productivity-enhancing tools like our Golang-based dx CLI and architect data infrastructure for actionable engineering metrics and KPIs. Your work will directly impact the productivity across the entire software engineering ecosystem, creating a foundation that scales with Anduril's growth and supports its mission of solving critical defense challenges through advanced technology.\n\nWHAT YOU\u2019ll DO\n\nLead engineering efforts across release systems, developer tooling, and the broader Anduril Software Factory to optimize release pipelines and development workflows.\n\nArchitect scalable AI-powered automation solutions that increase developer productivity while maintaining the highest standards of quality and security for mission-critical defense systems.\n\nDesign and implement robust data infrastructure to effectively instrument our diverse business lines\n\nPartner with Heads of Mission Engineering to define and track critical KPIs that drive strategic decision-making\n\nREQUIRED QUALIFICATIONS\n\n10+ years in an engineering setting, with platform engineering experience and a deep understanding of development workflows. You have experience working on developer tools, CI/CD pipelines, and infrastructure automation, preferably in environments that reward initiative, creativity, and independent problem-solving wi",
+    "requirements": [
+      "Python",
+      "Golang",
+      "TypeScript",
+      "React",
+      "Computer Vision",
+      "Go"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+  },
+  {
     "id": "andurilindustries-4954894007",
     "company": "Anduril",
     "title": "Staff Software Engineer, AI Platform",
@@ -11713,47 +11754,6 @@ const seedJobs = [
     "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954854007?gh_jid=4954854007",
     "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954854007?gh_jid=4954854007#app",
     "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Developer Platform team serves as the backbone of Anduril's engineering ecosystem, building critical infrastructure that enables teams to deliver mission-critical defense systems. On this team you would optimize release pipelines and CI/CD workflows powering Anduril's Software Factories across the US, Australia, and UK. You'll develop productivity-enhancing tools like our Golang-based dx CLI and architect data infrastructure for actionable engineering metrics and KPIs. Your work will directly impact the productivity across the entire software engineering ecosystem, creating a foundation that scales with Anduril's growth and supports its mission of solving critical defense challenges through advanced technology.\n\nWHAT YOU\u2019LL DO\n\nLead engineering efforts across release systems, developer tooling, and the broader Anduril Software Factory to optimize release pipelines and development workflows.\n\nArchitect scalable AI-powered automation solutions that increase developer productivity while maintaining the highest standards of quality and security for mission-critical defense systems.\n\nDesign and implement robust data infrastructure to effectively instrument our diverse business lines\n\nPartner with Heads of Mission Engineering to define and track critical KPIs that drive strategic decision-making\n\nREQUIRED QUALIFICATIONS\n\n10+ years in an engineering setting, with platform engineering experience and a deep understanding of development workflows. You have experience working on developer tools, CI/CD pipelines, and infrastructure automation, preferably in environments that reward initiative, creativity, and independent problem-solving wi",
-    "requirements": [
-      "Python",
-      "Golang",
-      "TypeScript",
-      "React",
-      "Computer Vision",
-      "Go"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #6b7280, #374151)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
-  },
-  {
-    "id": "andurilindustries-4954897007",
-    "company": "Anduril",
-    "title": "Staff Software Engineer, AI Platform",
-    "department": "Software : Software Platform",
-    "team": "Software : Software Platform",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "ML Engineering",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Costa Mesa, California, United States \u2022 Boston, MA (BOS-01)",
-    "locations": [
-      "Costa Mesa, California, United States",
-      "Boston, MA (BOS-01)"
-    ],
-    "salary": "$220,000 - $292,000",
-    "salaryMin": 220000,
-    "salaryMax": 292000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/andurilindustries",
-    "jobUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007",
-    "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007",
-    "directApplyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/4954897007?gh_jid=4954897007#app",
-    "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n\nABOUT THE TEAM\n\nThe Developer Platform team serves as the backbone of Anduril's engineering ecosystem, building critical infrastructure that enables teams to deliver mission-critical defense systems. On this team you would optimize release pipelines and CI/CD workflows powering Anduril's Software Factories across the US, Australia, and UK. You'll develop productivity-enhancing tools like our Golang-based dx CLI and architect data infrastructure for actionable engineering metrics and KPIs. Your work will directly impact the productivity across the entire software engineering ecosystem, creating a foundation that scales with Anduril's growth and supports its mission of solving critical defense challenges through advanced technology.\n\nWHAT YOU\u2019ll DO\n\nLead engineering efforts across release systems, developer tooling, and the broader Anduril Software Factory to optimize release pipelines and development workflows.\n\nArchitect scalable AI-powered automation solutions that increase developer productivity while maintaining the highest standards of quality and security for mission-critical defense systems.\n\nDesign and implement robust data infrastructure to effectively instrument our diverse business lines\n\nPartner with Heads of Mission Engineering to define and track critical KPIs that drive strategic decision-making\n\nREQUIRED QUALIFICATIONS\n\n10+ years in an engineering setting, with platform engineering experience and a deep understanding of development workflows. You have experience working on developer tools, CI/CD pipelines, and infrastructure automation, preferably in environments that reward initiative, creativity, and independent problem-solving wi",
     "requirements": [
       "Python",
       "Golang",
@@ -17460,6 +17460,44 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128"
   },
   {
+    "id": "anthropic-5198074008",
+    "company": "Anthropic",
+    "title": "Research Engineer, Machine Learning (RL Velocity)",
+    "department": "AI Research & Engineering",
+    "team": "AI Research & Engineering",
+    "deptTrack": "Research",
+    "category": "Research",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "salary": "\u00a3370,000 - \u00a3630,000",
+    "salaryMin": 370000,
+    "salaryMax": 630000,
+    "salaryCurrency": "GBP",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/anthropic",
+    "jobUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+    "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+    "directApplyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008#app",
+    "description": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nThe RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run.\n\nResponsibilities\n\nBuild and improve the RL training infrastructure that researchers depend on day-to-day\n\nIdentify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed\n\nPartner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster\n\nOwn the reliability and performance of research runs end-to-end\n\nContribute to design decisions that shape how Anthropic does RL at scale\n\nYou may be a good fit if you\n\nHave strong software engineering fundamentals and a track record of building performant, reliable systems\n\nHave worked on ML infrastructure, distributed systems, or research tooling\n\nCare about enabling other people's work and find leverage through platforms rather than individual experiments\n\nAre comfortable operating across the stack, from low-level performance work to RL algorithms\n\nHave a bias toward shipping and iterating quickly, with a mix of high agency and low ego\n\nStrong candidates may also have\n\nExperience with large-scale distributed training (RL, pre-training, or post-training)\n\nFamiliarity with JAX, PyTorch, or similar ML frameworks\n\nA track record of operating at the edge of research and infra in a fast-moving environment\n\nDeadline to apply: None. Applications will be reviewed on a rolling basis.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\")",
+    "requirements": [
+      "PyTorch",
+      "JAX",
+      "Distributed Systems",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #d97757, #a85538)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128"
+  },
+  {
     "id": "anthropic-5198108008",
     "company": "Anthropic",
     "title": "Research Engineer, Machine Learning (RL Velocity)",
@@ -17486,44 +17524,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
     "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
     "directApplyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008#app",
-    "description": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nThe RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run.\n\nResponsibilities\n\nBuild and improve the RL training infrastructure that researchers depend on day-to-day\n\nIdentify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed\n\nPartner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster\n\nOwn the reliability and performance of research runs end-to-end\n\nContribute to design decisions that shape how Anthropic does RL at scale\n\nYou may be a good fit if you\n\nHave strong software engineering fundamentals and a track record of building performant, reliable systems\n\nHave worked on ML infrastructure, distributed systems, or research tooling\n\nCare about enabling other people's work and find leverage through platforms rather than individual experiments\n\nAre comfortable operating across the stack, from low-level performance work to RL algorithms\n\nHave a bias toward shipping and iterating quickly, with a mix of high agency and low ego\n\nStrong candidates may also have\n\nExperience with large-scale distributed training (RL, pre-training, or post-training)\n\nFamiliarity with JAX, PyTorch, or similar ML frameworks\n\nA track record of operating at the edge of research and infra in a fast-moving environment\n\nDeadline to apply: None. Applications will be reviewed on a rolling basis.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\")",
-    "requirements": [
-      "PyTorch",
-      "JAX",
-      "Distributed Systems",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #d97757, #a85538)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128"
-  },
-  {
-    "id": "anthropic-5198074008",
-    "company": "Anthropic",
-    "title": "Research Engineer, Machine Learning (RL Velocity)",
-    "department": "AI Research & Engineering",
-    "team": "AI Research & Engineering",
-    "deptTrack": "Research",
-    "category": "Research",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "salary": "\u00a3370,000 - \u00a3630,000",
-    "salaryMin": 370000,
-    "salaryMax": 630000,
-    "salaryCurrency": "GBP",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/anthropic",
-    "jobUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-    "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-    "directApplyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008#app",
     "description": "About Anthropic\n\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role\n\nThe RL Velocity team owns the efficiency and reliability of our RL Science stack - the infrastructure, tooling, and systems that let researchers iterate quickly on training runs. As a Research Engineer on the team, you'll build and improve the core platform that underpins how we do RL at Anthropic, removing bottlenecks that slow down research and making it easier for the broader org to ship better models faster. This is high-leverage work: small improvements to velocity compound across every researcher and every run.\n\nResponsibilities\n\nBuild and improve the RL training infrastructure that researchers depend on day-to-day\n\nIdentify and remove bottlenecks across the RL stack: debugging, profiling, and rearchitecting where needed\n\nPartner closely with researchers and with adjacent engineering teams (inference, sandboxing, and many more) to understand pain points and ship tooling that makes them faster\n\nOwn the reliability and performance of research runs end-to-end\n\nContribute to design decisions that shape how Anthropic does RL at scale\n\nYou may be a good fit if you\n\nHave strong software engineering fundamentals and a track record of building performant, reliable systems\n\nHave worked on ML infrastructure, distributed systems, or research tooling\n\nCare about enabling other people's work and find leverage through platforms rather than individual experiments\n\nAre comfortable operating across the stack, from low-level performance work to RL algorithms\n\nHave a bias toward shipping and iterating quickly, with a mix of high agency and low ego\n\nStrong candidates may also have\n\nExperience with large-scale distributed training (RL, pre-training, or post-training)\n\nFamiliarity with JAX, PyTorch, or similar ML frameworks\n\nA track record of operating at the edge of research and infra in a fast-moving environment\n\nDeadline to apply: None. Applications will be reviewed on a rolling basis.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role\u2019s On Target Earnings (\"OTE\")",
     "requirements": [
       "PyTorch",
@@ -21325,6 +21325,44 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=celonis.com&sz=128"
   },
   {
+    "id": "celonis-7986218003",
+    "company": "Celonis",
+    "title": "Associate Applied (AI) Value Engineer (DACH) - Orbit Program",
+    "department": "Value Engineering",
+    "team": "Value Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Madrid, Spain",
+    "locations": [
+      "Madrid, Spain"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/celonis",
+    "jobUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
+    "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003#app",
+    "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n\nLocation: Madrid for an onboarding period of 2 years and a possible relocation to Munich after. Customer base will be in Germany/DACH area, involving travel to meet clients in person.\n\nRole Description\n\nAs an Applied (AI) Value Engineer you are pushing the envelope in solving business-critical problems for our customers. You are part of our Value Engineering team and are the trusted advisor for customers working on the intersection of technology and business. You will be working with our most strategic customers, understanding their objectives and key challenges, and building Celonis solutions using the world\u2019s leading Process Intelligence (PI) platform in combination with the largest AI and ML technology partners, such as Microsoft, OpenAI and Databricks. With Celonis\u2019 Process Intelligence (PI) platform we feed operational context to AI so it understands our customers\u2019 business and enables them to industrialize AI unlocking real ROI on AI deployments and at scale. There is no AI without PI. You will prototype these solutions, demonstrate their value to Executives and ensure successful implementation, adoption and value realization in order to increase the footprint of Celonis at those customers.\n\nLaunch Your Enterprise Software Career - Orbit Graduate program\n\nKickstart your career in enterprise software through our immersive 12-month Orbit Program.\n\nDuring the Orbit Graduate program, you will be joining the Global VE Center of Excellence which is an international, diverse, and dynamic organization at the core of the Celonis Value Engineering team supporting our local field teams. As a team, we enjoy working in a fast-pace",
+    "requirements": [
+      "Python",
+      "PyTorch",
+      "RAG",
+      "Fine-tuning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #10b981, #047857)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=celonis.com&sz=128"
+  },
+  {
     "id": "celonis-8199112003",
     "company": "Celonis",
     "title": "Associate Applied (AI) Value Engineer (DACH) - Orbit Program",
@@ -21350,44 +21388,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003",
     "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003",
     "directApplyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003#app",
-    "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n\nLocation: Madrid for an onboarding period of 2 years and a possible relocation to Munich after. Customer base will be in Germany/DACH area, involving travel to meet clients in person.\n\nRole Description\n\nAs an Applied (AI) Value Engineer you are pushing the envelope in solving business-critical problems for our customers. You are part of our Value Engineering team and are the trusted advisor for customers working on the intersection of technology and business. You will be working with our most strategic customers, understanding their objectives and key challenges, and building Celonis solutions using the world\u2019s leading Process Intelligence (PI) platform in combination with the largest AI and ML technology partners, such as Microsoft, OpenAI and Databricks. With Celonis\u2019 Process Intelligence (PI) platform we feed operational context to AI so it understands our customers\u2019 business and enables them to industrialize AI unlocking real ROI on AI deployments and at scale. There is no AI without PI. You will prototype these solutions, demonstrate their value to Executives and ensure successful implementation, adoption and value realization in order to increase the footprint of Celonis at those customers.\n\nLaunch Your Enterprise Software Career - Orbit Graduate program\n\nKickstart your career in enterprise software through our immersive 12-month Orbit Program.\n\nDuring the Orbit Graduate program, you will be joining the Global VE Center of Excellence which is an international, diverse, and dynamic organization at the core of the Celonis Value Engineering team supporting our local field teams. As a team, we enjoy working in a fast-pace",
-    "requirements": [
-      "Python",
-      "PyTorch",
-      "RAG",
-      "Fine-tuning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #10b981, #047857)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=celonis.com&sz=128"
-  },
-  {
-    "id": "celonis-7986218003",
-    "company": "Celonis",
-    "title": "Associate Applied (AI) Value Engineer (DACH) - Orbit Program",
-    "department": "Value Engineering",
-    "team": "Value Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Madrid, Spain",
-    "locations": [
-      "Madrid, Spain"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/celonis",
-    "jobUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
-    "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003#app",
     "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.\n\nLocation: Madrid for an onboarding period of 2 years and a possible relocation to Munich after. Customer base will be in Germany/DACH area, involving travel to meet clients in person.\n\nRole Description\n\nAs an Applied (AI) Value Engineer you are pushing the envelope in solving business-critical problems for our customers. You are part of our Value Engineering team and are the trusted advisor for customers working on the intersection of technology and business. You will be working with our most strategic customers, understanding their objectives and key challenges, and building Celonis solutions using the world\u2019s leading Process Intelligence (PI) platform in combination with the largest AI and ML technology partners, such as Microsoft, OpenAI and Databricks. With Celonis\u2019 Process Intelligence (PI) platform we feed operational context to AI so it understands our customers\u2019 business and enables them to industrialize AI unlocking real ROI on AI deployments and at scale. There is no AI without PI. You will prototype these solutions, demonstrate their value to Executives and ensure successful implementation, adoption and value realization in order to increase the footprint of Celonis at those customers.\n\nLaunch Your Enterprise Software Career - Orbit Graduate program\n\nKickstart your career in enterprise software through our immersive 12-month Orbit Program.\n\nDuring the Orbit Graduate program, you will be joining the Global VE Center of Excellence which is an international, diverse, and dynamic organization at the core of the Celonis Value Engineering team supporting our local field teams. As a team, we enjoy working in a fast-pace",
     "requirements": [
       "Python",
@@ -29523,49 +29523,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
   },
   {
-    "id": "coinbase-8347602",
-    "company": "Coinbase",
-    "title": "Senior Machine Learning Engineer",
-    "department": "Machine Learning",
-    "team": "Machine Learning",
-    "deptTrack": "Engineering",
-    "category": "MLE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Remote - USA \u2022 Remote - Canada \u2022 US - Remote Zone 1 (Job Requisitions Only)",
-    "locations": [
-      "Remote - USA",
-      "Remote - Canada",
-      "US - Remote Zone 1 (Job Requisitions Only)"
-    ],
-    "salary": "$213,750 - $225,000",
-    "salaryMin": 213750,
-    "salaryMax": 225000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/coinbase",
-    "jobUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
-    "applyUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
-    "directApplyUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602#app",
-    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nThe ML & Discovery team in Consumer Growth builds the machine learning systems that help millions of customers discover what to trade and engage with next across crypto, equities, derivatives, and prediction markets. Our models and platforms power personalized feed and asset ranking, intelligent notification orchestration, and LLM-driven market insights across the Coinbase app. As a Senior Machine Learning Engineer (L5) you will own end-to-end initiatives across the ML lifecycle, from problem formulation, feature engineering, and modeling to production serving and online A/B experimentation. Partnering closely with Product, Data Science, and Engineering in a high-velocity, data-driven environment, you will shape our team's roadmap, raise our engineering quality bar, and use AI-native workflows to deliver measurable business impact.\n\nWhat you\u2019ll do:\n\nOwn end-to-end machine learning initiatives from problem formulation and offline evaluation to production deployment and online A/B testing, driving measurable lifts in user engagement, retention, and trading activity.\n\nBuild and iterate on multi-stage recommendation, retrieval, and contextual bandit models that serve personalized experiences to millions of users across crypto, equities, derivatives, and prediction markets.\n\nDesign intelligent notification orchestration, candidate ranking, and targeting systems that match users with timely, high-value alerts while avoiding fatigue and improving user experience.\n\nDevelop production LLM pipelines, grounding workflows, and automated evaluation loops that generate accurate, real-time market insights and personalized financial content.\n\nArchitect resilient, low-",
-    "requirements": [
-      "Python",
-      "PyTorch",
-      "Go",
-      "Kafka",
-      "Machine Learning",
-      "Ray",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #0052ff, #0039b3)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
-  },
-  {
     "id": "coinbase-7739592",
     "company": "Coinbase",
     "title": "Senior Machine Learning Engineer",
@@ -29601,6 +29558,49 @@ const seedJobs = [
       "Computer Vision",
       "Deep Learning",
       "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #0052ff, #0039b3)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
+  },
+  {
+    "id": "coinbase-8347602",
+    "company": "Coinbase",
+    "title": "Senior Machine Learning Engineer",
+    "department": "Machine Learning",
+    "team": "Machine Learning",
+    "deptTrack": "Engineering",
+    "category": "MLE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Remote - USA \u2022 Remote - Canada \u2022 US - Remote Zone 1 (Job Requisitions Only)",
+    "locations": [
+      "Remote - USA",
+      "Remote - Canada",
+      "US - Remote Zone 1 (Job Requisitions Only)"
+    ],
+    "salary": "$213,750 - $225,000",
+    "salaryMin": 213750,
+    "salaryMax": 225000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/coinbase",
+    "jobUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
+    "applyUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
+    "directApplyUrl": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602#app",
+    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nThe ML & Discovery team in Consumer Growth builds the machine learning systems that help millions of customers discover what to trade and engage with next across crypto, equities, derivatives, and prediction markets. Our models and platforms power personalized feed and asset ranking, intelligent notification orchestration, and LLM-driven market insights across the Coinbase app. As a Senior Machine Learning Engineer (L5) you will own end-to-end initiatives across the ML lifecycle, from problem formulation, feature engineering, and modeling to production serving and online A/B experimentation. Partnering closely with Product, Data Science, and Engineering in a high-velocity, data-driven environment, you will shape our team's roadmap, raise our engineering quality bar, and use AI-native workflows to deliver measurable business impact.\n\nWhat you\u2019ll do:\n\nOwn end-to-end machine learning initiatives from problem formulation and offline evaluation to production deployment and online A/B testing, driving measurable lifts in user engagement, retention, and trading activity.\n\nBuild and iterate on multi-stage recommendation, retrieval, and contextual bandit models that serve personalized experiences to millions of users across crypto, equities, derivatives, and prediction markets.\n\nDesign intelligent notification orchestration, candidate ranking, and targeting systems that match users with timely, high-value alerts while avoiding fatigue and improving user experience.\n\nDevelop production LLM pipelines, grounding workflows, and automated evaluation loops that generate accurate, real-time market insights and personalized financial content.\n\nArchitect resilient, low-",
+    "requirements": [
+      "Python",
+      "PyTorch",
+      "Go",
+      "Kafka",
+      "Machine Learning",
+      "Ray",
+      "Spark"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -30694,6 +30694,42 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
   },
   {
+    "id": "datadog-8385200",
+    "company": "Datadog",
+    "title": "Staff Research Scientist - Post-Training for Observability Native Models",
+    "department": "Dev Eng",
+    "team": "Dev Eng",
+    "deptTrack": "Research",
+    "category": "Research",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Paris, France \u2022 Paris",
+    "locations": [
+      "Paris, France",
+      "Paris"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/datadog",
+    "jobUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
+    "applyUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
+    "directApplyUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200#app",
+    "description": "As a Staff Research Scientist within Datadog AI Research ( DAIR ), you will drive work on fundamental research in post-training and multimodal observability-native decision models as a hands-on individual contributor. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world systems. You will help set the technical direction for ambitious research programs, raise the technical bar for the researchers and research engineers around you, and collaborate with Datadog's product and engineering teams to translate research advances into products.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nWhat You'll Do:\n\nDrive post-training research for multimodal decision models and hybrid decision/generative systems to address ambitious research challenges in observability and security.\n\nOwn research problems end to end, from framing the question through experimentation, model development, and evaluation\n\nDesign and advance post-training methods and training loops for models operating in complex environments\n\nBuild simulated environments, synthetic data generation approaches, and evaluation frameworks that enable scalable model training and rigorous measurement\n\nCollaborate with cross-functional teams across Research, Product, and Engineering to translate research advances into scalable Datadog capabilities\n\nShare research findings with external audiences upon reaching significant project milestones.\n\nWho You Are:\n\nYou hold a PhD in Computer Science, Machine Learning, or a related field, or have equivalent experience, with deep expertise in areas such as AI agents, decision models, post-training, or generative modeling\n\nYou have driven technically ambitious research at meaningful scale as an individual contributor, whether in an industry research lab, startup, academic environment, or another research setting\n\nYou have extensive hands-on experience designing or implementing training methods, simulated environments, synthetic data pipelines, or evaluation frameworks\n\nYou have a track record of research impact through influential publications, significant model or system co",
+    "requirements": [
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #632ca6, #4c1d95)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
+  },
+  {
     "id": "datadog-8261934",
     "company": "Datadog",
     "title": "Staff Research Scientist - Post-Training for Observability Native Models",
@@ -30720,42 +30756,6 @@ const seedJobs = [
     "jobUrl": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934",
     "applyUrl": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934",
     "directApplyUrl": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934#app",
-    "description": "As a Staff Research Scientist within Datadog AI Research ( DAIR ), you will drive work on fundamental research in post-training and multimodal observability-native decision models as a hands-on individual contributor. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world systems. You will help set the technical direction for ambitious research programs, raise the technical bar for the researchers and research engineers around you, and collaborate with Datadog's product and engineering teams to translate research advances into products.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nWhat You'll Do:\n\nDrive post-training research for multimodal decision models and hybrid decision/generative systems to address ambitious research challenges in observability and security.\n\nOwn research problems end to end, from framing the question through experimentation, model development, and evaluation\n\nDesign and advance post-training methods and training loops for models operating in complex environments\n\nBuild simulated environments, synthetic data generation approaches, and evaluation frameworks that enable scalable model training and rigorous measurement\n\nCollaborate with cross-functional teams across Research, Product, and Engineering to translate research advances into scalable Datadog capabilities\n\nShare research findings with external audiences upon reaching significant project milestones.\n\nWho You Are:\n\nYou hold a PhD in Computer Science, Machine Learning, or a related field, or have equivalent experience, with deep expertise in areas such as AI agents, decision models, post-training, or generative modeling\n\nYou have driven technically ambitious research at meaningful scale as an individual contributor, whether in an industry research lab, startup, academic environment, or another research setting\n\nYou have extensive hands-on experience designing or implementing training methods, simulated environments, synthetic data pipelines, or evaluation frameworks\n\nYou have a track record of research impact through influential publications, significant model or system co",
-    "requirements": [
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #632ca6, #4c1d95)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
-  },
-  {
-    "id": "datadog-8385200",
-    "company": "Datadog",
-    "title": "Staff Research Scientist - Post-Training for Observability Native Models",
-    "department": "Dev Eng",
-    "team": "Dev Eng",
-    "deptTrack": "Research",
-    "category": "Research",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Paris, France \u2022 Paris",
-    "locations": [
-      "Paris, France",
-      "Paris"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/datadog",
-    "jobUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
-    "applyUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
-    "directApplyUrl": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200#app",
     "description": "As a Staff Research Scientist within Datadog AI Research ( DAIR ), you will drive work on fundamental research in post-training and multimodal observability-native decision models as a hands-on individual contributor. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world systems. You will help set the technical direction for ambitious research programs, raise the technical bar for the researchers and research engineers around you, and collaborate with Datadog's product and engineering teams to translate research advances into products.\n\nAt Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\nWhat You'll Do:\n\nDrive post-training research for multimodal decision models and hybrid decision/generative systems to address ambitious research challenges in observability and security.\n\nOwn research problems end to end, from framing the question through experimentation, model development, and evaluation\n\nDesign and advance post-training methods and training loops for models operating in complex environments\n\nBuild simulated environments, synthetic data generation approaches, and evaluation frameworks that enable scalable model training and rigorous measurement\n\nCollaborate with cross-functional teams across Research, Product, and Engineering to translate research advances into scalable Datadog capabilities\n\nShare research findings with external audiences upon reaching significant project milestones.\n\nWho You Are:\n\nYou hold a PhD in Computer Science, Machine Learning, or a related field, or have equivalent experience, with deep expertise in areas such as AI agents, decision models, post-training, or generative modeling\n\nYou have driven technically ambitious research at meaningful scale as an individual contributor, whether in an industry research lab, startup, academic environment, or another research setting\n\nYou have extensive hands-on experience designing or implementing training methods, simulated environments, synthetic data pipelines, or evaluation frameworks\n\nYou have a track record of research impact through influential publications, significant model or system co",
     "requirements": [
       "Machine Learning"
@@ -33428,7 +33428,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8346195",
+    "id": "elastic-8346201",
     "company": "Elastic",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "department": "Platform - Application Experience",
@@ -33438,9 +33438,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Spain \u2022 United Kingdom",
+    "location": "Poland \u2022 United Kingdom",
     "locations": [
-      "Spain",
+      "Poland",
       "United Kingdom"
     ],
     "salary": "Salary Not Disclosed",
@@ -33450,9 +33450,9 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195#app",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Chat team, part of Elastic\u2019s Agents and Context group, builds the conversational and agentic platform that lets customers chat with and operate on their own data in Elasticsearch. We own the conversation experience, the agent harness and tools, retrieval and citations, streaming, memory, and the evaluation layer that keeps answers grounded and reliable. Everything we ship is production software that other Elastic solutions build on.\n\nAs Senior Engineering Manager you will lead a distributed team of approximately 12 engineers building this platform. Every engineering team at Elastic is led by a trio of Product Manager, Technical Lead and Engineering Manager. You will directly manage the engineers on the team, act as its primary project manager, and work with the PM and Tech Lead to define and deliver the roadmap. This is a people and delivery leadership role in a fast-moving space: the right person is energized by shaping structure where there is little, and keeps a calm, direct style while priorities shift.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. As a result, our team is diverse and distributed across continents. The ability to lead a distributed team is critical.\n\nWhat You Will Be Doing\n\nOwn delivery of the Chat roadmap: break it into milestones, see around corners on risk, and make sure the team ships predictably.\n\nRun hiring end to end for the team: job descriptions, interview loops, sourcing with Recruiting, and onboarding.\n\nCoach and develop engineers at every level, with regular 1:1s, clear expectations and honest feedback.\n\nRun performance management with consistency: promotions, development plans, and managing underperformance thro",
     "requirements": [
       "ElasticSearch",
@@ -33505,6 +33505,45 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
+    "id": "elastic-8346195",
+    "company": "Elastic",
+    "title": "Senior Engineering Manager - Agents and Context - Platform",
+    "department": "Platform - Application Experience",
+    "team": "Platform - Application Experience",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Spain \u2022 United Kingdom",
+    "locations": [
+      "Spain",
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346195&gh_jid=8346195#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Chat team, part of Elastic\u2019s Agents and Context group, builds the conversational and agentic platform that lets customers chat with and operate on their own data in Elasticsearch. We own the conversation experience, the agent harness and tools, retrieval and citations, streaming, memory, and the evaluation layer that keeps answers grounded and reliable. Everything we ship is production software that other Elastic solutions build on.\n\nAs Senior Engineering Manager you will lead a distributed team of approximately 12 engineers building this platform. Every engineering team at Elastic is led by a trio of Product Manager, Technical Lead and Engineering Manager. You will directly manage the engineers on the team, act as its primary project manager, and work with the PM and Tech Lead to define and deliver the roadmap. This is a people and delivery leadership role in a fast-moving space: the right person is energized by shaping structure where there is little, and keeps a calm, direct style while priorities shift.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. As a result, our team is diverse and distributed across continents. The ability to lead a distributed team is critical.\n\nWhat You Will Be Doing\n\nOwn delivery of the Chat roadmap: break it into milestones, see around corners on risk, and make sure the team ships predictably.\n\nRun hiring end to end for the team: job descriptions, interview loops, sourcing with Recruiting, and onboarding.\n\nCoach and develop engineers at every level, with regular 1:1s, clear expectations and honest feedback.\n\nRun performance management with consistency: promotions, development plans, and managing underperformance thro",
+    "requirements": [
+      "ElasticSearch",
+      "TypeScript",
+      "React",
+      "RAG"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
     "id": "elastic-8346196",
     "company": "Elastic",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
@@ -33530,45 +33569,6 @@ const seedJobs = [
     "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8346196&gh_jid=8346196",
     "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346196&gh_jid=8346196",
     "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346196&gh_jid=8346196#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Chat team, part of Elastic\u2019s Agents and Context group, builds the conversational and agentic platform that lets customers chat with and operate on their own data in Elasticsearch. We own the conversation experience, the agent harness and tools, retrieval and citations, streaming, memory, and the evaluation layer that keeps answers grounded and reliable. Everything we ship is production software that other Elastic solutions build on.\n\nAs Senior Engineering Manager you will lead a distributed team of approximately 12 engineers building this platform. Every engineering team at Elastic is led by a trio of Product Manager, Technical Lead and Engineering Manager. You will directly manage the engineers on the team, act as its primary project manager, and work with the PM and Tech Lead to define and deliver the roadmap. This is a people and delivery leadership role in a fast-moving space: the right person is energized by shaping structure where there is little, and keeps a calm, direct style while priorities shift.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. As a result, our team is diverse and distributed across continents. The ability to lead a distributed team is critical.\n\nWhat You Will Be Doing\n\nOwn delivery of the Chat roadmap: break it into milestones, see around corners on risk, and make sure the team ships predictably.\n\nRun hiring end to end for the team: job descriptions, interview loops, sourcing with Recruiting, and onboarding.\n\nCoach and develop engineers at every level, with regular 1:1s, clear expectations and honest feedback.\n\nRun performance management with consistency: promotions, development plans, and managing underperformance thro",
-    "requirements": [
-      "ElasticSearch",
-      "TypeScript",
-      "React",
-      "RAG"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8346201",
-    "company": "Elastic",
-    "title": "Senior Engineering Manager - Agents and Context - Platform",
-    "department": "Platform - Application Experience",
-    "team": "Platform - Application Experience",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Poland \u2022 United Kingdom",
-    "locations": [
-      "Poland",
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8346201&gh_jid=8346201#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Chat team, part of Elastic\u2019s Agents and Context group, builds the conversational and agentic platform that lets customers chat with and operate on their own data in Elasticsearch. We own the conversation experience, the agent harness and tools, retrieval and citations, streaming, memory, and the evaluation layer that keeps answers grounded and reliable. Everything we ship is production software that other Elastic solutions build on.\n\nAs Senior Engineering Manager you will lead a distributed team of approximately 12 engineers building this platform. Every engineering team at Elastic is led by a trio of Product Manager, Technical Lead and Engineering Manager. You will directly manage the engineers on the team, act as its primary project manager, and work with the PM and Tech Lead to define and deliver the roadmap. This is a people and delivery leadership role in a fast-moving space: the right person is energized by shaping structure where there is little, and keeps a calm, direct style while priorities shift.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. As a result, our team is diverse and distributed across continents. The ability to lead a distributed team is critical.\n\nWhat You Will Be Doing\n\nOwn delivery of the Chat roadmap: break it into milestones, see around corners on risk, and make sure the team ships predictably.\n\nRun hiring end to end for the team: job descriptions, interview loops, sourcing with Recruiting, and onboarding.\n\nCoach and develop engineers at every level, with regular 1:1s, clear expectations and honest feedback.\n\nRun performance management with consistency: promotions, development plans, and managing underperformance thro",
     "requirements": [
       "ElasticSearch",
@@ -33664,45 +33664,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8352187",
-    "company": "Elastic",
-    "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
-    "department": "Platform - Elasticsearch",
-    "team": "Platform - Elasticsearch",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Canada \u2022 United Kingdom",
-    "locations": [
-      "Canada",
-      "United Kingdom"
-    ],
-    "salary": "$128,300 - $203,000",
-    "salaryMin": 128300,
-    "salaryMax": 203000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are on the lookout for a Senior Kubernetes/Go Engineer to join our Elasticsearch team and focus on ensuring that the shared platform functionalities of Elasticsearch are easy to use, performant, maintainable and secure.\n\nThe team\u2019s mission is to create foundational infrastructure and shared functionality that enables engineers to develop, extend, and support Elasticsearch. The team owns common functionality such as services, settings and scripting, and makes Elasticsearch extensible through plugins or the Painless scripting language. The team also makes Elasticsearch observable by providing logging and telemetry information. We also own the orchestration of Elasticsearch in serverless, the CI/CD workflows and enable Elasticsearch developers to deliver Elasticsearch to customers - serverless, cloud and on-premise alike.\n\nYou will be a strong individual contributor on the team but you will also contribute to and lead cross team projects. We need someone who has great design skills, who can work at a low level of abstraction but can equally drive and communicate technical concepts across a variety of collaborators.\n\nWhat You Will Be Doing\n\nDesigning, building, and evolving the distributed systems that orchestrate and manage Serverless Elasticsearch projects across cloud service providers.\n\nContributing to large, impactful projects that evolve the core infrastructure that underpins Elasticsearch.\n\nOwning the Kubernetes orchestration of Elasticsearch clusters in cloud.\n\nMaking Elasticsearch developers more productive by identifying and developing opportunities for automation, and integrating agentic apps into development workflows.\n\nDesigning and implementing new horizontally-scalable features and APIs in Elasticsearch.\n\n",
-    "requirements": [
-      "Go",
-      "Kubernetes",
-      "Distributed Systems",
-      "ElasticSearch"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
     "id": "elastic-8126357",
     "company": "Elastic",
     "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
@@ -33728,6 +33689,45 @@ const seedJobs = [
     "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357",
     "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357",
     "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are on the lookout for a Senior Kubernetes/Go Engineer to join our Elasticsearch team and focus on ensuring that the shared platform functionalities of Elasticsearch are easy to use, performant, maintainable and secure.\n\nThe team\u2019s mission is to create foundational infrastructure and shared functionality that enables engineers to develop, extend, and support Elasticsearch. The team owns common functionality such as services, settings and scripting, and makes Elasticsearch extensible through plugins or the Painless scripting language. The team also makes Elasticsearch observable by providing logging and telemetry information. We also own the orchestration of Elasticsearch in serverless, the CI/CD workflows and enable Elasticsearch developers to deliver Elasticsearch to customers - serverless, cloud and on-premise alike.\n\nYou will be a strong individual contributor on the team but you will also contribute to and lead cross team projects. We need someone who has great design skills, who can work at a low level of abstraction but can equally drive and communicate technical concepts across a variety of collaborators.\n\nWhat You Will Be Doing\n\nDesigning, building, and evolving the distributed systems that orchestrate and manage Serverless Elasticsearch projects across cloud service providers.\n\nContributing to large, impactful projects that evolve the core infrastructure that underpins Elasticsearch.\n\nOwning the Kubernetes orchestration of Elasticsearch clusters in cloud.\n\nMaking Elasticsearch developers more productive by identifying and developing opportunities for automation, and integrating agentic apps into development workflows.\n\nDesigning and implementing new horizontally-scalable features and APIs in Elasticsearch.\n\n",
+    "requirements": [
+      "Go",
+      "Kubernetes",
+      "Distributed Systems",
+      "ElasticSearch"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8352187",
+    "company": "Elastic",
+    "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
+    "department": "Platform - Elasticsearch",
+    "team": "Platform - Elasticsearch",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Canada \u2022 United Kingdom",
+    "locations": [
+      "Canada",
+      "United Kingdom"
+    ],
+    "salary": "$128,300 - $203,000",
+    "salaryMin": 128300,
+    "salaryMax": 203000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are on the lookout for a Senior Kubernetes/Go Engineer to join our Elasticsearch team and focus on ensuring that the shared platform functionalities of Elasticsearch are easy to use, performant, maintainable and secure.\n\nThe team\u2019s mission is to create foundational infrastructure and shared functionality that enables engineers to develop, extend, and support Elasticsearch. The team owns common functionality such as services, settings and scripting, and makes Elasticsearch extensible through plugins or the Painless scripting language. The team also makes Elasticsearch observable by providing logging and telemetry information. We also own the orchestration of Elasticsearch in serverless, the CI/CD workflows and enable Elasticsearch developers to deliver Elasticsearch to customers - serverless, cloud and on-premise alike.\n\nYou will be a strong individual contributor on the team but you will also contribute to and lead cross team projects. We need someone who has great design skills, who can work at a low level of abstraction but can equally drive and communicate technical concepts across a variety of collaborators.\n\nWhat You Will Be Doing\n\nDesigning, building, and evolving the distributed systems that orchestrate and manage Serverless Elasticsearch projects across cloud service providers.\n\nContributing to large, impactful projects that evolve the core infrastructure that underpins Elasticsearch.\n\nOwning the Kubernetes orchestration of Elasticsearch clusters in cloud.\n\nMaking Elasticsearch developers more productive by identifying and developing opportunities for automation, and integrating agentic apps into development workflows.\n\nDesigning and implementing new horizontally-scalable features and APIs in Elasticsearch.\n\n",
     "requirements": [
       "Go",
@@ -33932,46 +33932,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8419304",
-    "company": "Elastic",
-    "title": "Senior Software Engineer - Node - Search Inference - Platform",
-    "department": "Enterprise Search - Engineering",
-    "team": "Enterprise Search - Engineering",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Israel \u2022 United Kingdom",
-    "locations": [
-      "Israel",
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are on the lookout for a Senior Software Engineer to work on Jina Reader, our OCR model powered URL-to-markdown service. Our goal is to build out the capabilities and reach of the Jina Reader service, allowing Elastic customers to process documents at scale for AI driven workloads.\n\nAs a team, we are a collaborative, cross-functional group with backgrounds in information retrieval, natural language processing, and distributed systems. We provide thought leadership across a variety of mediums including open code repositories, publishing blogs, and speaking at conferences. We focus on matching the expectations of our customers along the lines of throughput, latency, and cost.\n\nWhat You Will Be Doing\n\nBuild, deploy and operate the Jina Reader service throughout the whole development lifecycle\n\nContribute to the service\u2019s internal architecture, including how it integrates with Elastic Cloud\n\nReview open source contributions to the codebase and work with third party engineers to ensure their contributions meet our technology standards\n\nParticipate in on-call rotation for the service\n\nWhat You Bring\n\n5+ years experience building and running backend services that real users depend on.\n\nSignificant experience with TypeScript. You know the type system, decorators, and what type information survives to runtime.\n\nSignificant experience with the Node.js ecosystem: the runtime (streams, worker threads, memory in long-running processes), npm packaging and native addons, and wide familiarity with the libraries and tools.\n\nWeb and network fundamentals: HTTP, TLS, DNS, cookies, redirects, web browsers.\n\nExcellent debugging experience with hard production problems, including ones that were difficult to reproduce.\n\nEffective use of cod",
-    "requirements": [
-      "GCP",
-      "Distributed Systems",
-      "ElasticSearch",
-      "TypeScript",
-      "Node.js"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
     "id": "elastic-8412110",
     "company": "Elastic",
     "title": "Senior Software Engineer - Node - Search Inference - Platform",
@@ -34091,6 +34051,217 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
+    "id": "elastic-8419304",
+    "company": "Elastic",
+    "title": "Senior Software Engineer - Node - Search Inference - Platform",
+    "department": "Enterprise Search - Engineering",
+    "team": "Enterprise Search - Engineering",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Israel \u2022 United Kingdom",
+    "locations": [
+      "Israel",
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nWe are on the lookout for a Senior Software Engineer to work on Jina Reader, our OCR model powered URL-to-markdown service. Our goal is to build out the capabilities and reach of the Jina Reader service, allowing Elastic customers to process documents at scale for AI driven workloads.\n\nAs a team, we are a collaborative, cross-functional group with backgrounds in information retrieval, natural language processing, and distributed systems. We provide thought leadership across a variety of mediums including open code repositories, publishing blogs, and speaking at conferences. We focus on matching the expectations of our customers along the lines of throughput, latency, and cost.\n\nWhat You Will Be Doing\n\nBuild, deploy and operate the Jina Reader service throughout the whole development lifecycle\n\nContribute to the service\u2019s internal architecture, including how it integrates with Elastic Cloud\n\nReview open source contributions to the codebase and work with third party engineers to ensure their contributions meet our technology standards\n\nParticipate in on-call rotation for the service\n\nWhat You Bring\n\n5+ years experience building and running backend services that real users depend on.\n\nSignificant experience with TypeScript. You know the type system, decorators, and what type information survives to runtime.\n\nSignificant experience with the Node.js ecosystem: the runtime (streams, worker threads, memory in long-running processes), npm packaging and native addons, and wide familiarity with the libraries and tools.\n\nWeb and network fundamentals: HTTP, TLS, DNS, cookies, redirects, web browsers.\n\nExcellent debugging experience with hard production problems, including ones that were difficult to reproduce.\n\nEffective use of cod",
+    "requirements": [
+      "GCP",
+      "Distributed Systems",
+      "ElasticSearch",
+      "TypeScript",
+      "Node.js"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8411238",
+    "company": "Elastic",
+    "title": "Senior Software Engineer - Platform Billing Core",
+    "department": "Platform - Management Experience",
+    "team": "Platform - Management Experience",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Portugal \u2022 United Kingdom",
+    "locations": [
+      "Portugal",
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
+    "requirements": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "PostgreSQL",
+      "ElasticSearch",
+      "Spark"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8274546",
+    "company": "Elastic",
+    "title": "Senior Software Engineer - Platform Billing Core",
+    "department": "Platform - Management Experience",
+    "team": "Platform - Management Experience",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "United Kingdom",
+    "locations": [
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
+    "requirements": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "PostgreSQL",
+      "ElasticSearch",
+      "Spark"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8411234",
+    "company": "Elastic",
+    "title": "Senior Software Engineer - Platform Billing Core",
+    "department": "Platform - Management Experience",
+    "team": "Platform - Management Experience",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Greece \u2022 United Kingdom",
+    "locations": [
+      "Greece",
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
+    "requirements": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "PostgreSQL",
+      "ElasticSearch",
+      "Spark"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8411235",
+    "company": "Elastic",
+    "title": "Senior Software Engineer - Platform Billing Core",
+    "department": "Platform - Management Experience",
+    "team": "Platform - Management Experience",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Spain \u2022 United Kingdom",
+    "locations": [
+      "Spain",
+      "United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
+    "requirements": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "PostgreSQL",
+      "ElasticSearch",
+      "Spark"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
     "id": "elastic-8411239",
     "company": "Elastic",
     "title": "Senior Software Engineer - Platform Billing Core",
@@ -34177,177 +34348,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8411235",
-    "company": "Elastic",
-    "title": "Senior Software Engineer - Platform Billing Core",
-    "department": "Platform - Management Experience",
-    "team": "Platform - Management Experience",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Spain \u2022 United Kingdom",
-    "locations": [
-      "Spain",
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411235&gh_jid=8411235#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
-    "requirements": [
-      "Python",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "PostgreSQL",
-      "ElasticSearch",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8411238",
-    "company": "Elastic",
-    "title": "Senior Software Engineer - Platform Billing Core",
-    "department": "Platform - Management Experience",
-    "team": "Platform - Management Experience",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Portugal \u2022 United Kingdom",
-    "locations": [
-      "Portugal",
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411238&gh_jid=8411238#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
-    "requirements": [
-      "Python",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "PostgreSQL",
-      "ElasticSearch",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8411234",
-    "company": "Elastic",
-    "title": "Senior Software Engineer - Platform Billing Core",
-    "department": "Platform - Management Experience",
-    "team": "Platform - Management Experience",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Greece \u2022 United Kingdom",
-    "locations": [
-      "Greece",
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8411234&gh_jid=8411234#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
-    "requirements": [
-      "Python",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "PostgreSQL",
-      "ElasticSearch",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8274546",
-    "company": "Elastic",
-    "title": "Senior Software Engineer - Platform Billing Core",
-    "department": "Platform - Management Experience",
-    "team": "Platform - Management Experience",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "United Kingdom",
-    "locations": [
-      "United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274546&gh_jid=8274546#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nBilling powers Elastic's Cloud business. It runs across AWS, GCP, and Azure in over 50 regions. We oversee usage-based metering, consumption billing, and marketplace integrations at global scale.\n\nThe Billing Core team owns the data layer that makes billing correct, auditable, and automated. We work across two areas:\n\nUsage \u2014 Collect and process usage and cost data. This data is the foundation of our billing and financial reporting.\n\nEngine \u2014 Turn hourly usage data into customer invoices and revenue records.\n\nWe are looking for a Senior Software Engineer to join the Billing Core team. You will take ownership of key systems, solve complex problems with minimal guidance, and help raise the bar for engineering quality on the team. You will work closely with Product, SRE, and Cloud Infrastructure teams.\n\nWhat You Will Be Doing :\n\nOwn and improve billing data pipelines for usage ingestion, transformation, and reconciliation.\n\nDesign and build reliable, scalable backend services in Python, with a focus on correctness and data integrity.\n\nTake ownership of Elasticsearch and PostgreSQL schema design and query performance for billing data.\n\nLead small to medium projects end-to-end \u2014 from design to delivery \u2014 within the team.\n\nImprove observability and reliability of core billing systems through better monitoring, alerting, and incident response.\n\nParticipate in code and design reviews. Be a trusted reviewer for your area of the stack.\n\nMentor junior engineers through feedback, pairing, and design discussions.\n\nWork with Product and Tech Leads to help shape priorities and technical direction.\n\nTake part in on-call rotations and contribute to production readiness.\n\nWhat You Bring :\n\n5+ years in backend engineering, with solid sk",
-    "requirements": [
-      "Python",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "PostgreSQL",
-      "ElasticSearch",
-      "Spark"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
     "id": "elastic-8423009",
     "company": "Elastic",
     "title": "Senior Software Engineer - Serverless - Platform Control Plane",
@@ -34389,7 +34389,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8423010",
+    "id": "elastic-8274558",
     "company": "Elastic",
     "title": "Senior Software Engineer - Serverless - Platform Control Plane",
     "department": "Platform - Control Plane",
@@ -34399,9 +34399,8 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Portugal \u2022 United Kingdom",
+    "location": "United Kingdom",
     "locations": [
-      "Portugal",
       "United Kingdom"
     ],
     "salary": "Salary Not Disclosed",
@@ -34411,9 +34410,9 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010#app",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nThe Control Plane Serverless team builds and operates the orchestration layer behind Elastic Cloud Serverless. Elastic Cloud Serverless is our fully managed offering, built on a stateless architecture that separates compute from storage and scales automatically with customer demand. We build the distributed services that create, configure, scale, and manage the lifecycle of Serverless projects on AWS, Google Cloud, and Azure, and we own Elastic Cloud on Kubernetes (ECK). Our stack is built on Kubernetes, Go, and cloud-native architectures.\n\nElastic is investing heavily in Serverless, building new capabilities for customers and expanding to more regions and cloud providers, while holding a high bar for reliability and security. As a Senior engineer on this team , you will own meaningful pieces of that work end to end, from design through production, alongside a distributed team of skilled engineers across the USA and Europe. We work asynchronously by default, write things down, share context openly, and give engineers real ownership of hard problems.\n\nDay to day, you will code, review code, contribute to technical designs, debug complicated failure scenarios, and balance work across security, reliability, and features. You will also participate in an on-call rotation to address operational events in a timely manner.\n\nWhat You Will Be Doing :\n\nContribute to the development and evolution of the distributed services that orchestrate and manage Serverless projects across cloud servi providers.\n\nOwn features and workstreams within larger projects end to end, from design through delivery and operation in production, and at times lead full projects yourself.\n\nOperate our systems by participating in the on-call rotation and so",
     "requirements": [
       "Go",
@@ -34471,7 +34470,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8274558",
+    "id": "elastic-8423010",
     "company": "Elastic",
     "title": "Senior Software Engineer - Serverless - Platform Control Plane",
     "department": "Platform - Control Plane",
@@ -34481,8 +34480,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "United Kingdom",
+    "location": "Portugal \u2022 United Kingdom",
     "locations": [
+      "Portugal",
       "United Kingdom"
     ],
     "salary": "Salary Not Disclosed",
@@ -34492,9 +34492,9 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558#app",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat Is The Role :\n\nThe Control Plane Serverless team builds and operates the orchestration layer behind Elastic Cloud Serverless. Elastic Cloud Serverless is our fully managed offering, built on a stateless architecture that separates compute from storage and scales automatically with customer demand. We build the distributed services that create, configure, scale, and manage the lifecycle of Serverless projects on AWS, Google Cloud, and Azure, and we own Elastic Cloud on Kubernetes (ECK). Our stack is built on Kubernetes, Go, and cloud-native architectures.\n\nElastic is investing heavily in Serverless, building new capabilities for customers and expanding to more regions and cloud providers, while holding a high bar for reliability and security. As a Senior engineer on this team , you will own meaningful pieces of that work end to end, from design through production, alongside a distributed team of skilled engineers across the USA and Europe. We work asynchronously by default, write things down, share context openly, and give engineers real ownership of hard problems.\n\nDay to day, you will code, review code, contribute to technical designs, debug complicated failure scenarios, and balance work across security, reliability, and features. You will also participate in an on-call rotation to address operational events in a timely manner.\n\nWhat You Will Be Doing :\n\nContribute to the development and evolution of the distributed services that orchestrate and manage Serverless projects across cloud servi providers.\n\nOwn features and workstreams within larger projects end to end, from design through delivery and operation in production, and at times lead full projects yourself.\n\nOperate our systems by participating in the on-call rotation and so",
     "requirements": [
       "Go",
@@ -34673,7 +34673,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8412114",
+    "id": "elastic-8438073",
     "company": "Elastic",
     "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
     "department": "Platform - Elasticsearch",
@@ -34683,9 +34683,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "United Kingdom \u2022 London, United Kingdom",
+    "location": "Switzerland \u2022 London, United Kingdom",
     "locations": [
-      "United Kingdom",
+      "Switzerland",
       "London, United Kingdom"
     ],
     "salary": "Salary Not Disclosed",
@@ -34695,9 +34695,48 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114#app",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
+    "requirements": [
+      "GitHub",
+      "ElasticSearch",
+      "Vector Search",
+      "Quantization"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8438063",
+    "company": "Elastic",
+    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+    "department": "Platform - Elasticsearch",
+    "team": "Platform - Elasticsearch",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Greece \u2022 London, United Kingdom",
+    "locations": [
+      "Greece",
+      "London, United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
     "requirements": [
       "GitHub",
@@ -34737,6 +34776,45 @@ const seedJobs = [
     "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438064&gh_jid=8438064",
     "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438064&gh_jid=8438064",
     "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438064&gh_jid=8438064#app",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
+    "requirements": [
+      "GitHub",
+      "ElasticSearch",
+      "Vector Search",
+      "Quantization"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
+  },
+  {
+    "id": "elastic-8438065",
+    "company": "Elastic",
+    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
+    "department": "Platform - Elasticsearch",
+    "team": "Platform - Elasticsearch",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Norway \u2022 London, United Kingdom",
+    "locations": [
+      "Norway",
+      "London, United Kingdom"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/elastic",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
     "requirements": [
       "GitHub",
@@ -34907,7 +34985,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
   },
   {
-    "id": "elastic-8438073",
+    "id": "elastic-8412114",
     "company": "Elastic",
     "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
     "department": "Platform - Elasticsearch",
@@ -34917,9 +34995,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Switzerland \u2022 London, United Kingdom",
+    "location": "United Kingdom \u2022 London, United Kingdom",
     "locations": [
-      "Switzerland",
+      "United Kingdom",
       "London, United Kingdom"
     ],
     "salary": "Salary Not Disclosed",
@@ -34929,87 +35007,9 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438073&gh_jid=8438073#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
-    "requirements": [
-      "GitHub",
-      "ElasticSearch",
-      "Vector Search",
-      "Quantization"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8438063",
-    "company": "Elastic",
-    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
-    "department": "Platform - Elasticsearch",
-    "team": "Platform - Elasticsearch",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Greece \u2022 London, United Kingdom",
-    "locations": [
-      "Greece",
-      "London, United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438063&gh_jid=8438063#app",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
-    "requirements": [
-      "GitHub",
-      "ElasticSearch",
-      "Vector Search",
-      "Quantization"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #00bfb3, #007770)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=elastic.co&sz=128"
-  },
-  {
-    "id": "elastic-8438065",
-    "company": "Elastic",
-    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
-    "department": "Platform - Elasticsearch",
-    "team": "Platform - Elasticsearch",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Norway \u2022 London, United Kingdom",
-    "locations": [
-      "Norway",
-      "London, United Kingdom"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/elastic",
-    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065",
-    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065",
-    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8438065&gh_jid=8438065#app",
+    "jobUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114",
+    "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114",
+    "directApplyUrl": "https://jobs.elastic.co/jobs?gh_jid=8412114&gh_jid=8412114#app",
     "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.\n\nWhat is The Role\n\nThe Elasticsearch Search Relevance team builds the retrieval core of Elasticsearch: lexical, vector and hybrid search, and the relevance features on top of them. Our current priorities are making ES|QL the primary query interface for search, making vector search cheaper at scale (quantization, disk-resident indexes, automatic tuning), improving hybrid retrieval beyond today's fusion methods, and making relevance measurable through query logging and evaluation tooling. We ship first to Elastic Cloud Serverless and the Elasticsearch vector database offering, then to the rest of the stack, and we benchmark rigorously against the best alternatives.\n\nThis is an experienced team lead role where you will be working with the team that delivers these search-focused enhancements to the Elasticsearch platform. You will participate in roadmap and project planning efforts and will have ownership for delivering it. You\u2019ll be participating in project management efforts as the teams execute on plans together with the Tech Lead and Product Manager.\n\nOur company is distributed by intention. We hire the best engineers we can find wherever they are, whoever they are. We collaborate across continents every day over email, GitHub, Zoom, and Slack. At our best, we write fast, scalable and intuitive software. We believe that the best way to do that is to empower individual engineers, code review every change, decide big things by consensus, and strive for incremental improvements.\n\nWe believe that engineering complex, pluggable software for the web that is built to last the test of time is both tricky and exciting. Doing so requires a team of diverse individuals, with sharp minds and the ability to empathize with our users, working together wi",
     "requirements": [
       "GitHub",
@@ -39237,6 +39237,49 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=gocardless.com&sz=128"
   },
   {
+    "id": "gocardless-7996584",
+    "company": "GoCardless",
+    "title": "Senior Site Reliability Engineer (Database Focus)",
+    "department": "Product Development",
+    "team": "Product Development",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "London, UK \u2022 London",
+    "locations": [
+      "London, UK",
+      "London"
+    ],
+    "salary": "\u00a362,000 - \u00a3108,000",
+    "salaryMin": 62000,
+    "salaryMax": 108000,
+    "salaryCurrency": "GBP",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/gocardless",
+    "jobUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
+    "applyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
+    "directApplyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584#app",
+    "description": "About us\n\nGoCardless, a Mollie company, is a global leader in bank payments. Over 100,000 businesses, from start-ups to household names, use GoCardless to collect, manage and send bank payments through Direct Debit, real-time payments and open banking. With US$130bn+ processed annually across 30+ countries, we handle recurring and one-off payments without the chasing, stress, or expensive fees. Our end-to-end payment platform also features AI-powered solutions to improve payment success and reduce fraud, alongside connections to over 350 platforms businesses use everyday.\n\nWe are headquartered in the UK, with teams and operations spanning North America, Europe and Asia-Pacific.\u00a0 For more information, please visit www.gocardless.com and follow us on LinkedIn @GoCardless.\n\nMollie is the leading payments and financial services partner for business, rooted in Europe, with global reach.\n\nPlatform Engineering at GoCardless\n\nThe Platform Engineering team is a unified, globally distributed team, currently located in London, Riga and Lisbon. We work with all other engineering teams to empower them to build, release, run and scale their products, with a strong focus on both strategic project delivery and operational excellence.\n\nOur work is a balance of:\n\nProject delivery: building new platform components, from initial design to deployment.\n\nOperational support: keeping our systems healthy and stable through on-call rotations and incident management.\n\nBusiness as usual: continuous maintenance, improvements, and support for audits and compliance.\n\nThe role\n\nWe\u2019re looking for a Senior SRE with deep PostgreSQL expertise to own the reliability, performance and scalability of our database estate. Our databases sit at the heart of a payments platform, so slowdowns and outages directly affect our customers.\n\nYou\u2019ll work across our self-managed Stolon clusters and our GCP Cloud SQL fleet. Joining Mollie gives us the opportunity to consolidate, modularise and rethink how we run production databases, and you\u2019ll help us do that while keeping everything reliable.\n\nWhat excites you\n\nRun our database fleet reliably. Keep our production databases healthy and stable through significant change, including moves between platforms.\n\nOwn performance and capacity. Right-size instances, tune connection limits and pooling (PgBouncer), memory and autovacuum settings, and fix slow queries, N+1",
+    "requirements": [
+      "Python",
+      "Golang",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "GitHub",
+      "PostgreSQL",
+      "Go"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #fbbf24, #d97706)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=gocardless.com&sz=128"
+  },
+  {
     "id": "gocardless-8385160",
     "company": "GoCardless",
     "title": "Senior Site Reliability Engineer (Database Focus)",
@@ -39305,49 +39348,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/gocardless/jobs/8385166",
     "applyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/8385166",
     "directApplyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/8385166#app",
-    "description": "About us\n\nGoCardless, a Mollie company, is a global leader in bank payments. Over 100,000 businesses, from start-ups to household names, use GoCardless to collect, manage and send bank payments through Direct Debit, real-time payments and open banking. With US$130bn+ processed annually across 30+ countries, we handle recurring and one-off payments without the chasing, stress, or expensive fees. Our end-to-end payment platform also features AI-powered solutions to improve payment success and reduce fraud, alongside connections to over 350 platforms businesses use everyday.\n\nWe are headquartered in the UK, with teams and operations spanning North America, Europe and Asia-Pacific.\u00a0 For more information, please visit www.gocardless.com and follow us on LinkedIn @GoCardless.\n\nMollie is the leading payments and financial services partner for business, rooted in Europe, with global reach.\n\nPlatform Engineering at GoCardless\n\nThe Platform Engineering team is a unified, globally distributed team, currently located in London, Riga and Lisbon. We work with all other engineering teams to empower them to build, release, run and scale their products, with a strong focus on both strategic project delivery and operational excellence.\n\nOur work is a balance of:\n\nProject delivery: building new platform components, from initial design to deployment.\n\nOperational support: keeping our systems healthy and stable through on-call rotations and incident management.\n\nBusiness as usual: continuous maintenance, improvements, and support for audits and compliance.\n\nThe role\n\nWe\u2019re looking for a Senior SRE with deep PostgreSQL expertise to own the reliability, performance and scalability of our database estate. Our databases sit at the heart of a payments platform, so slowdowns and outages directly affect our customers.\n\nYou\u2019ll work across our self-managed Stolon clusters and our GCP Cloud SQL fleet. Joining Mollie gives us the opportunity to consolidate, modularise and rethink how we run production databases, and you\u2019ll help us do that while keeping everything reliable.\n\nWhat excites you\n\nRun our database fleet reliably. Keep our production databases healthy and stable through significant change, including moves between platforms.\n\nOwn performance and capacity. Right-size instances, tune connection limits and pooling (PgBouncer), memory and autovacuum settings, and fix slow queries, N+1",
-    "requirements": [
-      "Python",
-      "Golang",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "GitHub",
-      "PostgreSQL",
-      "Go"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #fbbf24, #d97706)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=gocardless.com&sz=128"
-  },
-  {
-    "id": "gocardless-7996584",
-    "company": "GoCardless",
-    "title": "Senior Site Reliability Engineer (Database Focus)",
-    "department": "Product Development",
-    "team": "Product Development",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "London, UK \u2022 London",
-    "locations": [
-      "London, UK",
-      "London"
-    ],
-    "salary": "\u00a362,000 - \u00a3108,000",
-    "salaryMin": 62000,
-    "salaryMax": 108000,
-    "salaryCurrency": "GBP",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/gocardless",
-    "jobUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
-    "applyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584",
-    "directApplyUrl": "https://job-boards.greenhouse.io/gocardless/jobs/7996584#app",
     "description": "About us\n\nGoCardless, a Mollie company, is a global leader in bank payments. Over 100,000 businesses, from start-ups to household names, use GoCardless to collect, manage and send bank payments through Direct Debit, real-time payments and open banking. With US$130bn+ processed annually across 30+ countries, we handle recurring and one-off payments without the chasing, stress, or expensive fees. Our end-to-end payment platform also features AI-powered solutions to improve payment success and reduce fraud, alongside connections to over 350 platforms businesses use everyday.\n\nWe are headquartered in the UK, with teams and operations spanning North America, Europe and Asia-Pacific.\u00a0 For more information, please visit www.gocardless.com and follow us on LinkedIn @GoCardless.\n\nMollie is the leading payments and financial services partner for business, rooted in Europe, with global reach.\n\nPlatform Engineering at GoCardless\n\nThe Platform Engineering team is a unified, globally distributed team, currently located in London, Riga and Lisbon. We work with all other engineering teams to empower them to build, release, run and scale their products, with a strong focus on both strategic project delivery and operational excellence.\n\nOur work is a balance of:\n\nProject delivery: building new platform components, from initial design to deployment.\n\nOperational support: keeping our systems healthy and stable through on-call rotations and incident management.\n\nBusiness as usual: continuous maintenance, improvements, and support for audits and compliance.\n\nThe role\n\nWe\u2019re looking for a Senior SRE with deep PostgreSQL expertise to own the reliability, performance and scalability of our database estate. Our databases sit at the heart of a payments platform, so slowdowns and outages directly affect our customers.\n\nYou\u2019ll work across our self-managed Stolon clusters and our GCP Cloud SQL fleet. Joining Mollie gives us the opportunity to consolidate, modularise and rethink how we run production databases, and you\u2019ll help us do that while keeping everything reliable.\n\nWhat excites you\n\nRun our database fleet reliably. Keep our production databases healthy and stable through significant change, including moves between platforms.\n\nOwn performance and capacity. Right-size instances, tune connection limits and pooling (PgBouncer), memory and autovacuum settings, and fix slow queries, N+1",
     "requirements": [
       "Python",
@@ -40902,54 +40902,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8556044002",
-    "company": "Graphcore",
-    "title": "Infrastructure and MLOps Engineer",
-    "department": "Software Ops",
-    "team": "Software Ops",
-    "deptTrack": "Engineering",
-    "category": "MLE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
-    "locations": [
-      "Bristol, UK",
-      "Bristol",
-      "Cambridge",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002#app",
-    "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.\n\nWe\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.\n\nAs part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence .\n\nJob Summary\n\nJoin our dynamic Software Infrastructure team and take a pivotal role in scaling and managing our infrastructure. You will develop essential tools and services that empower our broader software team. Your contributions will enhance the build, test, deployment, and productisation processes of our Machine Learning Software components. Work with our High-Performance Computing (HPC) AI platforms and gain invaluable experience in distributed systems\n\nThe Team\n\nThe Software Infrastructure team provides critical platforms and services for software development teams across the business. Our responsibilities include managing the CI platform and services, build engineering, component integration, and packaging and release systems. We operate in squads, fostering a culture of service ownership and empowerment for our engineers. We focus on long-term engineering solutions and strive to eliminate toil wherever possible.\n\nResponsibilities and Duties\n\nDevelop, own, and\u00a0maintain\u00a0tools and services to support\u00a0AI research and engineering teams\n\nDeploy and\u00a0maintain\u00a0services with Kubernetes and Docker\n\nManage our Cloud Infrastructure using tools such as Terraform\n\nCandidate Profile\n\nEssential:\n\nKnowledge of Python\n\nFamiliarity with cloud services (e.g. AWS)\n\nExperience managing or developing in Linux environments\n\nUnderstanding of CI/CD principles\n\nExperience using Kubernetes (k8s)\n\nExperience of one of the following:\n\nmaintaining machine learning applications.\n\ndeploying ML orchestration tools (e.g. NV Ray, KFP, SkyPilot).\n\nmanaging ML accelerator hardware (e.g. DCGM).\n\nDesirable\n\nExperience with Infrastructure as Code (IaC) tools (e.g. Terraform/OpenTofu",
-    "requirements": [
-      "Python",
-      "C++",
-      "Go",
-      "C",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-      "Distributed Systems"
-    ],
-    "preferred": [
-      "GitHub",
-      "Machine Learning",
-      "Linux",
-      "Ray"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8636572002",
     "company": "Graphcore",
     "title": "Infrastructure and MLOps Engineer",
@@ -40977,6 +40929,54 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8636572002#app",
+    "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.\n\nWe\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.\n\nAs part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence .\n\nJob Summary\n\nJoin our dynamic Software Infrastructure team and take a pivotal role in scaling and managing our infrastructure. You will develop essential tools and services that empower our broader software team. Your contributions will enhance the build, test, deployment, and productisation processes of our Machine Learning Software components. Work with our High-Performance Computing (HPC) AI platforms and gain invaluable experience in distributed systems\n\nThe Team\n\nThe Software Infrastructure team provides critical platforms and services for software development teams across the business. Our responsibilities include managing the CI platform and services, build engineering, component integration, and packaging and release systems. We operate in squads, fostering a culture of service ownership and empowerment for our engineers. We focus on long-term engineering solutions and strive to eliminate toil wherever possible.\n\nResponsibilities and Duties\n\nDevelop, own, and\u00a0maintain\u00a0tools and services to support\u00a0AI research and engineering teams\n\nDeploy and\u00a0maintain\u00a0services with Kubernetes and Docker\n\nManage our Cloud Infrastructure using tools such as Terraform\n\nCandidate Profile\n\nEssential:\n\nKnowledge of Python\n\nFamiliarity with cloud services (e.g. AWS)\n\nExperience managing or developing in Linux environments\n\nUnderstanding of CI/CD principles\n\nExperience using Kubernetes (k8s)\n\nExperience of one of the following:\n\nmaintaining machine learning applications.\n\ndeploying ML orchestration tools (e.g. NV Ray, KFP, SkyPilot).\n\nmanaging ML accelerator hardware (e.g. DCGM).\n\nDesirable\n\nExperience with Infrastructure as Code (IaC) tools (e.g. Terraform/OpenTofu",
+    "requirements": [
+      "Python",
+      "C++",
+      "Go",
+      "C",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Distributed Systems"
+    ],
+    "preferred": [
+      "GitHub",
+      "Machine Learning",
+      "Linux",
+      "Ray"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8556044002",
+    "company": "Graphcore",
+    "title": "Infrastructure and MLOps Engineer",
+    "department": "Software Ops",
+    "team": "Software Ops",
+    "deptTrack": "Engineering",
+    "category": "MLE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "locations": [
+      "Bristol, UK",
+      "Bristol",
+      "Cambridge",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8556044002#app",
     "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.\n\nWe\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.\n\nAs part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence .\n\nJob Summary\n\nJoin our dynamic Software Infrastructure team and take a pivotal role in scaling and managing our infrastructure. You will develop essential tools and services that empower our broader software team. Your contributions will enhance the build, test, deployment, and productisation processes of our Machine Learning Software components. Work with our High-Performance Computing (HPC) AI platforms and gain invaluable experience in distributed systems\n\nThe Team\n\nThe Software Infrastructure team provides critical platforms and services for software development teams across the business. Our responsibilities include managing the CI platform and services, build engineering, component integration, and packaging and release systems. We operate in squads, fostering a culture of service ownership and empowerment for our engineers. We focus on long-term engineering solutions and strive to eliminate toil wherever possible.\n\nResponsibilities and Duties\n\nDevelop, own, and\u00a0maintain\u00a0tools and services to support\u00a0AI research and engineering teams\n\nDeploy and\u00a0maintain\u00a0services with Kubernetes and Docker\n\nManage our Cloud Infrastructure using tools such as Terraform\n\nCandidate Profile\n\nEssential:\n\nKnowledge of Python\n\nFamiliarity with cloud services (e.g. AWS)\n\nExperience managing or developing in Linux environments\n\nUnderstanding of CI/CD principles\n\nExperience using Kubernetes (k8s)\n\nExperience of one of the following:\n\nmaintaining machine learning applications.\n\ndeploying ML orchestration tools (e.g. NV Ray, KFP, SkyPilot).\n\nmanaging ML accelerator hardware (e.g. DCGM).\n\nDesirable\n\nExperience with Infrastructure as Code (IaC) tools (e.g. Terraform/OpenTofu",
     "requirements": [
       "Python",
@@ -41931,44 +41931,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8704348002",
-    "company": "Graphcore",
-    "title": "Senior Linux Distribution & Validation Engineer",
-    "department": "System Software Integration",
-    "team": "System Software Integration",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland \u2022 Bristol \u2022 Gda\u0144sk",
-    "locations": [
-      "Gda\u0144sk, Pomeranian Voivodeship, Poland",
-      "Bristol",
-      "Gda\u0144sk"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002#app",
-    "description": "Senior: PLN 260,400 - 352,200\n\nStaff: PLN 350,700 - 474,400\n\nSubject to alignment to the responsibilities and duties of the role - we currently have multiple positions available at both Senior and Staff level.\n\nAbout the job\n\nBuild the Linux distribution foundation that turns upstream software into trusted Graphcore platform releases.\n\nYou will help create the Linux distribution that powers Graphcore AI systems. The team produces production-ready system images from proven upstream distributions.\n\nYour work will shape how releases are built, validated and prepared for deployment. You will strengthen the engineering path from upstream Linux software to dependable platform releases.\n\nYou will build and improve automated pipelines, run established Linux test suites, and diagnose issues across build and validation flows. As the platform evolves, you will introduce controlled configuration and tuning changes with evidence-led validation.\n\nThis is hands-on systems engineering with visible impact. You will help define reliable processes for a new team building a critical part of Graphcore\u2019s platform.\n\nThe team and culture\n\nYou will join one of Graphcore\u2019s newest engineering teams, helping shape its culture from the start. It is a small, co-located team where ownership matters and progress is visible.\n\nWork happens through close technical discussion, practical problem-solving and evidence-led decisions. Ideas are challenged openly, and the best path wins regardless of hierarchy.\n\nYou will report to a leader who values technical credibility and invests in people\u2019s growth. The team moves with pace, takes responsibility and changes direction when the evidence demands it.\n\nWhat we're looking for\n\nStrong practical experience working in Linux environments\n\nExperience building or maintaining automated CI/CD pipelines for reliable engineering workflows\n\nProficiency in Python, Bash or similar scripting languages\n\nExperience with Linux image creation, provisioning or system installation\n\nAbility to diagnose failures in automated build or test environments\n\nConfidence using established tools while continuously improving engineering quality\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. If you meet most of our essential criteria, we encourage you to submit an application and showcase how your background makes you a strong can",
-    "requirements": [
-      "Python",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8704660002",
     "company": "Graphcore",
     "title": "Senior Linux Distribution & Validation Engineer",
@@ -41996,6 +41958,44 @@ const seedJobs = [
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704660002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704660002#app",
     "description": "Senior: GBP 73,500 - 99,500\n\nStaff: GBP 97,300 - 131,700\n\nSubject to alignment to the responsibilities and duties of the role - we currently have multiple positions available at both Senior and Staff level.\n\nAbout the job\n\nBuild the Linux distribution foundation that turns upstream software into trusted Graphcore platform releases.\n\nYou will help create the Linux distribution that powers Graphcore AI systems. The team produces production-ready system images from proven upstream distributions.\n\nYour work will shape how releases are built, validated and prepared for deployment. You will strengthen the engineering path from upstream Linux software to dependable platform releases.\n\nYou will build and improve automated pipelines, run established Linux test suites, and diagnose issues across build and validation flows. As the platform evolves, you will introduce controlled configuration and tuning changes with evidence-led validation.\n\nThis is hands-on systems engineering with visible impact. You will help define reliable processes for a new team building a critical part of Graphcore\u2019s platform.\n\nThe team and culture\n\nYou will join one of Graphcore\u2019s newest engineering teams, helping shape its culture from the start. It is a small, co-located team where ownership matters and progress is visible.\n\nWork happens through close technical discussion, practical problem-solving and evidence-led decisions. Ideas are challenged openly, and the best path wins regardless of hierarchy.\n\nYou will report to a leader who values technical credibility and invests in people\u2019s growth. The team moves with pace, takes responsibility and changes direction when the evidence demands it.\n\nWhat we're looking for\n\nStrong practical experience working in Linux environments\n\nExperience building or maintaining automated CI/CD pipelines for reliable engineering workflows\n\nProficiency in Python, Bash or similar scripting languages\n\nExperience with Linux image creation, provisioning or system installation\n\nAbility to diagnose failures in automated build or test environments\n\nConfidence using established tools while continuously improving engineering quality\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. If you meet most of our essential criteria, we encourage you to submit an application and showcase how your background makes you a strong candid",
+    "requirements": [
+      "Python",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8704348002",
+    "company": "Graphcore",
+    "title": "Senior Linux Distribution & Validation Engineer",
+    "department": "System Software Integration",
+    "team": "System Software Integration",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland \u2022 Bristol \u2022 Gda\u0144sk",
+    "locations": [
+      "Gda\u0144sk, Pomeranian Voivodeship, Poland",
+      "Bristol",
+      "Gda\u0144sk"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8704348002#app",
+    "description": "Senior: PLN 260,400 - 352,200\n\nStaff: PLN 350,700 - 474,400\n\nSubject to alignment to the responsibilities and duties of the role - we currently have multiple positions available at both Senior and Staff level.\n\nAbout the job\n\nBuild the Linux distribution foundation that turns upstream software into trusted Graphcore platform releases.\n\nYou will help create the Linux distribution that powers Graphcore AI systems. The team produces production-ready system images from proven upstream distributions.\n\nYour work will shape how releases are built, validated and prepared for deployment. You will strengthen the engineering path from upstream Linux software to dependable platform releases.\n\nYou will build and improve automated pipelines, run established Linux test suites, and diagnose issues across build and validation flows. As the platform evolves, you will introduce controlled configuration and tuning changes with evidence-led validation.\n\nThis is hands-on systems engineering with visible impact. You will help define reliable processes for a new team building a critical part of Graphcore\u2019s platform.\n\nThe team and culture\n\nYou will join one of Graphcore\u2019s newest engineering teams, helping shape its culture from the start. It is a small, co-located team where ownership matters and progress is visible.\n\nWork happens through close technical discussion, practical problem-solving and evidence-led decisions. Ideas are challenged openly, and the best path wins regardless of hierarchy.\n\nYou will report to a leader who values technical credibility and invests in people\u2019s growth. The team moves with pace, takes responsibility and changes direction when the evidence demands it.\n\nWhat we're looking for\n\nStrong practical experience working in Linux environments\n\nExperience building or maintaining automated CI/CD pipelines for reliable engineering workflows\n\nProficiency in Python, Bash or similar scripting languages\n\nExperience with Linux image creation, provisioning or system installation\n\nAbility to diagnose failures in automated build or test environments\n\nConfidence using established tools while continuously improving engineering quality\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. If you meet most of our essential criteria, we encourage you to submit an application and showcase how your background makes you a strong can",
     "requirements": [
       "Python",
       "Linux"
@@ -42083,51 +42083,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8564387002",
-    "company": "Graphcore",
-    "title": "Senior Machine Learning Engineer (Large Systems)",
-    "department": "Applied AI",
-    "team": "Applied AI",
-    "deptTrack": "Engineering",
-    "category": "MLE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland \u2022 Bristol \u2022 Gda\u0144sk",
-    "locations": [
-      "Gda\u0144sk, Pomeranian Voivodeship, Poland",
-      "Bristol",
-      "Gda\u0144sk"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002#app",
-    "description": "Location: Gd\u00e1nsk\n\nSenior: PLN 260,400 - 352,200\n\nStaff: PLN 350,700 - 474,400\n\nAbout the job\n\nHelp scale state-of-the art AI models across thousands of accelerators.\n\nAs a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for our specialised hardware. You will work on large scale systems where performance is critical to the success of our projects.\n\nHaving visibility of the entire pipeline from novel accelerator hardware to state-of-the-art AI applications, and the software stack in-between, you will play a critical role in identifying opportunities to innovate and differentiate Graphcore\u2019s technology.\n\nFurthermore, you\u2019ll work closely with researchers in a rapidly-evolving field, where even the most senior engineers are constantly learning and adapting to exciting new challenges.\n\nWe seek engineers with strong technical foundations who are curious and eager to understand and advance AI model implementation, at scale.\n\nWe currently have multiple opportunities available in the team at Senior and Staff level. We offer flexibility through a hybrid working model, from our modern office in Gd\u00e1nsk.\n\nIf you're excited about advancing the next generation of AI models on cutting-edge hardware, we\u2019d love to hear from you!\n\nThe team and culture\n\nThe Applied AI team\u2019s role is to be proxies for our customers, we need to understand the latest AI models, applications, and software, as well as our own hardware and software stack, to ensure that Graphcore\u2019s technology works seamlessly with the AI ecosystem and at scale.\n\nOur work spans from low-level kernel development and optimisation for novel hardware through to implementing and scaling research-level algorithms for the latest AI models.\n\nWe collaborate with the Research team to develop and publish novel ideas in domains such as efficient compute, model scaling and distributed training and inference of AI models for multiple modalities and applications.\n\nResponsibilities\n\nImplement and train state-of-the-art machine learning models and optimise for performance, accuracy and scalability across systems comprising 1000s of accelerators.\n\nBenchmark and profile ML models to identify performance bottlenecks.\n\nDevelop deep understanding across the software stack in order to optimise kernel implementations.\n\nTest and eval",
-    "requirements": [
-      "Python",
-      "PyTorch",
-      "JAX",
-      "CUDA",
-      "Triton",
-      "C++",
-      "C",
-      "Kubernetes"
-    ],
-    "preferred": [
-      "Deep Learning",
-      "Machine Learning"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8881595002",
     "company": "Graphcore",
     "title": "Senior Machine Learning Engineer (Large Systems)",
@@ -42174,7 +42129,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8881592002",
+    "id": "graphcore-8564387002",
     "company": "Graphcore",
     "title": "Senior Machine Learning Engineer (Large Systems)",
     "department": "Applied AI",
@@ -42184,12 +42139,11 @@ const seedJobs = [
     "domain": "Systems & Low-Level",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "London, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland \u2022 Bristol \u2022 Gda\u0144sk",
     "locations": [
-      "London, UK",
+      "Gda\u0144sk, Pomeranian Voivodeship, Poland",
       "Bristol",
-      "Cambridge",
-      "London"
+      "Gda\u0144sk"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -42198,10 +42152,10 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002#app",
-    "description": "Location: Bristol, London or Cambridge, UK\n\nAbout the job\n\nHelp scale state-of-the art AI models across thousands of accelerators.\n\nAs a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for our specialised hardware. You will work on large scale systems where performance is critical to the success of our projects.\n\nHaving visibility of the entire pipeline from novel accelerator hardware to state-of-the-art AI applications, and the software stack in-between, you will play a critical role in identifying opportunities to innovate and differentiate Graphcore\u2019s technology.\n\nFurthermore, you\u2019ll work closely with researchers in a rapidly-evolving field, where even the most senior engineers are constantly learning and adapting to exciting new challenges.\n\nWe seek engineers with strong technical foundations who are curious and eager to understand and advance AI model implementation, at scale.\n\nWe currently have multiple opportunities available in the team at Senior, Staff and Principal level and offer flexibility through a hybrid working model, from any of our UK offices.\n\nIf you're excited about advancing the next generation of AI models on cutting-edge hardware, we\u2019d love to hear from you!\n\nThe team and culture\n\nThe Applied AI team\u2019s role is to be proxies for our customers, we need to understand the latest AI models, applications, and software, as well as our own hardware and software stack, to ensure that Graphcore\u2019s technology works seamlessly with the AI ecosystem and at scale.\n\nOur work spans from low-level kernel development and optimisation for novel hardware through to implementing and scaling research-level algorithms for the latest AI models.\n\nWe collaborate with the Research team to develop and publish novel ideas in domains such as efficient compute, model scaling and distributed training and inference of AI models for multiple modalities and applications.\n\nResponsibilities\n\nImplement and train state-of-the-art machine learning models and optimise for performance, accuracy and scalability across systems comprising 1000s of accelerators.\n\nBenchmark and profile ML models to identify performance bottlenecks.\n\nDevelop deep understanding across the software stack in order to optimise kernel implementations.\n\nTest and evaluate new internal software rel",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8564387002#app",
+    "description": "Location: Gd\u00e1nsk\n\nSenior: PLN 260,400 - 352,200\n\nStaff: PLN 350,700 - 474,400\n\nAbout the job\n\nHelp scale state-of-the art AI models across thousands of accelerators.\n\nAs a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for our specialised hardware. You will work on large scale systems where performance is critical to the success of our projects.\n\nHaving visibility of the entire pipeline from novel accelerator hardware to state-of-the-art AI applications, and the software stack in-between, you will play a critical role in identifying opportunities to innovate and differentiate Graphcore\u2019s technology.\n\nFurthermore, you\u2019ll work closely with researchers in a rapidly-evolving field, where even the most senior engineers are constantly learning and adapting to exciting new challenges.\n\nWe seek engineers with strong technical foundations who are curious and eager to understand and advance AI model implementation, at scale.\n\nWe currently have multiple opportunities available in the team at Senior and Staff level. We offer flexibility through a hybrid working model, from our modern office in Gd\u00e1nsk.\n\nIf you're excited about advancing the next generation of AI models on cutting-edge hardware, we\u2019d love to hear from you!\n\nThe team and culture\n\nThe Applied AI team\u2019s role is to be proxies for our customers, we need to understand the latest AI models, applications, and software, as well as our own hardware and software stack, to ensure that Graphcore\u2019s technology works seamlessly with the AI ecosystem and at scale.\n\nOur work spans from low-level kernel development and optimisation for novel hardware through to implementing and scaling research-level algorithms for the latest AI models.\n\nWe collaborate with the Research team to develop and publish novel ideas in domains such as efficient compute, model scaling and distributed training and inference of AI models for multiple modalities and applications.\n\nResponsibilities\n\nImplement and train state-of-the-art machine learning models and optimise for performance, accuracy and scalability across systems comprising 1000s of accelerators.\n\nBenchmark and profile ML models to identify performance bottlenecks.\n\nDevelop deep understanding across the software stack in order to optimise kernel implementations.\n\nTest and eval",
     "requirements": [
       "Python",
       "PyTorch",
@@ -42247,6 +42201,52 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881587002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881587002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881587002#app",
+    "description": "Location: Bristol, London or Cambridge, UK\n\nAbout the job\n\nHelp scale state-of-the art AI models across thousands of accelerators.\n\nAs a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for our specialised hardware. You will work on large scale systems where performance is critical to the success of our projects.\n\nHaving visibility of the entire pipeline from novel accelerator hardware to state-of-the-art AI applications, and the software stack in-between, you will play a critical role in identifying opportunities to innovate and differentiate Graphcore\u2019s technology.\n\nFurthermore, you\u2019ll work closely with researchers in a rapidly-evolving field, where even the most senior engineers are constantly learning and adapting to exciting new challenges.\n\nWe seek engineers with strong technical foundations who are curious and eager to understand and advance AI model implementation, at scale.\n\nWe currently have multiple opportunities available in the team at Senior, Staff and Principal level and offer flexibility through a hybrid working model, from any of our UK offices.\n\nIf you're excited about advancing the next generation of AI models on cutting-edge hardware, we\u2019d love to hear from you!\n\nThe team and culture\n\nThe Applied AI team\u2019s role is to be proxies for our customers, we need to understand the latest AI models, applications, and software, as well as our own hardware and software stack, to ensure that Graphcore\u2019s technology works seamlessly with the AI ecosystem and at scale.\n\nOur work spans from low-level kernel development and optimisation for novel hardware through to implementing and scaling research-level algorithms for the latest AI models.\n\nWe collaborate with the Research team to develop and publish novel ideas in domains such as efficient compute, model scaling and distributed training and inference of AI models for multiple modalities and applications.\n\nResponsibilities\n\nImplement and train state-of-the-art machine learning models and optimise for performance, accuracy and scalability across systems comprising 1000s of accelerators.\n\nBenchmark and profile ML models to identify performance bottlenecks.\n\nDevelop deep understanding across the software stack in order to optimise kernel implementations.\n\nTest and evaluate new internal software rel",
+    "requirements": [
+      "Python",
+      "PyTorch",
+      "JAX",
+      "CUDA",
+      "Triton",
+      "C++",
+      "C",
+      "Kubernetes"
+    ],
+    "preferred": [
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8881592002",
+    "company": "Graphcore",
+    "title": "Senior Machine Learning Engineer (Large Systems)",
+    "department": "Applied AI",
+    "team": "Applied AI",
+    "deptTrack": "Engineering",
+    "category": "MLE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "London, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "locations": [
+      "London, UK",
+      "Bristol",
+      "Cambridge",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8881592002#app",
     "description": "Location: Bristol, London or Cambridge, UK\n\nAbout the job\n\nHelp scale state-of-the art AI models across thousands of accelerators.\n\nAs a Senior Machine Learning Engineer in the Applied AI team, you will contribute to advancing AI technology by developing and optimising new and existing AI models for our specialised hardware. You will work on large scale systems where performance is critical to the success of our projects.\n\nHaving visibility of the entire pipeline from novel accelerator hardware to state-of-the-art AI applications, and the software stack in-between, you will play a critical role in identifying opportunities to innovate and differentiate Graphcore\u2019s technology.\n\nFurthermore, you\u2019ll work closely with researchers in a rapidly-evolving field, where even the most senior engineers are constantly learning and adapting to exciting new challenges.\n\nWe seek engineers with strong technical foundations who are curious and eager to understand and advance AI model implementation, at scale.\n\nWe currently have multiple opportunities available in the team at Senior, Staff and Principal level and offer flexibility through a hybrid working model, from any of our UK offices.\n\nIf you're excited about advancing the next generation of AI models on cutting-edge hardware, we\u2019d love to hear from you!\n\nThe team and culture\n\nThe Applied AI team\u2019s role is to be proxies for our customers, we need to understand the latest AI models, applications, and software, as well as our own hardware and software stack, to ensure that Graphcore\u2019s technology works seamlessly with the AI ecosystem and at scale.\n\nOur work spans from low-level kernel development and optimisation for novel hardware through to implementing and scaling research-level algorithms for the latest AI models.\n\nWe collaborate with the Research team to develop and publish novel ideas in domains such as efficient compute, model scaling and distributed training and inference of AI models for multiple modalities and applications.\n\nResponsibilities\n\nImplement and train state-of-the-art machine learning models and optimise for performance, accuracy and scalability across systems comprising 1000s of accelerators.\n\nBenchmark and profile ML models to identify performance bottlenecks.\n\nDevelop deep understanding across the software stack in order to optimise kernel implementations.\n\nTest and evaluate new internal software rel",
     "requirements": [
       "Python",
@@ -42425,6 +42425,46 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
+    "id": "graphcore-8902106002",
+    "company": "Graphcore",
+    "title": "Senior Software Engineer (ML QA)",
+    "department": "Software Ops",
+    "team": "Software Ops",
+    "deptTrack": "Engineering",
+    "category": "MLE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Bristol, UK \u2022 Bristol",
+    "locations": [
+      "Bristol, UK",
+      "Bristol"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002#app",
+    "description": "About the job\n\nBuild the software that validates Graphcore\u2019s machine learning stack, from frameworks to AI accelerator hardware.\n\nYou\u2019ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore\u2019s ML software grows. Your work will help teams deliver reliable products, with clear evidence of numerical accuracy and performance across the stack.\u00a0You\u2019ll architect scalable test frameworks and build CI/CD pipelines that run across simulators, emulators and physical hardware. You\u2019ll create representative ML workloads, analyse their execution and turn the results into practical improvements to testing and tooling.\n\nThis role gives you scope to shape software architecture and developer experience, not just add tests to existing systems. You\u2019ll deepen your understanding of the AI compute stack while solving engineering problems that connect software design with hardware behaviour.\n\nThe team and culture\n\nGraphcore\u2019s ML QA engineers build automation, work with industry-standard frameworks and models, and contribute to upstream open-source projects. You\u2019ll work across software teams, using code and design reviews to strengthen quality, security and maintainability.\n\nYou\u2019ll use workload results to challenge assumptions and guide technical decisions about how Graphcore tests its ML stack. You\u2019ll own improvements, act quickly on testing gaps and mentor junior engineers to raise the team\u2019s technical standards.\n\nWhat we\u2019re looking for\n\nStrong Python skills, demonstrated through designing, developing and maintaining production-quality software.\n\nSoftware design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.\n\nExperience building CI/CD pipelines and automated testing systems in Linux environments.\n\nFamiliarity with C or C++, including the ability to read, debug and reason about low-level code.\n\nThe ability to mentor junior engineers and influence engineering practices through constructive feedback.\n\nA self-directed approach to solving complex problems, identifying gaps and driving improvements.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\n\u00b7 Flexible working: Balance your work and personal ",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Machine Learning",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
     "id": "graphcore-8902107002",
     "company": "Graphcore",
     "title": "Senior Software Engineer (ML QA)",
@@ -42505,46 +42545,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8902106002",
-    "company": "Graphcore",
-    "title": "Senior Software Engineer (ML QA)",
-    "department": "Software Ops",
-    "team": "Software Ops",
-    "deptTrack": "Engineering",
-    "category": "MLE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Bristol, UK \u2022 Bristol",
-    "locations": [
-      "Bristol, UK",
-      "Bristol"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902106002#app",
-    "description": "About the job\n\nBuild the software that validates Graphcore\u2019s machine learning stack, from frameworks to AI accelerator hardware.\n\nYou\u2019ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore\u2019s ML software grows. Your work will help teams deliver reliable products, with clear evidence of numerical accuracy and performance across the stack.\u00a0You\u2019ll architect scalable test frameworks and build CI/CD pipelines that run across simulators, emulators and physical hardware. You\u2019ll create representative ML workloads, analyse their execution and turn the results into practical improvements to testing and tooling.\n\nThis role gives you scope to shape software architecture and developer experience, not just add tests to existing systems. You\u2019ll deepen your understanding of the AI compute stack while solving engineering problems that connect software design with hardware behaviour.\n\nThe team and culture\n\nGraphcore\u2019s ML QA engineers build automation, work with industry-standard frameworks and models, and contribute to upstream open-source projects. You\u2019ll work across software teams, using code and design reviews to strengthen quality, security and maintainability.\n\nYou\u2019ll use workload results to challenge assumptions and guide technical decisions about how Graphcore tests its ML stack. You\u2019ll own improvements, act quickly on testing gaps and mentor junior engineers to raise the team\u2019s technical standards.\n\nWhat we\u2019re looking for\n\nStrong Python skills, demonstrated through designing, developing and maintaining production-quality software.\n\nSoftware design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.\n\nExperience building CI/CD pipelines and automated testing systems in Linux environments.\n\nFamiliarity with C or C++, including the ability to read, debug and reason about low-level code.\n\nThe ability to mentor junior engineers and influence engineering practices through constructive feedback.\n\nA self-directed approach to solving complex problems, identifying gaps and driving improvements.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\n\u00b7 Flexible working: Balance your work and personal ",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Machine Learning",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8923311002",
     "company": "Graphcore",
     "title": "Senior Software Engineer - AI Compute Libraries",
@@ -42576,6 +42576,48 @@ const seedJobs = [
       "PyTorch",
       "C++",
       "C"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8755486002",
+    "company": "Graphcore",
+    "title": "Senior Software Engineer in Build Engineering",
+    "department": "Software Ops",
+    "team": "Software Ops",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Cambridge, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "locations": [
+      "Cambridge, UK",
+      "Bristol",
+      "Cambridge",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002#app",
+    "description": "About the job\n\nHelp Graphcore\u2019s machine learning software build reproducibly and work as an integrated stack.\n\nA change in one component can cause a build failure elsewhere in the stack. Reproducible builds give developers and QA a consistent starting point for tracing those failures and verifying fixes.\n\nAs a Senior Build Engineer, you\u2019ll develop and maintain the internal system that brings those components together. You\u2019ll investigate integration failures on Linux, trace them across component boundaries and make fixes where needed.\n\nYou\u2019ll build tools that support software builds and releases, and help verify that the stack builds reproducibly in secure sandboxes. Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing software.\n\nThe team and culture\n\nBuild Engineering grew out of Software Infrastructure and remains a small team. When components stop working together, you\u2019ll work with developers and QA to understand what changed and test a fix.\n\nEngineers take ownership of the tools and services they develop. Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.\n\nWhat we\u2019re looking for\n\nFamiliarity with C++ toolchains, CMake and library packaging from working on C++ projects.\n\nExperience managing dependencies in C++ and Python projects.\n\nExperience using Python for tooling, packaging or dependency management.\n\nAbility to debug build and integration failures in Linux, such as dependency incompatibilities.\n\nClear communication when explaining build issues and advising developers and QA on practical fixes.\n\nExperience with remote execution, software integration tools such as BuildStream, or open source contributions is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-s",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Machine Learning",
+      "Linux"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -42668,19 +42710,19 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8755486002",
+    "id": "graphcore-8605722002",
     "company": "Graphcore",
-    "title": "Senior Software Engineer in Build Engineering",
+    "title": "Senior Software Infrastructure Engineer",
     "department": "Software Ops",
     "team": "Software Ops",
     "deptTrack": "Engineering",
-    "category": "SWE",
+    "category": "Platform",
     "domain": "Systems & Low-Level",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "Cambridge, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "location": "London, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
     "locations": [
-      "Cambridge, UK",
+      "London, UK",
       "Bristol",
       "Cambridge",
       "London"
@@ -42692,19 +42734,22 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8755486002#app",
-    "description": "About the job\n\nHelp Graphcore\u2019s machine learning software build reproducibly and work as an integrated stack.\n\nA change in one component can cause a build failure elsewhere in the stack. Reproducible builds give developers and QA a consistent starting point for tracing those failures and verifying fixes.\n\nAs a Senior Build Engineer, you\u2019ll develop and maintain the internal system that brings those components together. You\u2019ll investigate integration failures on Linux, trace them across component boundaries and make fixes where needed.\n\nYou\u2019ll build tools that support software builds and releases, and help verify that the stack builds reproducibly in secure sandboxes. Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing software.\n\nThe team and culture\n\nBuild Engineering grew out of Software Infrastructure and remains a small team. When components stop working together, you\u2019ll work with developers and QA to understand what changed and test a fix.\n\nEngineers take ownership of the tools and services they develop. Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.\n\nWhat we\u2019re looking for\n\nFamiliarity with C++ toolchains, CMake and library packaging from working on C++ projects.\n\nExperience managing dependencies in C++ and Python projects.\n\nExperience using Python for tooling, packaging or dependency management.\n\nAbility to debug build and integration failures in Linux, such as dependency incompatibilities.\n\nClear communication when explaining build issues and advising developers and QA on practical fixes.\n\nExperience with remote execution, software integration tools such as BuildStream, or open source contributions is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-s",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002#app",
+    "description": "About the job\n\nMake it easier for Graphcore\u2019s software teams to build and release their work reliably.\n\nAs a Senior Software Infrastructure Engineer, you\u2019ll own tools and services that developers across Graphcore rely on. Your work will help keep the platforms behind software builds and releases dependable as teams make changes.\n\nYou\u2019ll deploy and maintain services using Kubernetes and Docker and manage cloud infrastructure with tools such as Terraform. Working on both services and the infrastructure they run on gives you scope to solve recurring problems.\n\nYou\u2019ll look for manual work that keeps coming back and build lasting fixes into the services you own. Alongside that work, you\u2019ll help junior and graduate engineers develop their technical skills as they contribute to the team.\n\nThe team and culture\n\nSoftware Infrastructure is a large, sociable team that works in self-organising squads. Each squad decides how to organise its projects and takes responsibility for the services it runs.\n\nYou\u2019ll have a say in what your squad improves. If you have an idea that could help improve the developer experience, bring it to the team and help shape the fix.\n\nWhat we\u2019re looking for\n\nKnowledge of a programming language such as Python, Go or C++.\n\nExperience deploying services in the cloud, ideally on AWS.\n\nA deep understanding of Linux environments.\n\nExperience using CI/CD as part of your day-to-day work to deploy to production.\n\nExperience managing infrastructure as code with tools such as Terraform or OpenTofu.\n\nExperience with Kubernetes, OpenStack, GitHub Actions, or observability tools such as Prometheus or Grafana is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site barista to support your day\n\nPeace of mind protection: \u00a0Income protection and life assurance to provide financial security for you and your loved ones\n\nE",
     "requirements": [
       "Python",
       "C++",
+      "Go",
       "C",
-      "Machine Learning",
-      "Linux"
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GitHub"
     ],
     "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
+      "Linux"
     ],
     "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
@@ -42782,51 +42827,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8375821002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8375821002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8375821002#app",
-    "description": "About the job\n\nMake it easier for Graphcore\u2019s software teams to build and release their work reliably.\n\nAs a Senior Software Infrastructure Engineer, you\u2019ll own tools and services that developers across Graphcore rely on. Your work will help keep the platforms behind software builds and releases dependable as teams make changes.\n\nYou\u2019ll deploy and maintain services using Kubernetes and Docker and manage cloud infrastructure with tools such as Terraform. Working on both services and the infrastructure they run on gives you scope to solve recurring problems.\n\nYou\u2019ll look for manual work that keeps coming back and build lasting fixes into the services you own. Alongside that work, you\u2019ll help junior and graduate engineers develop their technical skills as they contribute to the team.\n\nThe team and culture\n\nSoftware Infrastructure is a large, sociable team that works in self-organising squads. Each squad decides how to organise its projects and takes responsibility for the services it runs.\n\nYou\u2019ll have a say in what your squad improves. If you have an idea that could help improve the developer experience, bring it to the team and help shape the fix.\n\nWhat we\u2019re looking for\n\nKnowledge of a programming language such as Python, Go or C++.\n\nExperience deploying services in the cloud, ideally on AWS.\n\nA deep understanding of Linux environments.\n\nExperience using CI/CD as part of your day-to-day work to deploy to production.\n\nExperience managing infrastructure as code with tools such as Terraform or OpenTofu.\n\nExperience with Kubernetes, OpenStack, GitHub Actions, or observability tools such as Prometheus or Grafana is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site barista to support your day\n\nPeace of mind protection: \u00a0Income protection and life assurance to provide financial security for you and your loved ones\n\nE",
-    "requirements": [
-      "Python",
-      "C++",
-      "Go",
-      "C",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-      "GitHub"
-    ],
-    "preferred": [
-      "Linux"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
-    "id": "graphcore-8605722002",
-    "company": "Graphcore",
-    "title": "Senior Software Infrastructure Engineer",
-    "department": "Software Ops",
-    "team": "Software Ops",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "Systems & Low-Level",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "London, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
-    "locations": [
-      "London, UK",
-      "Bristol",
-      "Cambridge",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605722002#app",
     "description": "About the job\n\nMake it easier for Graphcore\u2019s software teams to build and release their work reliably.\n\nAs a Senior Software Infrastructure Engineer, you\u2019ll own tools and services that developers across Graphcore rely on. Your work will help keep the platforms behind software builds and releases dependable as teams make changes.\n\nYou\u2019ll deploy and maintain services using Kubernetes and Docker and manage cloud infrastructure with tools such as Terraform. Working on both services and the infrastructure they run on gives you scope to solve recurring problems.\n\nYou\u2019ll look for manual work that keeps coming back and build lasting fixes into the services you own. Alongside that work, you\u2019ll help junior and graduate engineers develop their technical skills as they contribute to the team.\n\nThe team and culture\n\nSoftware Infrastructure is a large, sociable team that works in self-organising squads. Each squad decides how to organise its projects and takes responsibility for the services it runs.\n\nYou\u2019ll have a say in what your squad improves. If you have an idea that could help improve the developer experience, bring it to the team and help shape the fix.\n\nWhat we\u2019re looking for\n\nKnowledge of a programming language such as Python, Go or C++.\n\nExperience deploying services in the cloud, ideally on AWS.\n\nA deep understanding of Linux environments.\n\nExperience using CI/CD as part of your day-to-day work to deploy to production.\n\nExperience managing infrastructure as code with tools such as Terraform or OpenTofu.\n\nExperience with Kubernetes, OpenStack, GitHub Actions, or observability tools such as Prometheus or Grafana is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site barista to support your day\n\nPeace of mind protection: \u00a0Income protection and life assurance to provide financial security for you and your loved ones\n\nE",
     "requirements": [
       "Python",
@@ -43036,48 +43036,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8420314002",
-    "company": "Graphcore",
-    "title": "Software Engineer in Build Engineering",
-    "department": "Software Ops",
-    "team": "Software Ops",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
-    "locations": [
-      "Bristol, UK",
-      "Bristol",
-      "Cambridge",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002#app",
-    "description": "About the job\n\nHelp Graphcore\u2019s machine learning software build reproducibly and work as an integrated stack.\n\nA change in one component can cause a build failure elsewhere in the stack. Reproducible builds give developers and QA a consistent starting point for tracing those failures and verifying fixes.\n\nAs a Build Engineer, you\u2019ll develop and maintain the internal system that brings those components together. You\u2019ll investigate integration failures on Linux, trace them across component boundaries and make fixes where needed.\n\nYou\u2019ll build tools that support software builds and releases, and help verify that the stack builds reproducibly in secure sandboxes. Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing software.\n\nThe team and culture\n\nBuild Engineering grew out of Software Infrastructure and remains a small team. When components stop working together, you\u2019ll work with developers and QA to understand what changed and test a fix.\n\nEngineers take ownership of the tools and services they develop. Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.\n\nWhat we\u2019re looking for\n\nFamiliarity with C++ toolchains, CMake and library packaging from working on C++ projects.\n\nExperience managing dependencies in C++ and Python projects.\n\nExperience using Python for tooling, packaging or dependency management.\n\nAbility to debug build and integration failures in Linux, such as dependency incompatibilities.\n\nClear communication when explaining build issues and advising developers and QA on practical fixes.\n\nExperience with remote execution, software integration tools such as BuildStream, or open source contributions is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site bar",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Machine Learning",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8605749002",
     "company": "Graphcore",
     "title": "Software Engineer in Build Engineering",
@@ -43147,6 +43105,48 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605755002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605755002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8605755002#app",
+    "description": "About the job\n\nHelp Graphcore\u2019s machine learning software build reproducibly and work as an integrated stack.\n\nA change in one component can cause a build failure elsewhere in the stack. Reproducible builds give developers and QA a consistent starting point for tracing those failures and verifying fixes.\n\nAs a Build Engineer, you\u2019ll develop and maintain the internal system that brings those components together. You\u2019ll investigate integration failures on Linux, trace them across component boundaries and make fixes where needed.\n\nYou\u2019ll build tools that support software builds and releases, and help verify that the stack builds reproducibly in secure sandboxes. Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing software.\n\nThe team and culture\n\nBuild Engineering grew out of Software Infrastructure and remains a small team. When components stop working together, you\u2019ll work with developers and QA to understand what changed and test a fix.\n\nEngineers take ownership of the tools and services they develop. Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.\n\nWhat we\u2019re looking for\n\nFamiliarity with C++ toolchains, CMake and library packaging from working on C++ projects.\n\nExperience managing dependencies in C++ and Python projects.\n\nExperience using Python for tooling, packaging or dependency management.\n\nAbility to debug build and integration failures in Linux, such as dependency incompatibilities.\n\nClear communication when explaining build issues and advising developers and QA on practical fixes.\n\nExperience with remote execution, software integration tools such as BuildStream, or open source contributions is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site bar",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Machine Learning",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8420314002",
+    "company": "Graphcore",
+    "title": "Software Engineer in Build Engineering",
+    "department": "Software Ops",
+    "team": "Software Ops",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "locations": [
+      "Bristol, UK",
+      "Bristol",
+      "Cambridge",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8420314002#app",
     "description": "About the job\n\nHelp Graphcore\u2019s machine learning software build reproducibly and work as an integrated stack.\n\nA change in one component can cause a build failure elsewhere in the stack. Reproducible builds give developers and QA a consistent starting point for tracing those failures and verifying fixes.\n\nAs a Build Engineer, you\u2019ll develop and maintain the internal system that brings those components together. You\u2019ll investigate integration failures on Linux, trace them across component boundaries and make fixes where needed.\n\nYou\u2019ll build tools that support software builds and releases, and help verify that the stack builds reproducibly in secure sandboxes. Your experience with C++ builds will help you advise other engineers on practical choices about building, releasing and distributing software.\n\nThe team and culture\n\nBuild Engineering grew out of Software Infrastructure and remains a small team. When components stop working together, you\u2019ll work with developers and QA to understand what changed and test a fix.\n\nEngineers take ownership of the tools and services they develop. Bring ideas from your own experience of building software and discuss with the team how to make builds easier for developers.\n\nWhat we\u2019re looking for\n\nFamiliarity with C++ toolchains, CMake and library packaging from working on C++ projects.\n\nExperience managing dependencies in C++ and Python projects.\n\nExperience using Python for tooling, packaging or dependency management.\n\nAbility to debug build and integration failures in Linux, such as dependency incompatibilities.\n\nClear communication when explaining build issues and advising developers and QA on practical fixes.\n\nExperience with remote execution, software integration tools such as BuildStream, or open source contributions is welcome.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\nFlexible working: \u00a0Balance your work and personal life with greater flexibility\n\nGenerous leave: \u00a0Take time to rest, recharge and enjoy life outside of work\n\nRetirement planning support: \u00a0Up to 5% matched pension\n\nPhantom equity: \u00a0Share in Graphcore\u2019s success\n\nWorkplace experience: \u00a0Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site bar",
     "requirements": [
       "Python",
@@ -43442,46 +43442,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8902113002",
-    "company": "Graphcore",
-    "title": "Staff Software Engineer (ML QA)",
-    "department": "Software Ops",
-    "team": "Software Ops",
-    "deptTrack": "Engineering",
-    "category": "MLE",
-    "domain": "Systems & Low-Level",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Cambridge, UK \u2022 Bristol",
-    "locations": [
-      "Cambridge, UK",
-      "Bristol"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002#app",
-    "description": "About the job\n\nBuild the software that validates Graphcore\u2019s machine learning stack, from frameworks to AI accelerator hardware.\n\nYou\u2019ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore\u2019s ML software grows. Your work will help teams deliver reliable products, with clear evidence of numerical accuracy and performance across the stack.\n\nYou\u2019ll architect scalable test frameworks and build CI/CD pipelines that run across simulators, emulators and physical hardware. You\u2019ll create representative ML workloads, analyse their execution and turn the results into practical improvements to testing and tooling.\n\nThis role gives you scope to shape software architecture and developer experience, not just add tests to existing systems. You\u2019ll deepen your understanding of the AI compute stack while solving engineering problems that connect software design with hardware behaviour.\n\nThe team and culture\n\nGraphcore\u2019s ML QA engineers build automation, work with industry-standard frameworks and models, and contribute to upstream open-source projects. You\u2019ll work across software teams, using code and design reviews to strengthen quality, security and maintainability.\n\nYou\u2019ll use workload results to challenge assumptions and guide technical decisions about how Graphcore tests its ML stack. You\u2019ll own improvements, act quickly on testing gaps and mentor junior engineers to raise the team\u2019s technical standards.\n\nWhat we\u2019re looking for\n\nStrong Python skills, demonstrated through designing, developing and maintaining production-quality software.\n\nSoftware design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.\n\nExperience building CI/CD pipelines and automated testing systems in Linux environments.\n\nFamiliarity with C or C++, including the ability to read, debug and reason about low-level code.\n\nThe ability to mentor junior engineers and influence engineering practices through constructive feedback.\n\nA self-directed approach to solving complex problems, identifying gaps and driving improvements.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\n\u00b7 Flexible working: Balance your work and personal",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Machine Learning",
-      "Linux"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8902112002",
     "company": "Graphcore",
     "title": "Staff Software Engineer (ML QA)",
@@ -43507,6 +43467,46 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902112002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902112002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902112002#app",
+    "description": "About the job\n\nBuild the software that validates Graphcore\u2019s machine learning stack, from frameworks to AI accelerator hardware.\n\nYou\u2019ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore\u2019s ML software grows. Your work will help teams deliver reliable products, with clear evidence of numerical accuracy and performance across the stack.\n\nYou\u2019ll architect scalable test frameworks and build CI/CD pipelines that run across simulators, emulators and physical hardware. You\u2019ll create representative ML workloads, analyse their execution and turn the results into practical improvements to testing and tooling.\n\nThis role gives you scope to shape software architecture and developer experience, not just add tests to existing systems. You\u2019ll deepen your understanding of the AI compute stack while solving engineering problems that connect software design with hardware behaviour.\n\nThe team and culture\n\nGraphcore\u2019s ML QA engineers build automation, work with industry-standard frameworks and models, and contribute to upstream open-source projects. You\u2019ll work across software teams, using code and design reviews to strengthen quality, security and maintainability.\n\nYou\u2019ll use workload results to challenge assumptions and guide technical decisions about how Graphcore tests its ML stack. You\u2019ll own improvements, act quickly on testing gaps and mentor junior engineers to raise the team\u2019s technical standards.\n\nWhat we\u2019re looking for\n\nStrong Python skills, demonstrated through designing, developing and maintaining production-quality software.\n\nSoftware design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.\n\nExperience building CI/CD pipelines and automated testing systems in Linux environments.\n\nFamiliarity with C or C++, including the ability to read, debug and reason about low-level code.\n\nThe ability to mentor junior engineers and influence engineering practices through constructive feedback.\n\nA self-directed approach to solving complex problems, identifying gaps and driving improvements.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\n\u00b7 Flexible working: Balance your work and personal",
+    "requirements": [
+      "Python",
+      "C++",
+      "C",
+      "Machine Learning",
+      "Linux"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8902113002",
+    "company": "Graphcore",
+    "title": "Staff Software Engineer (ML QA)",
+    "department": "Software Ops",
+    "team": "Software Ops",
+    "deptTrack": "Engineering",
+    "category": "MLE",
+    "domain": "Systems & Low-Level",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Cambridge, UK \u2022 Bristol",
+    "locations": [
+      "Cambridge, UK",
+      "Bristol"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8902113002#app",
     "description": "About the job\n\nBuild the software that validates Graphcore\u2019s machine learning stack, from frameworks to AI accelerator hardware.\n\nYou\u2019ll design production-quality test infrastructure that engineers can extend, maintain and rely on as Graphcore\u2019s ML software grows. Your work will help teams deliver reliable products, with clear evidence of numerical accuracy and performance across the stack.\n\nYou\u2019ll architect scalable test frameworks and build CI/CD pipelines that run across simulators, emulators and physical hardware. You\u2019ll create representative ML workloads, analyse their execution and turn the results into practical improvements to testing and tooling.\n\nThis role gives you scope to shape software architecture and developer experience, not just add tests to existing systems. You\u2019ll deepen your understanding of the AI compute stack while solving engineering problems that connect software design with hardware behaviour.\n\nThe team and culture\n\nGraphcore\u2019s ML QA engineers build automation, work with industry-standard frameworks and models, and contribute to upstream open-source projects. You\u2019ll work across software teams, using code and design reviews to strengthen quality, security and maintainability.\n\nYou\u2019ll use workload results to challenge assumptions and guide technical decisions about how Graphcore tests its ML stack. You\u2019ll own improvements, act quickly on testing gaps and mentor junior engineers to raise the team\u2019s technical standards.\n\nWhat we\u2019re looking for\n\nStrong Python skills, demonstrated through designing, developing and maintaining production-quality software.\n\nSoftware design and architecture skills for large, complex codebases, with a focus on testability and long-term maintainability.\n\nExperience building CI/CD pipelines and automated testing systems in Linux environments.\n\nFamiliarity with C or C++, including the ability to read, debug and reason about low-level code.\n\nThe ability to mentor junior engineers and influence engineering practices through constructive feedback.\n\nA self-directed approach to solving complex problems, identifying gaps and driving improvements.\n\nWhile we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.\n\nBenefits\n\n\u00b7 Flexible working: Balance your work and personal",
     "requirements": [
       "Python",
@@ -43797,51 +43797,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
   },
   {
-    "id": "graphcore-8632582002",
-    "company": "Graphcore",
-    "title": "AI Research Engineer",
-    "department": "Research",
-    "team": "Research",
-    "deptTrack": "Research",
-    "category": "Research",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
-    "locations": [
-      "Bristol, UK",
-      "Bristol",
-      "Cambridge",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/graphcore",
-    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002",
-    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002",
-    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002#app",
-    "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.We\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence.\n\nJob Summary\n\nAs a research engineer at Graphcore, you will contribute to the advancement of AI research, investigating new ideas that push the\u00a0limits on important AI/ML problems. Specialised hardware has been the key driver of the progress of AI over the last decade, and we\u00a0believe that hardware-aware AI algorithms and AI-aware hardware developments will continue to be critical to advancing this exciting\u00a0field. We are therefore looking for individuals who combine strong machine learning experience with practical engineering skills to\u00a0deliver impactful AI research.\u00a0We are seeking AI researchers with strong software engineering experience, particularly in lower-level programming and performance optimisation for hardware efficiency. Our research spans a broad range of topics, including efficient training and inference,\u00a0world models, life sciences, reinforcement learning, and beyond. You will work closely with researchers to generate ideas and translate\u00a0them into scalable implementations, contributing to publications and projects that help to steer the future of AI hardware.\n\nThe Team\n\nGraphcore Research participates in both fundamental and applied research, to characterise the computational requirements of machine intelligence and to demonstrate how hardware can drive the next generation of innovative AI models. We publish at leading AI/ML conferences (NeurIPS, ICML, ICLR) as well as specialist workshops, and collaborate with other research teams and organisations across the world.\n\nWe pride ourselves on being a supportive and collaborative team, where we organise around our individual research interests to solve problems together in domains such as efficie",
-    "requirements": [
-      "Python",
-      "PyTorch",
-      "JAX",
-      "CUDA",
-      "Triton",
-      "C++",
-      "C",
-      "Deep Learning"
-    ],
-    "preferred": [
-      "Machine Learning"
-    ],
-    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
-  },
-  {
     "id": "graphcore-8632583002",
     "company": "Graphcore",
     "title": "AI Research Engineer",
@@ -43869,6 +43824,51 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632583002",
     "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632583002",
     "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632583002#app",
+    "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.We\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence.\n\nJob Summary\n\nAs a research engineer at Graphcore, you will contribute to the advancement of AI research, investigating new ideas that push the\u00a0limits on important AI/ML problems. Specialised hardware has been the key driver of the progress of AI over the last decade, and we\u00a0believe that hardware-aware AI algorithms and AI-aware hardware developments will continue to be critical to advancing this exciting\u00a0field. We are therefore looking for individuals who combine strong machine learning experience with practical engineering skills to\u00a0deliver impactful AI research.\u00a0We are seeking AI researchers with strong software engineering experience, particularly in lower-level programming and performance optimisation for hardware efficiency. Our research spans a broad range of topics, including efficient training and inference,\u00a0world models, life sciences, reinforcement learning, and beyond. You will work closely with researchers to generate ideas and translate\u00a0them into scalable implementations, contributing to publications and projects that help to steer the future of AI hardware.\n\nThe Team\n\nGraphcore Research participates in both fundamental and applied research, to characterise the computational requirements of machine intelligence and to demonstrate how hardware can drive the next generation of innovative AI models. We publish at leading AI/ML conferences (NeurIPS, ICML, ICLR) as well as specialist workshops, and collaborate with other research teams and organisations across the world.\n\nWe pride ourselves on being a supportive and collaborative team, where we organise around our individual research interests to solve problems together in domains such as efficie",
+    "requirements": [
+      "Python",
+      "PyTorch",
+      "JAX",
+      "CUDA",
+      "Triton",
+      "C++",
+      "C",
+      "Deep Learning"
+    ],
+    "preferred": [
+      "Machine Learning"
+    ],
+    "companyColor": "linear-gradient(135deg, #ef4444, #b91c1c)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=graphcore.ai&sz=128"
+  },
+  {
+    "id": "graphcore-8632582002",
+    "company": "Graphcore",
+    "title": "AI Research Engineer",
+    "department": "Research",
+    "team": "Research",
+    "deptTrack": "Research",
+    "category": "Research",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Bristol, UK \u2022 Bristol \u2022 Cambridge \u2022 London",
+    "locations": [
+      "Bristol, UK",
+      "Bristol",
+      "Cambridge",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/graphcore",
+    "jobUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002",
+    "applyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002",
+    "directApplyUrl": "https://job-boards.greenhouse.io/graphcore/jobs/8632582002#app",
     "description": "About Graphcore\n\nAt Graphcore, we\u2019re building the future of AI compute.We\u2019re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale.As part of the SoftBank Group, backed by significant long-term investment, we are delivering key technology into the fast-growing SoftBank AI ecosystem.To meet the vast and exciting AI opportunity, Graphcore is expanding its teams around the world.We are bringing together the brightest minds to solve the toughest problems, in a place where everyone has the opportunity to make an impact on the company, our products and the future of artificial intelligence.\n\nJob Summary\n\nAs a research engineer at Graphcore, you will contribute to the advancement of AI research, investigating new ideas that push the\u00a0limits on important AI/ML problems. Specialised hardware has been the key driver of the progress of AI over the last decade, and we\u00a0believe that hardware-aware AI algorithms and AI-aware hardware developments will continue to be critical to advancing this exciting\u00a0field. We are therefore looking for individuals who combine strong machine learning experience with practical engineering skills to\u00a0deliver impactful AI research.\u00a0We are seeking AI researchers with strong software engineering experience, particularly in lower-level programming and performance optimisation for hardware efficiency. Our research spans a broad range of topics, including efficient training and inference,\u00a0world models, life sciences, reinforcement learning, and beyond. You will work closely with researchers to generate ideas and translate\u00a0them into scalable implementations, contributing to publications and projects that help to steer the future of AI hardware.\n\nThe Team\n\nGraphcore Research participates in both fundamental and applied research, to characterise the computational requirements of machine intelligence and to demonstrate how hardware can drive the next generation of innovative AI models. We publish at leading AI/ML conferences (NeurIPS, ICML, ICLR) as well as specialist workshops, and collaborate with other research teams and organisations across the world.\n\nWe pride ourselves on being a supportive and collaborative team, where we organise around our individual research interests to solve problems together in domains such as efficie",
     "requirements": [
       "Python",
@@ -47267,44 +47267,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
   },
   {
-    "id": "helsing-4972086101",
-    "company": "Helsing",
-    "title": "Simulation Engineer",
-    "department": "Hardware",
-    "team": "Hardware",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Munich",
-    "locations": [
-      "Munich"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/helsing",
-    "jobUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
-    "applyUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
-    "directApplyUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101#app",
-    "description": "Who we are\n\nHelsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.\n\nAs democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.\n\nWe are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. \u00a0We are looking for mission-driven people to join our European teams \u2013 and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.\n\nThe role\n\nWe\u00a0can't\u00a0flight-test our way to every answer,\u00a0the\u00a0range\u00a0time, the cost, and the sheer number of edge cases we need to cover make that impossible. Simulation is how we de-risk fast, explore the trade space before we cut metal, and understand what happens in scenarios\u00a0we'd\u00a0never dare fly for real. But we\u00a0don't\u00a0trust a model\u00a0that's\u00a0never been checked against\u00a0reality,\u00a0the sim exists to earn its way onto the range, not replace it.\n\nAs a Simulation Engineer on the Physical Products team, you'll build and maintain the modelling and simulation environments that let us understand how our platforms will actually behave,\u00a0aerodynamically, structurally, and as part of a full engagement,\u00a0before they're built, and\u00a0help interpret what happens after they fly.\u00a0You'll\u00a0work closely with GNC, mechanical, and systems engineers, and\u00a0you'll\u00a0be expected to hold your models to the same standard we hold our\u00a0hardware:\u00a0are they good enough to trust a decision on, and how do you\u00a0know.\n\nThe day-to-day\n\nBuild and\u00a0maintain\u00a0high-fidelity simulation environments,\u00a06-DOF vehicle dynamics, aerodynamics, structural, and/or engagement-level models,\u00a0depending on where your depth sits\n\nDevelop Monte Carlo and sensitivity analysis capability to explore performance across the real range of conditions a platform will see, not just the nominal case\n\nWork with GNC, mechanical, and systems engineers to define what needs modelling, at what fidelity, and why,\u00a0simulation effort should always trace back to a real design or operational question\n\nValidate models against real test and flig",
-    "requirements": [
-      "Python",
-      "C++",
-      "C",
-      "Distributed Systems"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #475569, #1e293b)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
-  },
-  {
     "id": "helsing-4981556101",
     "company": "Helsing",
     "title": "Simulation Engineer",
@@ -47338,6 +47300,44 @@ const seedJobs = [
       "CUDA",
       "C++",
       "Rust",
+      "C",
+      "Distributed Systems"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #475569, #1e293b)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
+  },
+  {
+    "id": "helsing-4972086101",
+    "company": "Helsing",
+    "title": "Simulation Engineer",
+    "department": "Hardware",
+    "team": "Hardware",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Munich",
+    "locations": [
+      "Munich"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/helsing",
+    "jobUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
+    "applyUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101",
+    "directApplyUrl": "https://helsing.ai/jobs/4972086101?gh_jid=4972086101#app",
+    "description": "Who we are\n\nHelsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.\n\nAs democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.\n\nWe are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. \u00a0We are looking for mission-driven people to join our European teams \u2013 and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.\n\nThe role\n\nWe\u00a0can't\u00a0flight-test our way to every answer,\u00a0the\u00a0range\u00a0time, the cost, and the sheer number of edge cases we need to cover make that impossible. Simulation is how we de-risk fast, explore the trade space before we cut metal, and understand what happens in scenarios\u00a0we'd\u00a0never dare fly for real. But we\u00a0don't\u00a0trust a model\u00a0that's\u00a0never been checked against\u00a0reality,\u00a0the sim exists to earn its way onto the range, not replace it.\n\nAs a Simulation Engineer on the Physical Products team, you'll build and maintain the modelling and simulation environments that let us understand how our platforms will actually behave,\u00a0aerodynamically, structurally, and as part of a full engagement,\u00a0before they're built, and\u00a0help interpret what happens after they fly.\u00a0You'll\u00a0work closely with GNC, mechanical, and systems engineers, and\u00a0you'll\u00a0be expected to hold your models to the same standard we hold our\u00a0hardware:\u00a0are they good enough to trust a decision on, and how do you\u00a0know.\n\nThe day-to-day\n\nBuild and\u00a0maintain\u00a0high-fidelity simulation environments,\u00a06-DOF vehicle dynamics, aerodynamics, structural, and/or engagement-level models,\u00a0depending on where your depth sits\n\nDevelop Monte Carlo and sensitivity analysis capability to explore performance across the real range of conditions a platform will see, not just the nominal case\n\nWork with GNC, mechanical, and systems engineers to define what needs modelling, at what fidelity, and why,\u00a0simulation effort should always trace back to a real design or operational question\n\nValidate models against real test and flig",
+    "requirements": [
+      "Python",
+      "C++",
       "C",
       "Distributed Systems"
     ],
@@ -48155,42 +48155,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
   },
   {
-    "id": "helsing-5024726101",
-    "company": "Helsing",
-    "title": "Systems Engineer - Interceptors",
-    "department": "Systems Architecture",
-    "team": "Systems Architecture",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "London \u2022 Germany",
-    "locations": [
-      "London",
-      "Germany"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/helsing",
-    "jobUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101",
-    "applyUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101",
-    "directApplyUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101#app",
-    "description": "Who we are\n\nHelsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.\n\nAs democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.\n\nWe are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. \u00a0We are looking for mission-driven people to join our European teams \u2013 and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.\n\nThe role\n\nAs a Systems Engineer, Interceptors, you will shape the system architecture and requirements for AD-1 Inferno, Helsing\u2019s jet-powered interceptor within the Contra air defence system. Designed to counter fast drone and cruise missile threats at scale, AD-1 operates at high subsonic speeds and can loiter, re-engage and operate in swarms. You will translate stakeholder needs and the threat environment into a coherent system concept, then develop the requirements, architecture and evidence needed to support testing, certification and production. You will also make sure that safety, security and through-life considerations are built into the system from the outset.\n\nThe day-to-day\n\nElicit needs from internal and external stakeholders, assess the threat environment and maintain a coherent concept of operations for the weapon system\n\nDevelop and maintain the configured JAMA requirements baseline across the weapon system, subsystems and equipment, ensuring requirements are unambiguous, verifiable, linked and justified\n\nConduct trade studies and analysis to decompose requirements and allocate performance parameters, while developing logical and functional architectures using model-based systems engineering (MBSE)\n\nOwn interface control documents and define the verification and validation strategy, including design verification plans that set out how compliance will be demonstrated\n\nCoordinate certification and safety activities, including compliance matrices, proving evidence, final compliance documentation and the weapon system safety case, wh",
-    "requirements": [
-      "Distributed Systems"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #475569, #1e293b)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
-  },
-  {
     "id": "helsing-5024730101",
     "company": "Helsing",
     "title": "Systems Engineer - Interceptors",
@@ -48217,6 +48181,42 @@ const seedJobs = [
     "applyUrl": "https://helsing.ai/jobs/5024730101?gh_jid=5024730101",
     "directApplyUrl": "https://helsing.ai/jobs/5024730101?gh_jid=5024730101#app",
     "description": "Who we are\n\nHelsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.\n\nAs democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.\n\nWe are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. \u00a0We are looking for mission-driven people to join our European teams \u2013 and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.\n\nThe role\n\nAs a Systems Engineer, Interceptors, you will shape the system architecture and requirements for AD-2 Ambush, Helsing\u2019s solid-rocket-powered interceptor within the Contra air defence system. Designed to engage high-speed one-way attack drones and subsonic cruise missiles beyond AD-1\u2019s reach, AD-2 can reach Mach 2.5 and engage targets at a range of 20 km. You will translate stakeholder needs and the threat environment into a coherent system concept, then develop the requirements, architecture and evidence needed to support testing, certification and production. You will also make sure that safety, security and through-life considerations are built into the system from the outset.\n\nThe day-to-day\n\nDefine AD-2\u2019s system architecture and maintain traceability from customer requirements through to hardware and software design\n\nCoordinate system integration and verification, validation and qualification so that AD-2 meets its performance, safety and delivery requirements\n\nWork with software, hardware and programme teams to integrate and validate the system\u2019s capabilities, including its radar seeker and container launch configuration\n\nApply reliability, availability, maintainability and safety practices, and establish quality processes that support compliance with relevant defence standards and regulations\n\nIdentify technical risks, assess their impact on delivery and agree mitigations with customers and industry partners as AD-2 progresses from testing towards production\n\nYou should apply if you\n\nHave delivered systems engineering for complex",
+    "requirements": [
+      "Distributed Systems"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #475569, #1e293b)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=helsing.ai&sz=128"
+  },
+  {
+    "id": "helsing-5024726101",
+    "company": "Helsing",
+    "title": "Systems Engineer - Interceptors",
+    "department": "Systems Architecture",
+    "team": "Systems Architecture",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "London \u2022 Germany",
+    "locations": [
+      "London",
+      "Germany"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/helsing",
+    "jobUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101",
+    "applyUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101",
+    "directApplyUrl": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101#app",
+    "description": "Who we are\n\nHelsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.\n\nAs democracies, we believe we have a special responsibility to be thoughtful about the development and deployment of powerful technologies like AI. We take this responsibility seriously.\n\nWe are an ambitious and committed team of engineers, AI specialists and customer-facing programme managers. \u00a0We are looking for mission-driven people to join our European teams \u2013 and apply their skills to solve the most complex and impactful problems. We embrace an open and transparent culture that welcomes healthy debates on the use of technology in defence, its benefits, and its ethical implications.\n\nThe role\n\nAs a Systems Engineer, Interceptors, you will shape the system architecture and requirements for AD-1 Inferno, Helsing\u2019s jet-powered interceptor within the Contra air defence system. Designed to counter fast drone and cruise missile threats at scale, AD-1 operates at high subsonic speeds and can loiter, re-engage and operate in swarms. You will translate stakeholder needs and the threat environment into a coherent system concept, then develop the requirements, architecture and evidence needed to support testing, certification and production. You will also make sure that safety, security and through-life considerations are built into the system from the outset.\n\nThe day-to-day\n\nElicit needs from internal and external stakeholders, assess the threat environment and maintain a coherent concept of operations for the weapon system\n\nDevelop and maintain the configured JAMA requirements baseline across the weapon system, subsystems and equipment, ensuring requirements are unambiguous, verifiable, linked and justified\n\nConduct trade studies and analysis to decompose requirements and allocate performance parameters, while developing logical and functional architectures using model-based systems engineering (MBSE)\n\nOwn interface control documents and define the verification and validation strategy, including design verification plans that set out how compliance will be demonstrated\n\nCoordinate certification and safety activities, including compliance matrices, proving evidence, final compliance documentation and the weapon system safety case, wh",
     "requirements": [
       "Distributed Systems"
     ],
@@ -48739,7 +48739,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
   },
   {
-    "id": "intercom-7372003",
+    "id": "intercom-6386426",
     "company": "Intercom",
     "title": "Principal Engineer",
     "department": "Engineering",
@@ -48749,9 +48749,10 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Berlin, Germany",
+    "location": "Dublin, Ireland \u2022 London, England",
     "locations": [
-      "Berlin, Germany"
+      "Dublin, Ireland",
+      "London, England"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -48760,10 +48761,10 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/intercom",
-    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003",
-    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003#app",
-    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nSpeed is something we fight for every day at Fin, and we believe Berlin is built for people who share that instinct. We are drawn to Berlin by its rare blend of deep technical talent and rich creative culture \u2013 all within a vibrant, globally connected city that\u2019s close to our R&D hubs in Dublin and London. It\u2019s a place where the best of the best technical talent thrive, and where people from around the world are eager to relocate and build ambitious products.\n\nOur ambition is to hire 100 people in Berlin over the year ahead across engineering, AI, data science, product, and design. We believe this is the most exciting time to join, be the founding R&D talent in the region and make a lasting impact as we build the world's number one customer agent!\n\nWhat's the opportunity?\n\nPrincipal Engineers at Fin have the opportunity to lead the definition and execution of key strategic initiatives. You will work autonomously and be accountable for strategic execution in part of the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Group Engineeri",
+    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
+    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
+    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426#app",
+    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nPrincipal Engineers at Fin have the opportunity to lead the definition and execution of key strategic initiatives. You will work autonomously and be accountable for strategic execution in part of the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Group Engineering Managers on technical strategy and leadership.\n\nLearn more about our engineering culture at intercom.engineering\n\nWhat will I be doing?\n\nAs an experienced engineer you will:\n\nHave a mastery of domain knowledge and work as a leader within the R&D org to drive key strategic projects.\n\nProvide assessments of project progress, risks and challenges to engineering leadership to help guide resource allocation and prioritisation.\n\nContribute to our technical architecture as we grow. We scale to service requests from all our customers\u2019 customers. We\u2019re growing and so are they.\n\nCare about agility as much you care for scalability and availability. Continuous deployment keeps us focused on incremental releases. Even our biggest technical achievements roll o",
     "requirements": [
       "Python",
       "Distributed Systems"
@@ -48812,7 +48813,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
   },
   {
-    "id": "intercom-6386426",
+    "id": "intercom-7372003",
     "company": "Intercom",
     "title": "Principal Engineer",
     "department": "Engineering",
@@ -48822,10 +48823,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Dublin, Ireland \u2022 London, England",
+    "location": "Berlin, Germany",
     "locations": [
-      "Dublin, Ireland",
-      "London, England"
+      "Berlin, Germany"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -48834,10 +48834,10 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/intercom",
-    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
-    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
-    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386426#app",
-    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nPrincipal Engineers at Fin have the opportunity to lead the definition and execution of key strategic initiatives. You will work autonomously and be accountable for strategic execution in part of the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Group Engineering Managers on technical strategy and leadership.\n\nLearn more about our engineering culture at intercom.engineering\n\nWhat will I be doing?\n\nAs an experienced engineer you will:\n\nHave a mastery of domain knowledge and work as a leader within the R&D org to drive key strategic projects.\n\nProvide assessments of project progress, risks and challenges to engineering leadership to help guide resource allocation and prioritisation.\n\nContribute to our technical architecture as we grow. We scale to service requests from all our customers\u2019 customers. We\u2019re growing and so are they.\n\nCare about agility as much you care for scalability and availability. Continuous deployment keeps us focused on incremental releases. Even our biggest technical achievements roll o",
+    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003",
+    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7372003#app",
+    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nSpeed is something we fight for every day at Fin, and we believe Berlin is built for people who share that instinct. We are drawn to Berlin by its rare blend of deep technical talent and rich creative culture \u2013 all within a vibrant, globally connected city that\u2019s close to our R&D hubs in Dublin and London. It\u2019s a place where the best of the best technical talent thrive, and where people from around the world are eager to relocate and build ambitious products.\n\nOur ambition is to hire 100 people in Berlin over the year ahead across engineering, AI, data science, product, and design. We believe this is the most exciting time to join, be the founding R&D talent in the region and make a lasting impact as we build the world's number one customer agent!\n\nWhat's the opportunity?\n\nPrincipal Engineers at Fin have the opportunity to lead the definition and execution of key strategic initiatives. You will work autonomously and be accountable for strategic execution in part of the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Group Engineeri",
     "requirements": [
       "Python",
       "Distributed Systems"
@@ -49382,43 +49382,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
   },
   {
-    "id": "intercom-6386429",
-    "company": "Intercom",
-    "title": "Staff Product Engineer",
-    "department": "Engineering",
-    "team": "Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Dublin, Ireland \u2022 London, England",
-    "locations": [
-      "Dublin, Ireland",
-      "London, England"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/intercom",
-    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429",
-    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429",
-    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429#app",
-    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nAs a Staff Engineer, you will be a leader within the team and a strong contributor to the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Engineering Manager to develop the team and to devise technical strategy.\n\nLearn more about our engineering culture at intercom.engineering\n\nWhat will I be doing?\n\nAs an experienced engineer you will:\n\nContribute to our technical architecture as we grow. We scale to service requests from all our customers\u2019 customers. We\u2019re growing and so are they.\n\nCare about agility as much you care for scalability and availability. Continuous deployment keeps us focused on incremental releases. Even our biggest technical achievements roll out piece by piece, feature flagged out of sight.\n\nContribute to all phases of software development including ideation, prototyping, design and implementation. This role has a mix of both hands-on development as well as lead/architecture work.\n\nBuild using the best tools in the industry. We invest heavily in AI-powered developer tools that remove frict",
-    "requirements": [
-      "Python",
-      "Distributed Systems"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #2563eb, #1d4ed8)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
-  },
-  {
     "id": "intercom-6386430",
     "company": "Intercom",
     "title": "Staff Product Engineer",
@@ -49456,20 +49419,20 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
   },
   {
-    "id": "intercom-7393955",
+    "id": "intercom-6386429",
     "company": "Intercom",
-    "title": "Staff Product Engineer, AI",
-    "department": "AI Group",
-    "team": "AI Group",
+    "title": "Staff Product Engineer",
+    "department": "Engineering",
+    "team": "Engineering",
     "deptTrack": "Engineering",
     "category": "SWE",
-    "domain": "Backend & Platform",
+    "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "London, England \u2022 Dublin, Ireland",
+    "location": "Dublin, Ireland \u2022 London, England",
     "locations": [
-      "London, England",
-      "Dublin, Ireland"
+      "Dublin, Ireland",
+      "London, England"
     ],
     "salary": "Salary Not Disclosed",
     "salaryMin": null,
@@ -49478,14 +49441,13 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/intercom",
-    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955",
-    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955",
-    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955#app",
-    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nWe\u2019re looking for Staff Product Engineers to join the AI Group to build Fin's AI-powered products. Product Engineers working in ML work closely with both our ML Scientists and product teams. They must deeply understand our product, our customers, our ML tech stack and our broader product stack.\n\nOur group is responsible for defining new ML features, researching appropriate algorithms and technologies, and rapidly getting first prototypes in our customers\u2019 hands.\n\nWe are an extremely product focussed team. We work in partnership with Product and Design functions of teams we support. Our team's dedicated Engineers enable us to move to production fast, often shipping to beta in weeks after a successful offline test.\n\nWe are very passionate about applying machine learning technology, and have productized everything from classic supervised models, to cutting-edge unsupervised clustering algorithms, to novel applications of transformer neural networks. We test and measure the real customer impact of each model we deploy.\n\nIf you are an experienced product engineer who takes an analytical approach to development and has some hands-on experience with ML systems, we'd love to hear from you!\n\nWhat",
+    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429",
+    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429",
+    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/6386429#app",
+    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nAs a Staff Engineer, you will be a leader within the team and a strong contributor to the engineering organization. You will build both back-end and front-end systems, and work closely with designers, product managers, researchers, and data analysts. You will coach and mentor other engineers and partner closely with the Engineering Manager to develop the team and to devise technical strategy.\n\nLearn more about our engineering culture at intercom.engineering\n\nWhat will I be doing?\n\nAs an experienced engineer you will:\n\nContribute to our technical architecture as we grow. We scale to service requests from all our customers\u2019 customers. We\u2019re growing and so are they.\n\nCare about agility as much you care for scalability and availability. Continuous deployment keeps us focused on incremental releases. Even our biggest technical achievements roll out piece by piece, feature flagged out of sight.\n\nContribute to all phases of software development including ideation, prototyping, design and implementation. This role has a mix of both hands-on development as well as lead/architecture work.\n\nBuild using the best tools in the industry. We invest heavily in AI-powered developer tools that remove frict",
     "requirements": [
       "Python",
-      "JavaScript",
-      "Machine Learning"
+      "Distributed Systems"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -49556,6 +49518,44 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393950",
     "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393950",
     "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393950#app",
+    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nWe\u2019re looking for Staff Product Engineers to join the AI Group to build Fin's AI-powered products. Product Engineers working in ML work closely with both our ML Scientists and product teams. They must deeply understand our product, our customers, our ML tech stack and our broader product stack.\n\nOur group is responsible for defining new ML features, researching appropriate algorithms and technologies, and rapidly getting first prototypes in our customers\u2019 hands.\n\nWe are an extremely product focussed team. We work in partnership with Product and Design functions of teams we support. Our team's dedicated Engineers enable us to move to production fast, often shipping to beta in weeks after a successful offline test.\n\nWe are very passionate about applying machine learning technology, and have productized everything from classic supervised models, to cutting-edge unsupervised clustering algorithms, to novel applications of transformer neural networks. We test and measure the real customer impact of each model we deploy.\n\nIf you are an experienced product engineer who takes an analytical approach to development and has some hands-on experience with ML systems, we'd love to hear from you!\n\nWhat",
+    "requirements": [
+      "Python",
+      "JavaScript",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #2563eb, #1d4ed8)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=intercom.com&sz=128"
+  },
+  {
+    "id": "intercom-7393955",
+    "company": "Intercom",
+    "title": "Staff Product Engineer, AI",
+    "department": "AI Group",
+    "team": "AI Group",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "Backend & Platform",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "London, England \u2022 Dublin, Ireland",
+    "locations": [
+      "London, England",
+      "Dublin, Ireland"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/intercom",
+    "jobUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955",
+    "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955",
+    "directApplyUrl": "https://job-boards.greenhouse.io/intercom/jobs/7393955#app",
     "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\n\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\n\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI.\n\nReady to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce.\n\nWhat's the opportunity?\n\nWe\u2019re looking for Staff Product Engineers to join the AI Group to build Fin's AI-powered products. Product Engineers working in ML work closely with both our ML Scientists and product teams. They must deeply understand our product, our customers, our ML tech stack and our broader product stack.\n\nOur group is responsible for defining new ML features, researching appropriate algorithms and technologies, and rapidly getting first prototypes in our customers\u2019 hands.\n\nWe are an extremely product focussed team. We work in partnership with Product and Design functions of teams we support. Our team's dedicated Engineers enable us to move to production fast, often shipping to beta in weeks after a successful offline test.\n\nWe are very passionate about applying machine learning technology, and have productized everything from classic supervised models, to cutting-edge unsupervised clustering algorithms, to novel applications of transformer neural networks. We test and measure the real customer impact of each model we deploy.\n\nIf you are an experienced product engineer who takes an analytical approach to development and has some hands-on experience with ML systems, we'd love to hear from you!\n\nWhat",
     "requirements": [
       "Python",
@@ -52670,6 +52670,48 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128"
   },
   {
+    "id": "monzo-6656228",
+    "company": "Monzo",
+    "title": "Staff Backend Engineer",
+    "department": "Engineering",
+    "team": "Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Barcelona",
+    "locations": [
+      "Barcelona"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/monzo",
+    "jobUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
+    "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
+    "directApplyUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228#app",
+    "description": "\ud83d\ude80 We\u2019re on a mission to make money work for everyone.\n\nWe\u2019re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as\u00a0 personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and\u00a0 combine their pensions with us.\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe\u2019re not only about selling products - we want to solve problems and change lives through Monzo.\n\n\ud83d\udccdBarcelona, Spain | \ud83d\udcb0 Base salary for this role is depending on experience + benefits | Hybrid model: 3 days a week in the office\n\nAbout our Engineering Teams:\n\nWe have over 650 engineers across Monzo who design and build our in-house banking platform. We have big ambitions for the future, and technology plays a big role in creating a bank our customers want, so engineers at Monzo collaborate across disciplines to solve interesting challenges throughout the company.\n\nThese range from the products our customers use everyday to underlying infrastructure, security, payments and finance, customer operations, financial crime, and data, to name just a few areas. As a bank, there is scope for impact across a huge number of opportunities.\n\nWe contribute to open source software as much as possible. Our blog is a good place to learn even more about what we do!\n\nWhat you\u2019ll be working on:\n\nWe rely heavily on the following tools and technologies:\n\nGo to write our application code (there\u2019s an excellent interactive Go tutorial here )\n\nCassandra for most persistent data storage\n\nKafka for our asynchronous message queue\n\nEnvoy Proxy for RPC\n\nKubernetes and Docker to schedule and run our services\n\nAWS for most of our infrastructure\n\nReact for internal web dashboards\n\nWe also have two physical datacenter sites with actual cables to connect to various third parties\n\nYour day-to-day\n\nThis role is all about collaborating across disciplines to test hypotheses and make a difference to customers. As a product backend engineer you\u2019ll work in a squad alongside product ma",
+    "requirements": [
+      "Go",
+      "C",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Distributed Systems",
+      "System Design",
+      "Kafka"
+    ],
+    "preferred": [
+      "React"
+    ],
+    "companyColor": "linear-gradient(135deg, #ff4f40, #c81e1e)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128"
+  },
+  {
     "id": "monzo-8392560",
     "company": "Monzo",
     "title": "Staff Backend Engineer",
@@ -52709,48 +52751,6 @@ const seedJobs = [
     "preferred": [
       "React",
       "Machine Learning"
-    ],
-    "companyColor": "linear-gradient(135deg, #ff4f40, #c81e1e)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128"
-  },
-  {
-    "id": "monzo-6656228",
-    "company": "Monzo",
-    "title": "Staff Backend Engineer",
-    "department": "Engineering",
-    "team": "Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Barcelona",
-    "locations": [
-      "Barcelona"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/monzo",
-    "jobUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
-    "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
-    "directApplyUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228#app",
-    "description": "\ud83d\ude80 We\u2019re on a mission to make money work for everyone.\n\nWe\u2019re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as\u00a0 personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and\u00a0 combine their pensions with us.\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe\u2019re not only about selling products - we want to solve problems and change lives through Monzo.\n\n\ud83d\udccdBarcelona, Spain | \ud83d\udcb0 Base salary for this role is depending on experience + benefits | Hybrid model: 3 days a week in the office\n\nAbout our Engineering Teams:\n\nWe have over 650 engineers across Monzo who design and build our in-house banking platform. We have big ambitions for the future, and technology plays a big role in creating a bank our customers want, so engineers at Monzo collaborate across disciplines to solve interesting challenges throughout the company.\n\nThese range from the products our customers use everyday to underlying infrastructure, security, payments and finance, customer operations, financial crime, and data, to name just a few areas. As a bank, there is scope for impact across a huge number of opportunities.\n\nWe contribute to open source software as much as possible. Our blog is a good place to learn even more about what we do!\n\nWhat you\u2019ll be working on:\n\nWe rely heavily on the following tools and technologies:\n\nGo to write our application code (there\u2019s an excellent interactive Go tutorial here )\n\nCassandra for most persistent data storage\n\nKafka for our asynchronous message queue\n\nEnvoy Proxy for RPC\n\nKubernetes and Docker to schedule and run our services\n\nAWS for most of our infrastructure\n\nReact for internal web dashboards\n\nWe also have two physical datacenter sites with actual cables to connect to various third parties\n\nYour day-to-day\n\nThis role is all about collaborating across disciplines to test hypotheses and make a difference to customers. As a product backend engineer you\u2019ll work in a squad alongside product ma",
-    "requirements": [
-      "Go",
-      "C",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-      "Distributed Systems",
-      "System Design",
-      "Kafka"
-    ],
-    "preferred": [
-      "React"
     ],
     "companyColor": "linear-gradient(135deg, #ff4f40, #c81e1e)",
     "logoUrl": "https://www.google.com/s2/favicons?domain=monzo.com&sz=128"
@@ -65781,6 +65781,43 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=physicalintelligence.company&sz=128"
   },
   {
+    "id": "physicsx-4948904101",
+    "company": "PhysicsX",
+    "title": "CFD Engineer",
+    "department": "Field Engineering",
+    "team": "Field Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Singapore",
+    "locations": [
+      "Singapore"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/physicsx",
+    "jobUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101",
+    "applyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101",
+    "directApplyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101#app",
+    "description": "About us\n\nRe-architecting Engineering for the Age of Intelligence\n\nPhysicsX is the physics AI company for industrials. The company\u2019s mission is to accelerate hardware innovation by overhauling what industrial engineering and manufacturing look like today. PhysicsX is building a new simulation software stack to deliver deep physics AI enablement across the entire engineering lifecycle. The company partners with leading organisations in aerospace & defence, automotive, semiconductors, materials, and energy & renewables, supporting them on some of their most critical and complex challenges. PhysicsX is headquartered in the United Kingdom, with offices in London, New York, and Singapore and an expanding presence in the Bay Area.\n\nWho We\u2019re Looking For\n\nAs a CFD Engineer (Field Engineering), you are a problem solver and a builder, who is passionate about creating practical solutions that enable customers to make better engineering decisions. You are someone who can grasp and apply advanced engineering concepts across multiple industries, and you excel at working directly with customers (often directly on-site) to build CAE models that are integrated into AI-tools that are both useful and used.\n\nWe're building our Singapore presence from the ground up. This is a rare opportunity to join at the founding stage of a regional team, with the autonomy to help define what this team becomes.\n\nYou bring a growing foundation in fluid mechanics, heat transfer, and multiphase modelling, with the ability to apply core engineering principles to real-world problems under guidance from more senior colleagues. You have working knowledge of at least one of Star-CCM+, OpenFOAM, or Fluent, and are comfortable using built-in automation features to support scalable workflows. Exposure to parametric CAD modelling (NX or CATIA) and coding in Python/Java - or a demonstrated ability to pick up new tools and languages quickly - is an advantage.\n\nWith experience in a commercial, non-research environment, you're building your independence. You're comfortable setting up CFD simulations for moderately complex cases with some support, developing your ability to interpret results, and building the engineering judgement that comes from hands-on experience.\n\nThis Role\n\nIn this role, you'll work alongside our Data Scientists, Machine Learning Engineers, and (with support) our customers to help defin",
+    "requirements": [
+      "Python",
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #64748b, #334155)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=physicsx.ai&sz=128"
+  },
+  {
     "id": "physicsx-4971199101",
     "company": "PhysicsX",
     "title": "CFD Engineer",
@@ -65807,43 +65844,6 @@ const seedJobs = [
     "applyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4971199101",
     "directApplyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4971199101#app",
     "description": "About us\n\nRe-architecting Engineering for the Age of Intelligence\n\nPhysicsX is the physics AI company for industrials. The company\u2019s mission is to accelerate hardware innovation by overhauling what industrial engineering and manufacturing look like today. PhysicsX is building a new simulation software stack to deliver deep physics AI enablement across the entire engineering lifecycle. The company partners with leading organisations in aerospace & defence, automotive, semiconductors, materials, and energy & renewables, supporting them on some of their most critical and complex challenges. PhysicsX is headquartered in the United Kingdom, with offices in London, New York, and Singapore and an expanding presence in the Bay Area.\n\nWho We\u2019re Looking For\n\nAs a CFD Engineer (Field Engineering), you are a problem solver and a builder, who is passionate about creating practical solutions that enable customers to make better engineering decisions. You are someone who can grasp and apply advanced engineering concepts across multiple industries, and you excel at working directly with customers (often directly on-site) to build CAE models that are integrated into AI-tools that are both useful and used.\n\nWe're building our NYC presence from the ground up. This is a rare opportunity to join at the founding stage of a regional team, with the autonomy to help define what this team becomes.\n\nYou bring a growing foundation in fluid mechanics, heat transfer, and multiphase modelling, with the ability to apply core engineering principles to real-world problems under guidance from more senior colleagues. You have working knowledge of at least one of Star-CCM+, OpenFOAM, or Fluent, and are comfortable using built-in automation features to support scalable workflows. Exposure to parametric CAD modelling (NX or CATIA) and coding in Python/Java - or a demonstrated ability to pick up new tools and languages quickly - is an advantage.\n\nThis Role\n\nIn this role, you'll work alongside our Data Scientists, Machine Learning Engineers, and (with support) our customers to help define and solve engineering challenges.\n\nYou'll contribute to delivering high-fidelity simulations by:\n\nBuilding models from geometry clean-up and meshing through to simulating and post-processing, for simple to moderately complex cases, with guidance from senior engineers on the more difficult aspects.\n\nAdapting and us",
-    "requirements": [
-      "Python",
-      "Deep Learning",
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #64748b, #334155)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=physicsx.ai&sz=128"
-  },
-  {
-    "id": "physicsx-4948904101",
-    "company": "PhysicsX",
-    "title": "CFD Engineer",
-    "department": "Field Engineering",
-    "team": "Field Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Singapore",
-    "locations": [
-      "Singapore"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/physicsx",
-    "jobUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101",
-    "applyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101",
-    "directApplyUrl": "https://job-boards.eu.greenhouse.io/physicsx/jobs/4948904101#app",
-    "description": "About us\n\nRe-architecting Engineering for the Age of Intelligence\n\nPhysicsX is the physics AI company for industrials. The company\u2019s mission is to accelerate hardware innovation by overhauling what industrial engineering and manufacturing look like today. PhysicsX is building a new simulation software stack to deliver deep physics AI enablement across the entire engineering lifecycle. The company partners with leading organisations in aerospace & defence, automotive, semiconductors, materials, and energy & renewables, supporting them on some of their most critical and complex challenges. PhysicsX is headquartered in the United Kingdom, with offices in London, New York, and Singapore and an expanding presence in the Bay Area.\n\nWho We\u2019re Looking For\n\nAs a CFD Engineer (Field Engineering), you are a problem solver and a builder, who is passionate about creating practical solutions that enable customers to make better engineering decisions. You are someone who can grasp and apply advanced engineering concepts across multiple industries, and you excel at working directly with customers (often directly on-site) to build CAE models that are integrated into AI-tools that are both useful and used.\n\nWe're building our Singapore presence from the ground up. This is a rare opportunity to join at the founding stage of a regional team, with the autonomy to help define what this team becomes.\n\nYou bring a growing foundation in fluid mechanics, heat transfer, and multiphase modelling, with the ability to apply core engineering principles to real-world problems under guidance from more senior colleagues. You have working knowledge of at least one of Star-CCM+, OpenFOAM, or Fluent, and are comfortable using built-in automation features to support scalable workflows. Exposure to parametric CAD modelling (NX or CATIA) and coding in Python/Java - or a demonstrated ability to pick up new tools and languages quickly - is an advantage.\n\nWith experience in a commercial, non-research environment, you're building your independence. You're comfortable setting up CFD simulations for moderately complex cases with some support, developing your ability to interpret results, and building the engineering judgement that comes from hands-on experience.\n\nThis Role\n\nIn this role, you'll work alongside our Data Scientists, Machine Learning Engineers, and (with support) our customers to help defin",
     "requirements": [
       "Python",
       "Deep Learning",
@@ -66677,9 +66677,8 @@ const seedJobs = [
     "jobUrl": "https://jobs.ashbyhq.com/plaid/3b205208-b07b-4acd-8abc-09f0fd0f88f1",
     "applyUrl": "https://jobs.ashbyhq.com/plaid/3b205208-b07b-4acd-8abc-09f0fd0f88f1",
     "directApplyUrl": "https://jobs.ashbyhq.com/plaid/3b205208-b07b-4acd-8abc-09f0fd0f88f1/application",
-    "description": "Plaid is uniquely positioned to become the financial data and insights backbone for AI applications and platforms. How consumers manage their money, how developers build applications, and how companies operate are all being reshaped by AI products shipping today.\n\nConsumers should be able to understand and manage their financial lives through conversational AI. They should have peace of mind, with trustworthy consent and authorization, when agents shop on their behalf. Identity verification and fraud prevention should feel seamless and built into AI-powered products. The list goes on.\n\nThe most important AI companies, major fintechs, and agent platforms are actively integrating Plaid into the products they build. The opportunity is real, and it\u2019s happening now.\n\nThe AI Applications Team This is a newly formed team with a builder\u2019s mandate: take applied AI products from idea to production, put them in front of real users, and grow them into meaningful businesses for Plaid.\n\nAs the team\u2019s leader, you\u2019ll set the direction, stay close to the work, and help shape Plaid\u2019s transformation into an AI-first company.\n\nWhat you will build:\n\n- The product full-stack backbone for agentic financial workflows\n\n- The trust layer for agentic commerce, including consent, governance, and security\n\n- How Plaid\u2019s consumer Link experience fits seamlessly into conversational interfaces\n\n- The preferred integration pattern for Plaid with AI providers - from API adaptations to the official Plaid MCP Servers, and beyond\n\nResponsibilities:\n\n- Lead a team of 6 engineers, ranging from junior to staff, developing them through clear goal setting, coaching, and feedback\n\n- Define and drive the long-term strategy and manage execution on the team, in close partnership with technical and product leaders across Plaid\n\n- Stay hands-on: prototype, review architecture and code, and dig into evals and agent behavior\n\n- Be your own technical PM: talk to customers, run fast experiments, and double down on what works\n\n- Turn early bets into products that AI companies and fintechs adopt and scale with\n\nQualifications:\n\nMust-haves:\n\n- 8+ years of industry experience, including time as a Staff-level engineer before moving into management\n\n- 1+ years of engineering management experience\n\n- Strong product-mindedness and a deep understanding of customer and user needs\n\n- Experience shipping full-stack produ",
+    "description": "Plaid is uniquely positioned to become the financial data and insights backbone for AI applications and platforms. How consumers manage their money, how developers build applications, and how companies operate are all being reshaped by AI products shipping today. The opportunity is real, and it\u2019s happening now.\n\nConsumers should be able to understand and manage their financial lives through conversational AI. They should have peace of mind, with trustworthy consent and authorization, when agents shop on their behalf. Identity verification and fraud prevention should feel seamless and built into AI-powered products. The list goes on and the most important AI companies, major fintechs, and agent platforms are actively integrating Plaid into the products they build.\n\nThe AI Applications Team: This is a newly formed team with a builder\u2019s mandate: take applied AI products from idea to production, put them in front of real users, and grow them into meaningful businesses for Plaid.\n\nAs the team\u2019s leader, you\u2019ll set the direction, stay close to the work, and help shape Plaid\u2019s transformation into an AI-first company.\n\nWhat you will build:\n\n- The product full-stack backbone for agentic financial workflows\n\n- The trust layer for agentic commerce, including consent, governance, and security\n\n- How Plaid\u2019s consumer Link experience fits seamlessly into conversational interfaces\n\n- The preferred integration pattern for Plaid with AI providers - from API adaptations to the official Plaid MCP Servers, and beyond\n\nResponsibilities:\n\n- Lead a team of 6 engineers, ranging from junior to staff, developing them through clear goal setting, coaching, and feedback\n\n- Define and drive the long-term strategy and manage execution on the team, in close partnership with technical and product leaders across Plaid\n\n- Stay hands-on: prototype, review architecture and code, and dig into evals and agent behavior\n\n- Be your own technical PM: talk to customers, run fast experiments, and double down on what works\n\n- Turn early bets into products that AI companies and fintechs adopt and scale with\n\nQualifications:\n\nMust-haves:\n\n- 8+ years of industry experience, including time as a Staff-level engineer before moving into management\n\n- 1+ years of engineering management experience\n\n- Strong product-mindedness and a deep understanding of customer and user needs\n\n- Experience shipping full-stack pr",
     "requirements": [
-      "Go",
       "RAG"
     ],
     "preferred": [
@@ -70402,6 +70401,98 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
   },
   {
+    "id": "rubrik-8318044",
+    "company": "Rubrik",
+    "title": "Senior AI Engineer - Enterprise Agentic Systems",
+    "department": "Information Technology & Services",
+    "team": "Information Technology & Services",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Bengaluru, India \u2022 Bangalore, India Office",
+    "locations": [
+      "Bengaluru, India",
+      "Bangalore, India Office"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/rubrik",
+    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044#app",
+    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
+    "requirements": [
+      "Python",
+      "Docker",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "System Design",
+      "Git"
+    ],
+    "preferred": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "JavaScript"
+    ],
+    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
+  },
+  {
+    "id": "rubrik-8358790",
+    "company": "Rubrik",
+    "title": "Senior AI Engineer - Enterprise Agentic Systems",
+    "department": "Information Technology & Services",
+    "team": "Information Technology & Services",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Bangalore, India \u2022 Bangalore, India Office",
+    "locations": [
+      "Bangalore, India",
+      "Bangalore, India Office"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/rubrik",
+    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790#app",
+    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
+    "requirements": [
+      "Python",
+      "Docker",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "System Design",
+      "Git"
+    ],
+    "preferred": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "JavaScript"
+    ],
+    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
+  },
+  {
     "id": "rubrik-8273717",
     "company": "Rubrik",
     "title": "Senior AI Engineer - Enterprise Agentic Systems",
@@ -70427,6 +70518,52 @@ const seedJobs = [
     "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
     "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
     "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717#app",
+    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
+    "requirements": [
+      "Python",
+      "Docker",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Distributed Systems",
+      "System Design",
+      "Git"
+    ],
+    "preferred": [
+      "PostgreSQL",
+      "MongoDB",
+      "MySQL",
+      "JavaScript"
+    ],
+    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
+  },
+  {
+    "id": "rubrik-8273724",
+    "company": "Rubrik",
+    "title": "Senior AI Engineer - Enterprise Agentic Systems",
+    "department": "Information Technology & Services",
+    "team": "Information Technology & Services",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Senior",
+    "employmentType": "Full-time",
+    "location": "Bangalore \u2022 Bangalore, India Office",
+    "locations": [
+      "Bangalore",
+      "Bangalore, India Office"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/rubrik",
+    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724#app",
     "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
     "requirements": [
       "Python",
@@ -70519,144 +70656,6 @@ const seedJobs = [
     "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
     "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
     "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834#app",
-    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
-    "requirements": [
-      "Python",
-      "Docker",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "System Design",
-      "Git"
-    ],
-    "preferred": [
-      "PostgreSQL",
-      "MongoDB",
-      "MySQL",
-      "JavaScript"
-    ],
-    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
-  },
-  {
-    "id": "rubrik-8273724",
-    "company": "Rubrik",
-    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-    "department": "Information Technology & Services",
-    "team": "Information Technology & Services",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Bangalore \u2022 Bangalore, India Office",
-    "locations": [
-      "Bangalore",
-      "Bangalore, India Office"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/rubrik",
-    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724#app",
-    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
-    "requirements": [
-      "Python",
-      "Docker",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "System Design",
-      "Git"
-    ],
-    "preferred": [
-      "PostgreSQL",
-      "MongoDB",
-      "MySQL",
-      "JavaScript"
-    ],
-    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
-  },
-  {
-    "id": "rubrik-8318044",
-    "company": "Rubrik",
-    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-    "department": "Information Technology & Services",
-    "team": "Information Technology & Services",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Bengaluru, India \u2022 Bangalore, India Office",
-    "locations": [
-      "Bengaluru, India",
-      "Bangalore, India Office"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/rubrik",
-    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044#app",
-    "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
-    "requirements": [
-      "Python",
-      "Docker",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Distributed Systems",
-      "System Design",
-      "Git"
-    ],
-    "preferred": [
-      "PostgreSQL",
-      "MongoDB",
-      "MySQL",
-      "JavaScript"
-    ],
-    "companyColor": "linear-gradient(135deg, #06b6d4, #0e7490)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=rubrik.com&sz=128"
-  },
-  {
-    "id": "rubrik-8358790",
-    "company": "Rubrik",
-    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-    "department": "Information Technology & Services",
-    "team": "Information Technology & Services",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Senior",
-    "employmentType": "Full-time",
-    "location": "Bangalore, India \u2022 Bangalore, India Office",
-    "locations": [
-      "Bangalore, India",
-      "Bangalore, India Office"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/rubrik",
-    "jobUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-    "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-    "directApplyUrl": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790#app",
     "description": "About the role\n\nWe are looking for a Senior AI Engineer to join Rubrik's Applied AI Apps org, building production-grade, full-stack applications and APIs for our internal Business teams while embedding AI-agentified capabilities into these internal platforms. This is a hands-on build role: you will own features end to end from database schema through backend services and distributed systems to the user interface and bring practical, hands-on experience building or integrating AI agents, tool-calling workflows along with the right AI evals or LLM-powered features into production systems that our business stakeholders rely on.\n\nThe ideal candidate combines strong full-stack engineering fundamentals with a systems mindset for reliability and scale, and has spent meaningful hands-on time (1\u20132 years) building AI-agentified applications not just experimenting with AI tools, but shipping agentic features in production. We are targeting 8+ years of overall software engineering experience; this is flexible for candidates who demonstrate strong depth across full-stack, distributed systems, and applied AI engineering skills during technical evaluation.\n\nWhat you'll do\n\nKey Responsibilities:\n\nBuild and productionize agentic workflows, LLM-powered automation, and AI-assisted tooling having hands-on experience with these systems.\n\nDesign and build end-to-end agent evaluation frameworks that measure correctness, latency, cost, safety, and task completion rate, including synthetic test environments that stress-test agents built on Google ADK and Google AI/ML services (Vertex AI, Gemini) under diverse real-world conditions.\n\nCurate golden datasets and test harnesses for our Rubrik enterprise use cases and contribute to an eval-as-a-service platform that IT teams can self-serve against standard and custom benchmarks.\n\nAutomate regression and drift detection with CI/CD-integrated eval pipelines that catch regressions on every model or prompt change before production deployments\n\nArchitect for distributed systems concerns: scalability, fault tolerance, data consistency, and service boundaries across backend and data layers.\n\nBuild full-stack web applications and own features end to end be it database schema, backend services, APIs (REST, GraphQL, gRPC, and webhooks), and frontend (React/Next.js) user interface\n\nDesign and build APIs and services that are consumed by application",
     "requirements": [
       "Python",
@@ -71411,6 +71410,49 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=scale.com&sz=128"
   },
   {
+    "id": "scaleai-4747506005",
+    "company": "Scale AI",
+    "title": "Frontier Agent Engineering Manager, Enterprise",
+    "department": "Enterprise Engineering",
+    "team": "Enterprise Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "New York, NY",
+    "locations": [
+      "New York, NY"
+    ],
+    "salary": "$252,000 - $315,000",
+    "salaryMin": 252000,
+    "salaryMax": 315000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/scaleai",
+    "jobUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
+    "applyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
+    "directApplyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005#app",
+    "description": "About Scale AI\n\nScale AI is the data foundation for AI, helping organizations build and deploy reliable production AI applications. We partner with leading enterprises and government organizations to accelerate their AI initiatives through our data annotation platform, generative AI solutions, and enterprise AI capabilities.\n\nRole Overview\n\nAs a Forward Deployed AI Engineering Manager on our Enterprise team, you'll be the technical bridge between Scale AI's cutting-edge AI capabilities and our most strategic customers. You'll work with enterprise clients to understand their unique challenges, lead a team that architects specific AI solutions, and ensure successful deployment and adoption of AI systems in production environments.\n\nThis is a Management role that combines deep engineering and AI expertise, leading a team, and working on customer-facing problems. You'll work directly with customer engineering teams to integrate AI into their critical workflows.\n\nKey Responsibilities\n\nCustomer Integration & Deployment\n\nPartner directly with enterprise customers to understand their technical infrastructure, data pipelines, and business requirements\n\nDesign and implement custom integrations between Scale AI's platform and customer data environments (cloud platforms, data warehouses, internal APIs)\n\nBuild robust data connectors and ETL pipelines to ingest, process, and prepare customer data for AI workflows\n\nDeploy and configure AI models and agents within customer security and compliance boundaries\n\nAI Agent Development\n\nDevelop production-grade AI agents tailored to customer use cases across domains like customer support, data analysis, content generation, and workflow automation\n\nArchitect multi-agent systems that orchestrate between different models, tools, and data sources\n\nImplement evaluation frameworks to measure agent performance and iterate toward business objectives\n\nDesign human-in-the-loop workflows and feedback mechanisms for continuous agent improvement\n\nPrompt Engineering & Optimization\n\nCreate sophisticated prompt engineering strategies optimized for customer-specific domains and data\n\nBuild and maintain prompt libraries, templates, and best practices for customer use cases\n\nConduct systematic prompt experimentation and A/B testing to improve model outputs\n\nImplement RAG (Retrieval Augmented Generation) systems and fine-tuning pipelines where approp",
+    "requirements": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Azure",
+      "GCP",
+      "System Design",
+      "LLMs"
+    ],
+    "preferred": [
+      "RAG",
+      "Fine-tuning"
+    ],
+    "companyColor": "linear-gradient(135deg, #a855f7, #6366f1)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=scale.com&sz=128"
+  },
+  {
     "id": "scaleai-4743438005",
     "company": "Scale AI",
     "title": "Frontier Agent Engineering Manager, Enterprise",
@@ -71478,49 +71520,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4602177005",
     "applyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4602177005",
     "directApplyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4602177005#app",
-    "description": "About Scale AI\n\nScale AI is the data foundation for AI, helping organizations build and deploy reliable production AI applications. We partner with leading enterprises and government organizations to accelerate their AI initiatives through our data annotation platform, generative AI solutions, and enterprise AI capabilities.\n\nRole Overview\n\nAs a Forward Deployed AI Engineering Manager on our Enterprise team, you'll be the technical bridge between Scale AI's cutting-edge AI capabilities and our most strategic customers. You'll work with enterprise clients to understand their unique challenges, lead a team that architects specific AI solutions, and ensure successful deployment and adoption of AI systems in production environments.\n\nThis is a Management role that combines deep engineering and AI expertise, leading a team, and working on customer-facing problems. You'll work directly with customer engineering teams to integrate AI into their critical workflows.\n\nKey Responsibilities\n\nCustomer Integration & Deployment\n\nPartner directly with enterprise customers to understand their technical infrastructure, data pipelines, and business requirements\n\nDesign and implement custom integrations between Scale AI's platform and customer data environments (cloud platforms, data warehouses, internal APIs)\n\nBuild robust data connectors and ETL pipelines to ingest, process, and prepare customer data for AI workflows\n\nDeploy and configure AI models and agents within customer security and compliance boundaries\n\nAI Agent Development\n\nDevelop production-grade AI agents tailored to customer use cases across domains like customer support, data analysis, content generation, and workflow automation\n\nArchitect multi-agent systems that orchestrate between different models, tools, and data sources\n\nImplement evaluation frameworks to measure agent performance and iterate toward business objectives\n\nDesign human-in-the-loop workflows and feedback mechanisms for continuous agent improvement\n\nPrompt Engineering & Optimization\n\nCreate sophisticated prompt engineering strategies optimized for customer-specific domains and data\n\nBuild and maintain prompt libraries, templates, and best practices for customer use cases\n\nConduct systematic prompt experimentation and A/B testing to improve model outputs\n\nImplement RAG (Retrieval Augmented Generation) systems and fine-tuning pipelines where approp",
-    "requirements": [
-      "Python",
-      "Docker",
-      "Kubernetes",
-      "AWS",
-      "Azure",
-      "GCP",
-      "System Design",
-      "LLMs"
-    ],
-    "preferred": [
-      "RAG",
-      "Fine-tuning"
-    ],
-    "companyColor": "linear-gradient(135deg, #a855f7, #6366f1)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=scale.com&sz=128"
-  },
-  {
-    "id": "scaleai-4747506005",
-    "company": "Scale AI",
-    "title": "Frontier Agent Engineering Manager, Enterprise",
-    "department": "Enterprise Engineering",
-    "team": "Enterprise Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "New York, NY",
-    "locations": [
-      "New York, NY"
-    ],
-    "salary": "$252,000 - $315,000",
-    "salaryMin": 252000,
-    "salaryMax": 315000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/scaleai",
-    "jobUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
-    "applyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
-    "directApplyUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005#app",
     "description": "About Scale AI\n\nScale AI is the data foundation for AI, helping organizations build and deploy reliable production AI applications. We partner with leading enterprises and government organizations to accelerate their AI initiatives through our data annotation platform, generative AI solutions, and enterprise AI capabilities.\n\nRole Overview\n\nAs a Forward Deployed AI Engineering Manager on our Enterprise team, you'll be the technical bridge between Scale AI's cutting-edge AI capabilities and our most strategic customers. You'll work with enterprise clients to understand their unique challenges, lead a team that architects specific AI solutions, and ensure successful deployment and adoption of AI systems in production environments.\n\nThis is a Management role that combines deep engineering and AI expertise, leading a team, and working on customer-facing problems. You'll work directly with customer engineering teams to integrate AI into their critical workflows.\n\nKey Responsibilities\n\nCustomer Integration & Deployment\n\nPartner directly with enterprise customers to understand their technical infrastructure, data pipelines, and business requirements\n\nDesign and implement custom integrations between Scale AI's platform and customer data environments (cloud platforms, data warehouses, internal APIs)\n\nBuild robust data connectors and ETL pipelines to ingest, process, and prepare customer data for AI workflows\n\nDeploy and configure AI models and agents within customer security and compliance boundaries\n\nAI Agent Development\n\nDevelop production-grade AI agents tailored to customer use cases across domains like customer support, data analysis, content generation, and workflow automation\n\nArchitect multi-agent systems that orchestrate between different models, tools, and data sources\n\nImplement evaluation frameworks to measure agent performance and iterate toward business objectives\n\nDesign human-in-the-loop workflows and feedback mechanisms for continuous agent improvement\n\nPrompt Engineering & Optimization\n\nCreate sophisticated prompt engineering strategies optimized for customer-specific domains and data\n\nBuild and maintain prompt libraries, templates, and best practices for customer use cases\n\nConduct systematic prompt experimentation and A/B testing to improve model outputs\n\nImplement RAG (Retrieval Augmented Generation) systems and fine-tuning pipelines where approp",
     "requirements": [
       "Python",
@@ -80048,43 +80047,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=synthesia.io&sz=128"
   },
   {
-    "id": "tailscale-4740934005",
-    "company": "Tailscale",
-    "title": "Billing Engineer",
-    "department": "Engineering",
-    "team": "Engineering",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Remote (Canada) \u2022 Remote (United States)",
-    "locations": [
-      "Remote (Canada)",
-      "Remote (United States)"
-    ],
-    "salary": "$191,620 - $239,860",
-    "salaryMin": 191620,
-    "salaryMax": 239860,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tailscale",
-    "jobUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005",
-    "applyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005#app",
-    "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply.\u00a0 Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe\u2019re seeking a highly skilled and motivated Software Engineer to join our growing team. You will work as part of the engineering team to:\n\nDeliver projects related to pricing plans and billing\n\nDevelop our billing integration with third party services, strengthening our end-to-end billing experience.\n\nTake ownership of the entire product lifecycle, from writing code to product ideation and strategic decision-making.\n\nWork closely with UX/UI designers and product managers to shape features.\n\nBecause we\u2019re an early-stage and fully remote company, we\u2019re looking for a strongly motivated individual who can help move the product forward. The ability to think on your feet, collaborate with highly technical teams, and comfort working asynchronously are essential.\n\nKey Responsibilities\n\nWork as part of a team of engineers to design, build, test, and document core billing software components.\n\nIntegrate with third-party billing platforms (e.g., Stripe, Metronome) as needed\n\nDevelop metering, pricing, and rating logic for usage-based and subscription billing models.\n\nEnsure accurate tracking and reporting of customer usage data.\n\nMonitor and maintain billing systems to ensure high availability and data integrity.\n\nBuild automation tools for recurring billing tasks, reconciliation, and reporting.\n\nCollaborate with product, sales, and finance teams to support custom billing requirements.\n\nWork closely with finance, product, support, and engineering teams to support accurate billing, revenue reporting, and custom",
-    "requirements": [
-      "Go",
-      "Distributed Systems"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #64748b, #334155)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tailscale.com&sz=128"
-  },
-  {
     "id": "tailscale-4740935005",
     "company": "Tailscale",
     "title": "Billing Engineer",
@@ -80110,6 +80072,43 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740935005",
     "applyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740935005",
     "directApplyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740935005#app",
+    "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply.\u00a0 Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe\u2019re seeking a highly skilled and motivated Software Engineer to join our growing team. You will work as part of the engineering team to:\n\nDeliver projects related to pricing plans and billing\n\nDevelop our billing integration with third party services, strengthening our end-to-end billing experience.\n\nTake ownership of the entire product lifecycle, from writing code to product ideation and strategic decision-making.\n\nWork closely with UX/UI designers and product managers to shape features.\n\nBecause we\u2019re an early-stage and fully remote company, we\u2019re looking for a strongly motivated individual who can help move the product forward. The ability to think on your feet, collaborate with highly technical teams, and comfort working asynchronously are essential.\n\nKey Responsibilities\n\nWork as part of a team of engineers to design, build, test, and document core billing software components.\n\nIntegrate with third-party billing platforms (e.g., Stripe, Metronome) as needed\n\nDevelop metering, pricing, and rating logic for usage-based and subscription billing models.\n\nEnsure accurate tracking and reporting of customer usage data.\n\nMonitor and maintain billing systems to ensure high availability and data integrity.\n\nBuild automation tools for recurring billing tasks, reconciliation, and reporting.\n\nCollaborate with product, sales, and finance teams to support custom billing requirements.\n\nWork closely with finance, product, support, and engineering teams to support accurate billing, revenue reporting, and custom",
+    "requirements": [
+      "Go",
+      "Distributed Systems"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #64748b, #334155)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tailscale.com&sz=128"
+  },
+  {
+    "id": "tailscale-4740934005",
+    "company": "Tailscale",
+    "title": "Billing Engineer",
+    "department": "Engineering",
+    "team": "Engineering",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Remote (Canada) \u2022 Remote (United States)",
+    "locations": [
+      "Remote (Canada)",
+      "Remote (United States)"
+    ],
+    "salary": "$191,620 - $239,860",
+    "salaryMin": 191620,
+    "salaryMax": 239860,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tailscale",
+    "jobUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005",
+    "applyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005#app",
     "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply.\u00a0 Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic!\n\nAbout Tailscale\n\nTailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.\n\nAbout the Role\n\nWe\u2019re seeking a highly skilled and motivated Software Engineer to join our growing team. You will work as part of the engineering team to:\n\nDeliver projects related to pricing plans and billing\n\nDevelop our billing integration with third party services, strengthening our end-to-end billing experience.\n\nTake ownership of the entire product lifecycle, from writing code to product ideation and strategic decision-making.\n\nWork closely with UX/UI designers and product managers to shape features.\n\nBecause we\u2019re an early-stage and fully remote company, we\u2019re looking for a strongly motivated individual who can help move the product forward. The ability to think on your feet, collaborate with highly technical teams, and comfort working asynchronously are essential.\n\nKey Responsibilities\n\nWork as part of a team of engineers to design, build, test, and document core billing software components.\n\nIntegrate with third-party billing platforms (e.g., Stripe, Metronome) as needed\n\nDevelop metering, pricing, and rating logic for usage-based and subscription billing models.\n\nEnsure accurate tracking and reporting of customer usage data.\n\nMonitor and maintain billing systems to ensure high availability and data integrity.\n\nBuild automation tools for recurring billing tasks, reconciliation, and reporting.\n\nCollaborate with product, sales, and finance teams to support custom billing requirements.\n\nWork closely with finance, product, support, and engineering teams to support accurate billing, revenue reporting, and custom",
     "requirements": [
       "Go",
@@ -80444,6 +80443,42 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tailscale.com&sz=128"
   },
   {
+    "id": "tide-8012699003",
+    "company": "Tide",
+    "title": "Director of Engineering, KYX",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "United Kingdom \u2022 London",
+    "locations": [
+      "United Kingdom",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE:\n\nTide is hiring a Director of Engineering to lead the engineering organisation behind KYX (KYC and KYB). Our vision for KYX is a world where every genuine business, business owner, their team, and everyone connected to them, onboards to Tide in minutes, unlocks the products they need as they grow, and never has to think twice about their data, while we identify bad actors, stop them at the door, continuously review their activity and off-board them the moment they're found.\n\nYou will be accountable for engineering strategy, organisation and execution across three domains. Onboarding KYX covers identity and access for registration and login, due diligence policy execution and vendor orchestration across the onboarding journey, and the risk scoring and agentic AI that assesses new applicants. Continuous KYX covers ongoing due diligence through periodic and event-triggered reviews, and how business owners bring their own team members onto their account. Risk Scoring is the KYX Scoring & ML team whose models power decisions across both domains.\n\nThis role sits at the intersection of regulated risk operations, member-facing conversion and applied AI. KYX Ops and KYX Policy set the rules you build for, Second Line of Defence s",
+    "requirements": [
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
     "id": "tide-8014191003",
     "company": "Tide",
     "title": "Director of Engineering, KYX",
@@ -80516,42 +80551,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8012699003",
-    "company": "Tide",
-    "title": "Director of Engineering, KYX",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "United Kingdom \u2022 London",
-    "locations": [
-      "United Kingdom",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8012699003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE:\n\nTide is hiring a Director of Engineering to lead the engineering organisation behind KYX (KYC and KYB). Our vision for KYX is a world where every genuine business, business owner, their team, and everyone connected to them, onboards to Tide in minutes, unlocks the products they need as they grow, and never has to think twice about their data, while we identify bad actors, stop them at the door, continuously review their activity and off-board them the moment they're found.\n\nYou will be accountable for engineering strategy, organisation and execution across three domains. Onboarding KYX covers identity and access for registration and login, due diligence policy execution and vendor orchestration across the onboarding journey, and the risk scoring and agentic AI that assesses new applicants. Continuous KYX covers ongoing due diligence through periodic and event-triggered reviews, and how business owners bring their own team members onto their account. Risk Scoring is the KYX Scoring & ML team whose models power decisions across both domains.\n\nThis role sits at the intersection of regulated risk operations, member-facing conversion and applied AI. KYX Ops and KYX Policy set the rules you build for, Second Line of Defence s",
-    "requirements": [
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-8014190003",
     "company": "Tide",
     "title": "Director of Engineering, KYX",
@@ -80580,6 +80579,50 @@ const seedJobs = [
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE:\n\nTide is hiring a Director of Engineering to lead the engineering organisation behind KYX (KYC and KYB). Our vision for KYX is a world where every genuine business, business owner, their team, and everyone connected to them, onboards to Tide in minutes, unlocks the products they need as they grow, and never has to think twice about their data, while we identify bad actors, stop them at the door, continuously review their activity and off-board them the moment they're found.\n\nYou will be accountable for engineering strategy, organisation and execution across three domains. Onboarding KYX covers identity and access for registration and login, due diligence policy execution and vendor orchestration across the onboarding journey, and the risk scoring and agentic AI that assesses new applicants. Continuous KYX covers ongoing due diligence through periodic and event-triggered reviews, and how business owners bring their own team members onto their account. Risk Scoring is the KYX Scoring & ML team whose models power decisions across both domains.\n\nThis role sits at the intersection of regulated risk operations, member-facing conversion and applied AI. KYX Ops and KYX Policy set the rules you build for, Second Line of Defence s",
     "requirements": [
       "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
+    "id": "tide-7569898003",
+    "company": "Tide",
+    "title": "Engineering Manager",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Bulgaria \u2022 Lithuania \u2022 Romania \u2022 Serbia",
+    "locations": [
+      "Bulgaria",
+      "Lithuania",
+      "Romania",
+      "Serbia"
+    ],
+    "salary": "\u20ac72,000 - \u20ac101,250",
+    "salaryMin": 72000,
+    "salaryMax": 101250,
+    "salaryCurrency": "EUR",
+    "salaryDisclosed": true,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE:\n\nAs an Engineering Manager at Tide, you will be responsible for building and running the products your team owns, covering everything our members need to run their business, from banking and payments through to administration and operational tooling.\n\nThis role offers an exceptional opportunity to make a real difference by taking ownership of engineering practices in a rapidly expanding company! We trust and empower our Engineering Managers to make real architectural decisions that affect their domain and shape the future of Tide\u2019s Platform.\n\nWe operate in domain-aligned, full-stack teams that own products end to end. Engineers self-organise, collaborate on technical challenges, and define shared standards through Communities of Practice.\n\nLeading & Directly managing a cross functional team of 8-12 engineers\n\nPartnering with a Product Manager to form the Product Engineering Duo\n\nDeeply caring about what\u2019s being built as much as the how\n\nBeing responsible of the delivery of the team - quality, stability, timelines, dependencies\n\nBeing responsible of the tech excellence and architecture within the scope of the team\n\nDriving the continuous improvement of the team performance as measured by DORA\n\nSecuring the continuous grow",
+    "requirements": [
+      "Python",
+      "C",
+      "Docker",
+      "AWS",
+      "GitHub",
+      "PostgreSQL",
+      "Kafka"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -80675,50 +80718,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-7569898003",
-    "company": "Tide",
-    "title": "Engineering Manager",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Bulgaria \u2022 Lithuania \u2022 Romania \u2022 Serbia",
-    "locations": [
-      "Bulgaria",
-      "Lithuania",
-      "Romania",
-      "Serbia"
-    ],
-    "salary": "\u20ac72,000 - \u20ac101,250",
-    "salaryMin": 72000,
-    "salaryMax": 101250,
-    "salaryCurrency": "EUR",
-    "salaryDisclosed": true,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/7569898003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE:\n\nAs an Engineering Manager at Tide, you will be responsible for building and running the products your team owns, covering everything our members need to run their business, from banking and payments through to administration and operational tooling.\n\nThis role offers an exceptional opportunity to make a real difference by taking ownership of engineering practices in a rapidly expanding company! We trust and empower our Engineering Managers to make real architectural decisions that affect their domain and shape the future of Tide\u2019s Platform.\n\nWe operate in domain-aligned, full-stack teams that own products end to end. Engineers self-organise, collaborate on technical challenges, and define shared standards through Communities of Practice.\n\nLeading & Directly managing a cross functional team of 8-12 engineers\n\nPartnering with a Product Manager to form the Product Engineering Duo\n\nDeeply caring about what\u2019s being built as much as the how\n\nBeing responsible of the delivery of the team - quality, stability, timelines, dependencies\n\nBeing responsible of the tech excellence and architecture within the scope of the team\n\nDriving the continuous improvement of the team performance as measured by DORA\n\nSecuring the continuous grow",
-    "requirements": [
-      "Python",
-      "C",
-      "Docker",
-      "AWS",
-      "GitHub",
-      "PostgreSQL",
-      "Kafka"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-8033020003",
     "company": "Tide",
     "title": "Engineering Manager - Company Formation",
@@ -80789,6 +80788,47 @@ const seedJobs = [
       "Distributed Systems",
       "GitHub",
       "PostgreSQL"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
+    "id": "tide-8036676003",
+    "company": "Tide",
+    "title": "Engineering Manager, Core Infrastructure",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Serbia \u2022 Sofia",
+    "locations": [
+      "Serbia",
+      "Sofia"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe Core Infrastructure team provides a containerised cloud environment based on EKS that is the foundation of Tide\u2019s Platform Engineering provision to product engineering teams.\n\nThe team mission is to provide product engineers a platform so they can build great products for our members without directly provisioning cloud infrastructure.\n\nABOUT THE ROLE:\n\nTide is hiring for a proven Engineering Manager to lead the team.\n\nAs the successful candidate you will:\n\nLead: Hire, coach, and set clear goals for a team of engineers.\n\nPlan: Develop a roadmap for architecture, upgrades, autoscaling, and capacity for our infrastructure, databases, and Kubernetes clusters.\n\nProtect: Make sure our platforms meet their targets for availability and security.\n\nEmpower: Reduce the time that product engineers need to deploy and run services on the platform.\n\nControl cost: Help product engineering teams make cost-efficient choices for services that run on our platform.\n\nCollaborate: Share team context and build cross-team relationships.\n\nBalance priorities: Weigh technical decisions against team and company goals.\n\nMeasure: Track team productivity with metrics such as DORA and SPACE, and drive measurable improvement.\n\nWHAT WE ARE LOOKING FO",
+    "requirements": [
+      "Python",
+      "Go",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "GitHub"
     ],
     "preferred": [
       "Large-scale distributed systems & AI infrastructure"
@@ -80879,47 +80919,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8036676003",
-    "company": "Tide",
-    "title": "Engineering Manager, Core Infrastructure",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Serbia \u2022 Sofia",
-    "locations": [
-      "Serbia",
-      "Sofia"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8036676003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe Core Infrastructure team provides a containerised cloud environment based on EKS that is the foundation of Tide\u2019s Platform Engineering provision to product engineering teams.\n\nThe team mission is to provide product engineers a platform so they can build great products for our members without directly provisioning cloud infrastructure.\n\nABOUT THE ROLE:\n\nTide is hiring for a proven Engineering Manager to lead the team.\n\nAs the successful candidate you will:\n\nLead: Hire, coach, and set clear goals for a team of engineers.\n\nPlan: Develop a roadmap for architecture, upgrades, autoscaling, and capacity for our infrastructure, databases, and Kubernetes clusters.\n\nProtect: Make sure our platforms meet their targets for availability and security.\n\nEmpower: Reduce the time that product engineers need to deploy and run services on the platform.\n\nControl cost: Help product engineering teams make cost-efficient choices for services that run on our platform.\n\nCollaborate: Share team context and build cross-team relationships.\n\nBalance priorities: Weigh technical decisions against team and company goals.\n\nMeasure: Track team productivity with metrics such as DORA and SPACE, and drive measurable improvement.\n\nWHAT WE ARE LOOKING FO",
-    "requirements": [
-      "Python",
-      "Go",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "GitHub"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-7997915003",
     "company": "Tide",
     "title": "Engineering Manager, Payment Services",
@@ -80964,50 +80963,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8197483003",
-    "company": "Tide",
-    "title": "Engineering Manager, Payment Services",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "India, Delhi NCR \u2022 Bengaluru \u2022 Delhi \u2022 Hyderabad",
-    "locations": [
-      "India, Delhi NCR",
-      "Bengaluru",
-      "Delhi",
-      "Hyderabad"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM\n\nThe Accounts team is the platform layer behind how members open, manage, and understand their accounts at Tide. It owns account opening, regulatory compliance, account management, account switching (CASS), and the full transaction experience: the timeline at the centre of the app, transaction details and counterparty information, transaction history, statements, and exports. Every member who opens the app and looks at their balance or recent activity relies on this team. Tide is a global product used across regions, so the team works with different banking partners, regulatory regimes, and account structures, and it sits on top of Tide\u2019s core ledger.\n\nABOUT THE ROLE\n\nAs an Engineering Manager at Tide, you will lead the Accounts team. You will set its technical direction, own its delivery and reliability, and grow its engineers across backend, mobile, and web.\n\nThis is a product-facing platform team. A large share of the work shows up directly in the app, so you will work closely with product and design. It is also a financial system: a transaction that renders wrongly, a statement that does not reconcile, or an export that misses a record is a correctness problem, not a cosmetic one.\n\nWHAT YOU'LL BE DOING\n\nLeading the Ac",
-    "requirements": [
-      "Python",
-      "Docker",
-      "AWS",
-      "Distributed Systems",
-      "GitHub",
-      "PostgreSQL",
-      "Kafka"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-8197482003",
     "company": "Tide",
     "title": "Engineering Manager, Payment Services",
@@ -81035,6 +80990,50 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
     "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
     "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197482003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM\n\nThe Accounts team is the platform layer behind how members open, manage, and understand their accounts at Tide. It owns account opening, regulatory compliance, account management, account switching (CASS), and the full transaction experience: the timeline at the centre of the app, transaction details and counterparty information, transaction history, statements, and exports. Every member who opens the app and looks at their balance or recent activity relies on this team. Tide is a global product used across regions, so the team works with different banking partners, regulatory regimes, and account structures, and it sits on top of Tide\u2019s core ledger.\n\nABOUT THE ROLE\n\nAs an Engineering Manager at Tide, you will lead the Accounts team. You will set its technical direction, own its delivery and reliability, and grow its engineers across backend, mobile, and web.\n\nThis is a product-facing platform team. A large share of the work shows up directly in the app, so you will work closely with product and design. It is also a financial system: a transaction that renders wrongly, a statement that does not reconcile, or an export that misses a record is a correctness problem, not a cosmetic one.\n\nWHAT YOU'LL BE DOING\n\nLeading the Ac",
+    "requirements": [
+      "Python",
+      "Docker",
+      "AWS",
+      "Distributed Systems",
+      "GitHub",
+      "PostgreSQL",
+      "Kafka"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
+    "id": "tide-8197483003",
+    "company": "Tide",
+    "title": "Engineering Manager, Payment Services",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "India, Delhi NCR \u2022 Bengaluru \u2022 Delhi \u2022 Hyderabad",
+    "locations": [
+      "India, Delhi NCR",
+      "Bengaluru",
+      "Delhi",
+      "Hyderabad"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8197483003#app",
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM\n\nThe Accounts team is the platform layer behind how members open, manage, and understand their accounts at Tide. It owns account opening, regulatory compliance, account management, account switching (CASS), and the full transaction experience: the timeline at the centre of the app, transaction details and counterparty information, transaction history, statements, and exports. Every member who opens the app and looks at their balance or recent activity relies on this team. Tide is a global product used across regions, so the team works with different banking partners, regulatory regimes, and account structures, and it sits on top of Tide\u2019s core ledger.\n\nABOUT THE ROLE\n\nAs an Engineering Manager at Tide, you will lead the Accounts team. You will set its technical direction, own its delivery and reliability, and grow its engineers across backend, mobile, and web.\n\nThis is a product-facing platform team. A large share of the work shows up directly in the app, so you will work closely with product and design. It is also a financial system: a transaction that renders wrongly, a statement that does not reconcile, or an export that misses a record is a correctness problem, not a cosmetic one.\n\nWHAT YOU'LL BE DOING\n\nLeading the Ac",
     "requirements": [
       "Python",
@@ -81224,42 +81223,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8220799003",
-    "company": "Tide",
-    "title": "IT Platforms Engineer",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Mid / General",
-    "employmentType": "Full-time",
-    "location": "Serbia \u2022 Sofia",
-    "locations": [
-      "Serbia",
-      "Sofia"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nAs a Workplace Technology Engineer, you\u2019ll be a hands-on engineer looking after the platforms and devices Tideans use every day. You\u2019ll work closely with the rest of the team to implement, operate, maintain and improve our core IT platforms by focusing on Configuration as a Code framework.\n\nYou will:\n\nOperate and improve our core IT platforms. You\u2019ll handle day-to-day configuration, changes and troubleshooting, and deliver improvements within agreed standards and designs.\n\nManage our device fleet end to end. That covers provisioning, compliance, patching and retirement of Mac and Windows devices, with a focus on a smooth experience for employees.\n\nApply our security controls. You\u2019ll roll out and maintain device trust, DLP and w",
-    "requirements": [
-      "Python"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-8217031003",
     "company": "Tide",
     "title": "IT Platforms Engineer",
@@ -81321,6 +81284,42 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8037273003",
     "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8037273003",
     "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8037273003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nAs a Workplace Technology Engineer, you\u2019ll be a hands-on engineer looking after the platforms and devices Tideans use every day. You\u2019ll work closely with the rest of the team to implement, operate, maintain and improve our core IT platforms by focusing on Configuration as a Code framework.\n\nYou will:\n\nOperate and improve our core IT platforms. You\u2019ll handle day-to-day configuration, changes and troubleshooting, and deliver improvements within agreed standards and designs.\n\nManage our device fleet end to end. That covers provisioning, compliance, patching and retirement of Mac and Windows devices, with a focus on a smooth experience for employees.\n\nApply our security controls. You\u2019ll roll out and maintain device trust, DLP and w",
+    "requirements": [
+      "Python"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
+    "id": "tide-8220799003",
+    "company": "Tide",
+    "title": "IT Platforms Engineer",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Mid / General",
+    "employmentType": "Full-time",
+    "location": "Serbia \u2022 Sofia",
+    "locations": [
+      "Serbia",
+      "Sofia"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8220799003#app",
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nAs a Workplace Technology Engineer, you\u2019ll be a hands-on engineer looking after the platforms and devices Tideans use every day. You\u2019ll work closely with the rest of the team to implement, operate, maintain and improve our core IT platforms by focusing on Configuration as a Code framework.\n\nYou will:\n\nOperate and improve our core IT platforms. You\u2019ll handle day-to-day configuration, changes and troubleshooting, and deliver improvements within agreed standards and designs.\n\nManage our device fleet end to end. That covers provisioning, compliance, patching and retirement of Mac and Windows devices, with a focus on a smooth experience for employees.\n\nApply our security controls. You\u2019ll roll out and maintain device trust, DLP and w",
     "requirements": [
       "Python"
@@ -81450,6 +81449,44 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
+    "id": "tide-8044352003",
+    "company": "Tide",
+    "title": "Site Reliability Engineering Manager",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Lithuania",
+    "locations": [
+      "Lithuania"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe SRE team is part of Platform Engineering. Its mission is to own the reliability system: the standards, tooling, and platform services that determine how reliable Tide is by default. We measure success by SLO attainment and the reliability our members experience.\n\nABOUT THE ROLE:\n\nTide is hiring an Engineering Manager to lead the SRE team that owns our reliability system.\n\nAs an Engineering Manager, SRE, you will:\n\nLead: Hire, coach, and set clear goals for the SRE team.\n\nDefine SLOs: Agree SLOs with service owners and run the error budget policy.\n\nOwn observability: Run the observability platform 24/7 in production, including SLOs and platform alerting.\n\nRelease safely: Build deployment guardrails such as canary rollouts and auto-rollback.\n\nBuild resilience: Detect partner degradation early with synthetic monitoring and vendor scorecards.\n\nRemove toil: Automate manual incident work, such as recording incident timelines and drafting status updates.\n\nFix systemically: Turn post-mortem findings and incident patterns into cross-cutting platform fixes.\n\nMeasure outcomes: Track SLO attainment and member-facing reliability metrics.\n\nSupport: Advise product engineering teams on reliability.\n\nWHAT WE ARE LOOKING FOR:\n\nAn Eng",
+    "requirements": [
+      "Python",
+      "Go",
+      "Kubernetes",
+      "AWS"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
     "id": "tide-8044286003",
     "company": "Tide",
     "title": "Site Reliability Engineering Manager",
@@ -81475,44 +81512,6 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
     "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
     "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044286003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe SRE team is part of Platform Engineering. Its mission is to own the reliability system: the standards, tooling, and platform services that determine how reliable Tide is by default. We measure success by SLO attainment and the reliability our members experience.\n\nABOUT THE ROLE:\n\nTide is hiring an Engineering Manager to lead the SRE team that owns our reliability system.\n\nAs an Engineering Manager, SRE, you will:\n\nLead: Hire, coach, and set clear goals for the SRE team.\n\nDefine SLOs: Agree SLOs with service owners and run the error budget policy.\n\nOwn observability: Run the observability platform 24/7 in production, including SLOs and platform alerting.\n\nRelease safely: Build deployment guardrails such as canary rollouts and auto-rollback.\n\nBuild resilience: Detect partner degradation early with synthetic monitoring and vendor scorecards.\n\nRemove toil: Automate manual incident work, such as recording incident timelines and drafting status updates.\n\nFix systemically: Turn post-mortem findings and incident patterns into cross-cutting platform fixes.\n\nMeasure outcomes: Track SLO attainment and member-facing reliability metrics.\n\nSupport: Advise product engineering teams on reliability.\n\nWHAT WE ARE LOOKING FOR:\n\nAn Eng",
-    "requirements": [
-      "Python",
-      "Go",
-      "Kubernetes",
-      "AWS"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
-    "id": "tide-8044352003",
-    "company": "Tide",
-    "title": "Site Reliability Engineering Manager",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Lithuania",
-    "locations": [
-      "Lithuania"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8044352003#app",
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe SRE team is part of Platform Engineering. Its mission is to own the reliability system: the standards, tooling, and platform services that determine how reliable Tide is by default. We measure success by SLO attainment and the reliability our members experience.\n\nABOUT THE ROLE:\n\nTide is hiring an Engineering Manager to lead the SRE team that owns our reliability system.\n\nAs an Engineering Manager, SRE, you will:\n\nLead: Hire, coach, and set clear goals for the SRE team.\n\nDefine SLOs: Agree SLOs with service owners and run the error budget policy.\n\nOwn observability: Run the observability platform 24/7 in production, including SLOs and platform alerting.\n\nRelease safely: Build deployment guardrails such as canary rollouts and auto-rollback.\n\nBuild resilience: Detect partner degradation early with synthetic monitoring and vendor scorecards.\n\nRemove toil: Automate manual incident work, such as recording incident timelines and drafting status updates.\n\nFix systemically: Turn post-mortem findings and incident patterns into cross-cutting platform fixes.\n\nMeasure outcomes: Track SLO attainment and member-facing reliability metrics.\n\nSupport: Advise product engineering teams on reliability.\n\nWHAT WE ARE LOOKING FOR:\n\nAn Eng",
     "requirements": [
       "Python",
@@ -81606,45 +81605,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8215097003",
-    "company": "Tide",
-    "title": "Staff IT Platform Architect",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "Platform",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "Bulgaria \u2022 Sofia",
-    "locations": [
-      "Bulgaria",
-      "Sofia"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nYou'll be the technical SME for our core IT platforms. As a senior individual contributor, you\u2019ll own the architecture, configuration and health of the platforms every Tidean relies on. You\u2019ll make the key design decisions, keep the platforms secure, well governed and documented, and drive improvements from design through to rollout. The major platforms in scope are:\n\nGoogle Workspace: identity and access policies, DLP, email security and ChromeOS management\n\nNetskope (SSE/SASE): SWG, CASB, DLP and ZTNA\n\nJamf Pro and Microsoft Intune: zero-touch provisioning, compliance, patching and encryption for the Mac and Windows fleet\n\nAtlassian: Jira Service Management as our ITSM platform and CMDB, plus Jira and Confluence\n\nEstablish co",
-    "requirements": [
-      "Python",
-      "AWS",
-      "GCP",
-      "Git"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-8215099003",
     "company": "Tide",
     "title": "Staff IT Platform Architect",
@@ -81684,9 +81644,9 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-8039814003",
+    "id": "tide-8215097003",
     "company": "Tide",
-    "title": "Staff Platform Engineer",
+    "title": "Staff IT Platform Architect",
     "department": "One Platform",
     "team": "One Platform",
     "deptTrack": "Engineering",
@@ -81694,9 +81654,9 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Staff / Lead",
     "employmentType": "Full-time",
-    "location": "Lithuania \u2022 Sofia",
+    "location": "Bulgaria \u2022 Sofia",
     "locations": [
-      "Lithuania",
+      "Bulgaria",
       "Sofia"
     ],
     "salary": "Salary Not Disclosed",
@@ -81706,9 +81666,9 @@ const seedJobs = [
     "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003#app",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8215097003#app",
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nYou'll be the technical SME for our core IT platforms. As a senior individual contributor, you\u2019ll own the architecture, configuration and health of the platforms every Tidean relies on. You\u2019ll make the key design decisions, keep the platforms secure, well governed and documented, and drive improvements from design through to rollout. The major platforms in scope are:\n\nGoogle Workspace: identity and access policies, DLP, email security and ChromeOS management\n\nNetskope (SSE/SASE): SWG, CASB, DLP and ZTNA\n\nJamf Pro and Microsoft Intune: zero-touch provisioning, compliance, patching and encryption for the Mac and Windows fleet\n\nAtlassian: Jira Service Management as our ITSM platform and CMDB, plus Jira and Confluence\n\nEstablish co",
     "requirements": [
       "Python",
@@ -81762,6 +81722,45 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
+    "id": "tide-8039814003",
+    "company": "Tide",
+    "title": "Staff Platform Engineer",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "Platform",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "Lithuania \u2022 Sofia",
+    "locations": [
+      "Lithuania",
+      "Sofia"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/8039814003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nThe IT team at Tide is a small, high-impact group of around 20 people, combining a responsive service desk with strong project-based engineering capability. The team operates in a cloud-native environment, with Google Workspace at the core, and supports a large, globally distributed workforce. The focus is on enabling the business through reliable, secure access to a wide range of SaaS platforms, while continuously improving how services are delivered as the organisation scales.\n\nABOUT THE ROLE:\n\nYou'll be the technical SME for our core IT platforms. As a senior individual contributor, you\u2019ll own the architecture, configuration and health of the platforms every Tidean relies on. You\u2019ll make the key design decisions, keep the platforms secure, well governed and documented, and drive improvements from design through to rollout. The major platforms in scope are:\n\nGoogle Workspace: identity and access policies, DLP, email security and ChromeOS management\n\nNetskope (SSE/SASE): SWG, CASB, DLP and ZTNA\n\nJamf Pro and Microsoft Intune: zero-touch provisioning, compliance, patching and encryption for the Mac and Windows fleet\n\nAtlassian: Jira Service Management as our ITSM platform and CMDB, plus Jira and Confluence\n\nEstablish co",
+    "requirements": [
+      "Python",
+      "AWS",
+      "GCP",
+      "Git"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
     "id": "tide-8039813003",
     "company": "Tide",
     "title": "Staff Platform Engineer",
@@ -81801,42 +81800,6 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
   },
   {
-    "id": "tide-7993879003",
-    "company": "Tide",
-    "title": "VP Engineering, Ongoing Monitoring",
-    "department": "One Platform",
-    "team": "One Platform",
-    "deptTrack": "Engineering",
-    "category": "SWE",
-    "domain": "AI / LLM Infra",
-    "seniority": "Staff / Lead",
-    "employmentType": "Full-time",
-    "location": "United Kingdom \u2022 London",
-    "locations": [
-      "United Kingdom",
-      "London"
-    ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
-    "boardSource": "Greenhouse",
-    "boardUrl": "https://boards.greenhouse.io/tide",
-    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
-    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
-    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003#app",
-    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE\n\nTide is hiring a VP of Engineering to lead the engineering organisation behind Ongoing Monitoring. You will report directly to the Chief Data and Technology Officer. Ongoing Monitoring protects our members by detecting fraud, financial crime and regulatory risk across every transaction Tide processes. The engineering, data science and platform capability behind it is one of the most technically demanding estates at Tide.\n\nYou will be accountable for the engineering strategy, organisation and execution across all Ongoing Monitoring value streams: real-time transaction monitoring for bank payments fraud, acquiring fraud, Anti Money Laundering, Counter Terrorist Financing, sanctions and prohibited activities monitoring, and the tooling our financial investigators depend on. That means ML models in production, agentic AI inside regulated workflows, and multi-market screening infrastructure that stands up to regulatory scrutiny.\n\nThis role sits at the intersection of regulated risk operations, near real-time platform engineering and applied AI. Our first line operations teams are the primary internal customer, our second line sets the risk appetite, and our regulators set the bar. We need someone who can raise detection quali",
-    "requirements": [
-      "Machine Learning"
-    ],
-    "preferred": [
-      "Large-scale distributed systems & AI infrastructure"
-    ],
-    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
-    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
-  },
-  {
     "id": "tide-7993908003",
     "company": "Tide",
     "title": "VP Engineering, Ongoing Monitoring",
@@ -81862,6 +81825,42 @@ const seedJobs = [
     "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
     "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
     "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993908003#app",
+    "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE\n\nTide is hiring a VP of Engineering to lead the engineering organisation behind Ongoing Monitoring. You will report directly to the Chief Data and Technology Officer. Ongoing Monitoring protects our members by detecting fraud, financial crime and regulatory risk across every transaction Tide processes. The engineering, data science and platform capability behind it is one of the most technically demanding estates at Tide.\n\nYou will be accountable for the engineering strategy, organisation and execution across all Ongoing Monitoring value streams: real-time transaction monitoring for bank payments fraud, acquiring fraud, Anti Money Laundering, Counter Terrorist Financing, sanctions and prohibited activities monitoring, and the tooling our financial investigators depend on. That means ML models in production, agentic AI inside regulated workflows, and multi-market screening infrastructure that stands up to regulatory scrutiny.\n\nThis role sits at the intersection of regulated risk operations, near real-time platform engineering and applied AI. Our first line operations teams are the primary internal customer, our second line sets the risk appetite, and our regulators set the bar. We need someone who can raise detection quali",
+    "requirements": [
+      "Machine Learning"
+    ],
+    "preferred": [
+      "Large-scale distributed systems & AI infrastructure"
+    ],
+    "companyColor": "linear-gradient(135deg, #3b82f6, #1e40af)",
+    "logoUrl": "https://www.google.com/s2/favicons?domain=tide.co&sz=128"
+  },
+  {
+    "id": "tide-7993879003",
+    "company": "Tide",
+    "title": "VP Engineering, Ongoing Monitoring",
+    "department": "One Platform",
+    "team": "One Platform",
+    "deptTrack": "Engineering",
+    "category": "SWE",
+    "domain": "AI / LLM Infra",
+    "seniority": "Staff / Lead",
+    "employmentType": "Full-time",
+    "location": "United Kingdom \u2022 London",
+    "locations": [
+      "United Kingdom",
+      "London"
+    ],
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
+    "boardSource": "Greenhouse",
+    "boardUrl": "https://boards.greenhouse.io/tide",
+    "jobUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
+    "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
+    "directApplyUrl": "https://job-boards.greenhouse.io/tide/jobs/7993879003#app",
     "description": "A BOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\nTide is available for UK, German and French SMEs\n\nNearly 1 million members in the UK, with numbers growing in Germany and France\n\nOver $300 million raised in funding\n\nWe have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE ROLE\n\nTide is hiring a VP of Engineering to lead the engineering organisation behind Ongoing Monitoring. You will report directly to the Chief Data and Technology Officer. Ongoing Monitoring protects our members by detecting fraud, financial crime and regulatory risk across every transaction Tide processes. The engineering, data science and platform capability behind it is one of the most technically demanding estates at Tide.\n\nYou will be accountable for the engineering strategy, organisation and execution across all Ongoing Monitoring value streams: real-time transaction monitoring for bank payments fraud, acquiring fraud, Anti Money Laundering, Counter Terrorist Financing, sanctions and prohibited activities monitoring, and the tooling our financial investigators depend on. That means ML models in production, agentic AI inside regulated workflows, and multi-market screening infrastructure that stands up to regulatory scrutiny.\n\nThis role sits at the intersection of regulated risk operations, near real-time platform engineering and applied AI. Our first line operations teams are the primary internal customer, our second line sets the risk appetite, and our regulators set the bar. We need someone who can raise detection quali",
     "requirements": [
       "Machine Learning"
@@ -82363,7 +82362,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=together.ai&sz=128"
   },
   {
-    "id": "togetherai-5309323007",
+    "id": "togetherai-4749787007",
     "company": "Together AI",
     "title": "Senior Software Engineer - AI Compute, Together Cloud",
     "department": "Engineering",
@@ -82373,21 +82372,20 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "India \u2022 Remote",
+    "location": "San Francisco",
     "locations": [
-      "India",
-      "Remote"
+      "San Francisco"
     ],
-    "salary": "Salary Not Disclosed",
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryDisclosed": false,
+    "salary": "$220,000 - $270,000",
+    "salaryMin": 220000,
+    "salaryMax": 270000,
+    "salaryCurrency": "USD",
+    "salaryDisclosed": true,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/togetherai",
-    "jobUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007",
-    "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007",
-    "directApplyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007#app",
+    "jobUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007",
+    "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007",
+    "directApplyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007#app",
     "description": "About the Role\n\nTogether AI is building the AI Native Cloud, an end-to-end platform for the full generative AI lifecycle, combining the fastest LLM inference engine with state-of-the-art GPU cloud infrastructure. The Together Cloud team builds the [Together GPU Clusters](https://www.together.ai/gpu-clusters) flagship IaaS product that provides high-performance, AI-ready GPU clusters through a self-serve cloud console, along with the virtualized infrastructure layer powering Together's inference, RL, and fine-tuning products.\n\nAs a Senior Software Engineer focusing on AI Compute in the Together Cloud org, you will build and own major components of the next generation AI cloud platform \u2013 a highly available, global cloud infrastructure with cutting-edge virtualization of the latest ML hardware: GB300s/VRs, BlueField DPUs, InfiniBand and dual/quad-plane RoCEv2 fabrics. That virtualized computing platform powers our own SaaS products \u2013 inference, RL, and fine-tuning \u2013 and serves external cloud customers through self-serve offerings such as on-demand/reserved Kubernetes/Slurm clusters, across dozens of data centers and hundreds of thousands of GPUs.\n\nThe hard problems in rapidly scaling heterogeneous GPU fleets are software problems: fully automated bootstrapping of GPU data centers, high-performance virtualization of GPU compute and DC networking without compromising isolation or portability, and fault-tolerant decentralized control planes. We solve them by building global and in-DC services, Kubernetes operators, and high-performance SDN libraries, forking hypervisors and Linux kernels, and building infra tailored to inference and fine-tuning. You'll own massive greenfield projects across their full lifecycle \u2013 scoping the problem and writing PRDs with our PMs, designing the system, and building it through to GA launch.\n\nResponsibilities\n\nBuild the GPU and network virtualization stack: the hypervisor, kernel, and SDN work that makes GPU compute and DC networking high-performance, portable, and strongly isolated across heterogeneous hardware.\n\nBuild and maintain our in-DC IaaS layer: the services, Kubernetes operators, and libraries that provision and manage compute, storage, and networks in our data centers, including VMs, parallel filesystems, VPCs, and InfiniBand partitions. Implement and harden the bring-up path for a new Vera Rubin data center with thousands",
     "requirements": [
       "CUDA",
@@ -82450,7 +82448,7 @@ const seedJobs = [
     "logoUrl": "https://www.google.com/s2/favicons?domain=together.ai&sz=128"
   },
   {
-    "id": "togetherai-4749787007",
+    "id": "togetherai-5309323007",
     "company": "Together AI",
     "title": "Senior Software Engineer - AI Compute, Together Cloud",
     "department": "Engineering",
@@ -82460,20 +82458,21 @@ const seedJobs = [
     "domain": "AI / LLM Infra",
     "seniority": "Senior",
     "employmentType": "Full-time",
-    "location": "San Francisco",
+    "location": "India \u2022 Remote",
     "locations": [
-      "San Francisco"
+      "India",
+      "Remote"
     ],
-    "salary": "$220,000 - $270,000",
-    "salaryMin": 220000,
-    "salaryMax": 270000,
-    "salaryCurrency": "USD",
-    "salaryDisclosed": true,
+    "salary": "Salary Not Disclosed",
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryDisclosed": false,
     "boardSource": "Greenhouse",
     "boardUrl": "https://boards.greenhouse.io/togetherai",
-    "jobUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007",
-    "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007",
-    "directApplyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/4749787007#app",
+    "jobUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007",
+    "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007",
+    "directApplyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007#app",
     "description": "About the Role\n\nTogether AI is building the AI Native Cloud, an end-to-end platform for the full generative AI lifecycle, combining the fastest LLM inference engine with state-of-the-art GPU cloud infrastructure. The Together Cloud team builds the [Together GPU Clusters](https://www.together.ai/gpu-clusters) flagship IaaS product that provides high-performance, AI-ready GPU clusters through a self-serve cloud console, along with the virtualized infrastructure layer powering Together's inference, RL, and fine-tuning products.\n\nAs a Senior Software Engineer focusing on AI Compute in the Together Cloud org, you will build and own major components of the next generation AI cloud platform \u2013 a highly available, global cloud infrastructure with cutting-edge virtualization of the latest ML hardware: GB300s/VRs, BlueField DPUs, InfiniBand and dual/quad-plane RoCEv2 fabrics. That virtualized computing platform powers our own SaaS products \u2013 inference, RL, and fine-tuning \u2013 and serves external cloud customers through self-serve offerings such as on-demand/reserved Kubernetes/Slurm clusters, across dozens of data centers and hundreds of thousands of GPUs.\n\nThe hard problems in rapidly scaling heterogeneous GPU fleets are software problems: fully automated bootstrapping of GPU data centers, high-performance virtualization of GPU compute and DC networking without compromising isolation or portability, and fault-tolerant decentralized control planes. We solve them by building global and in-DC services, Kubernetes operators, and high-performance SDN libraries, forking hypervisors and Linux kernels, and building infra tailored to inference and fine-tuning. You'll own massive greenfield projects across their full lifecycle \u2013 scoping the problem and writing PRDs with our PMs, designing the system, and building it through to GA launch.\n\nResponsibilities\n\nBuild the GPU and network virtualization stack: the hypervisor, kernel, and SDN work that makes GPU compute and DC networking high-performance, portable, and strongly isolated across heterogeneous hardware.\n\nBuild and maintain our in-DC IaaS layer: the services, Kubernetes operators, and libraries that provision and manage compute, storage, and networks in our data centers, including VMs, parallel filesystems, VPCs, and InfiniBand partitions. Implement and harden the bring-up path for a new Vera Rubin data center with thousands",
     "requirements": [
       "CUDA",
@@ -88336,8 +88335,8 @@ const seedJobs = [
 ];
 
 const pipelineManifest = {
-  "syncedAt": "2026-12-06 04:28 AM",
-  "totalRawJobsScanned": 13492,
+  "syncedAt": "2026-12-07 04:49 AM",
+  "totalRawJobsScanned": 13488,
   "totalVerifiedJobs": 2228,
   "totalCompanies": 91,
   "stages": [
@@ -88354,7 +88353,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/openai",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
-      "rawTotal": 884,
+      "rawTotal": 883,
       "verifiedCount": 264,
       "engineeringDeptCount": 220,
       "researchDeptCount": 44,
@@ -88366,7 +88365,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/andurilindustries",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs?content=true",
-      "rawTotal": 2603,
+      "rawTotal": 2600,
       "verifiedCount": 227,
       "engineeringDeptCount": 227,
       "researchDeptCount": 0,
@@ -88378,7 +88377,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/anthropic",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
-      "rawTotal": 667,
+      "rawTotal": 666,
       "verifiedCount": 164,
       "engineeringDeptCount": 116,
       "researchDeptCount": 48,
@@ -88402,7 +88401,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/graphcore",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/graphcore/jobs?content=true",
-      "rawTotal": 152,
+      "rawTotal": 151,
       "verifiedCount": 81,
       "engineeringDeptCount": 76,
       "researchDeptCount": 5,
@@ -88414,7 +88413,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/snowflake",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/snowflake?includeCompensation=true",
-      "rawTotal": 398,
+      "rawTotal": 402,
       "verifiedCount": 73,
       "engineeringDeptCount": 73,
       "researchDeptCount": 0,
@@ -88450,7 +88449,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/harvey",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/harvey?includeCompensation=true",
-      "rawTotal": 366,
+      "rawTotal": 369,
       "verifiedCount": 49,
       "engineeringDeptCount": 40,
       "researchDeptCount": 9,
@@ -88462,7 +88461,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/perplexity",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/perplexity?includeCompensation=true",
-      "rawTotal": 143,
+      "rawTotal": 142,
       "verifiedCount": 48,
       "engineeringDeptCount": 34,
       "researchDeptCount": 14,
@@ -88486,7 +88485,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/sierra",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/sierra?includeCompensation=true",
-      "rawTotal": 203,
+      "rawTotal": 201,
       "verifiedCount": 45,
       "engineeringDeptCount": 45,
       "researchDeptCount": 0,
@@ -88546,7 +88545,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/baseten",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/baseten?includeCompensation=true",
-      "rawTotal": 113,
+      "rawTotal": 114,
       "verifiedCount": 38,
       "engineeringDeptCount": 34,
       "researchDeptCount": 4,
@@ -88594,7 +88593,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/grafanalabs",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs?content=true",
-      "rawTotal": 137,
+      "rawTotal": 136,
       "verifiedCount": 29,
       "engineeringDeptCount": 29,
       "researchDeptCount": 0,
@@ -88630,7 +88629,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/cohere",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true",
-      "rawTotal": 113,
+      "rawTotal": 112,
       "verifiedCount": 26,
       "engineeringDeptCount": 18,
       "researchDeptCount": 8,
@@ -88666,7 +88665,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/celonis",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/celonis/jobs?content=true",
-      "rawTotal": 234,
+      "rawTotal": 237,
       "verifiedCount": 22,
       "engineeringDeptCount": 22,
       "researchDeptCount": 0,
@@ -88762,7 +88761,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/datadog",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
-      "rawTotal": 392,
+      "rawTotal": 391,
       "verifiedCount": 18,
       "engineeringDeptCount": 8,
       "researchDeptCount": 10,
@@ -88882,7 +88881,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/lovable",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/lovable?includeCompensation=true",
-      "rawTotal": 75,
+      "rawTotal": 72,
       "verifiedCount": 13,
       "engineeringDeptCount": 12,
       "researchDeptCount": 1,
@@ -88906,7 +88905,7 @@ const pipelineManifest = {
       "boardType": "Greenhouse",
       "boardUrl": "https://boards.greenhouse.io/rubrik",
       "apiUrl": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs?content=true",
-      "rawTotal": 230,
+      "rawTotal": 231,
       "verifiedCount": 11,
       "engineeringDeptCount": 11,
       "researchDeptCount": 0,
@@ -89374,7 +89373,7 @@ const pipelineManifest = {
       "boardType": "Ashby",
       "boardUrl": "https://jobs.ashbyhq.com/oaknorth",
       "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/oaknorth?includeCompensation=true",
-      "rawTotal": 36,
+      "rawTotal": 35,
       "verifiedCount": 1,
       "engineeringDeptCount": 1,
       "researchDeptCount": 0,
@@ -89446,7 +89445,7 @@ const pipelineManifest = {
 if (typeof window !== "undefined") {
   window.seedJobs = seedJobs;
   window.pipelineManifest = pipelineManifest;
-  window.lastSyncedJobs = "2026-12-06 04:28 AM";
+  window.lastSyncedJobs = "2026-12-07 04:49 AM";
 }
 
 if (typeof module !== "undefined" && typeof module.exports !== "undefined") {
